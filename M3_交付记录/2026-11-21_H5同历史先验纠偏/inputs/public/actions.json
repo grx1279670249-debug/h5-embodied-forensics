@@ -1,0 +1,24 @@
+{
+  "P2_C1": [
+    "P2_C1::column_view_0003_01",
+    "P2_C1::column_view_0105_02",
+    "P2_C1::column_view_0030_02",
+    "P2_C1::column_view_0088_02",
+    "P2_C1::column_view_0051_02",
+    "P2_C1::column_view_0127_02",
+    "P2_C1:shell:r00:s1_0@near",
+    "P2_C1:shell:r00:s1_0@left",
+    "P2_C1:shell:r00:s1_0@right"
+  ],
+  "P2_C2": [
+    "P2_C2::column_view_0003_01",
+    "P2_C2::column_view_0105_02",
+    "P2_C2::column_view_0030_02",
+    "P2_C2::column_view_0088_02",
+    "P2_C2::column_view_0054_02",
+    "P2_C2::column_view_0141_02",
+    "P2_C2:shell:r00:s1_0@near",
+    "P2_C2:shell:r00:s1_0@left",
+    "P2_C2:shell:r00:s1_0@right"
+  ]
+}

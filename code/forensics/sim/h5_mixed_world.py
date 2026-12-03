@@ -1,0 +1,424 @@
+"""Private instance/bearing truth and a separate reliable mixed-task observer.
+
+This module never constructs a severe-event world. Numeric values and error
+rates are declared synthetic development settings, not engineering thresholds
+or field calibration. Public reports contain local detection identities only;
+true instance identity, number, biases and random draws stay in private audit.
+"""
+from __future__ import annotations
+
+from dataclasses import asdict,dataclass
+import copy,hashlib,json,math,random
+
+from forensics.sim.h5_mixed_geometry import MixedGeometry,BEARING_IDS,INVENTORY_PROPERTIES
+from forensics.sim.h5_multi_geometry import COMPONENT_IDS
+from forensics.sim.h5_model_a_geometry import boxes_from_records
+
+VERSION='h5.p2_mixed_world.v1'
+RNG_NAMESPACE='p2_mixed_private_world_and_observation_v1'
+CATEGORIES=('crack','spall','rust')
+ATTRIBUTE_UNITS={'length_m':'m','width_m':'m','area_m2':'m2','exposed_rebar':'bool'}
+
+
+def _need(value,message):
+    if not value:raise ValueError(message)
+
+
+def _copy(value):return json.loads(json.dumps(value,ensure_ascii=False,allow_nan=False))
+
+
+def _digest(value):
+    return hashlib.sha256((json.dumps(value,ensure_ascii=False,sort_keys=True,indent=2,allow_nan=False)+'\n').encode()).hexdigest()
+
+
+def _number(value,label,minimum=None):
+    _need(type(value) in (int,float) and math.isfinite(value),label+': finite number required')
+    if minimum is not None:_need(value>=minimum,label+': value below bound')
+    return float(value)
+
+
+def _identity(value,label):
+    _need(isinstance(value,str) and bool(value) and value.strip()==value and len(value)<=512,label+': nonempty identifier required')
+    return value
+
+
+@dataclass(frozen=True)
+class MixedWorldConfig:
+    inventory_nonempty_probability:float=.5
+    inventory_positive_poisson_rate:float=1.5
+    inventory_max_instances:int=4
+    inventory_min_centroid_separation_m:float=.12
+    inventory_quality_min:float=.8
+    detection_probability:float=.95
+    classification_correct_probability:float=.97
+    false_instance_probability_per_capture:float=.02
+    inventory_position_fixed_std_m:float=.005
+    inventory_position_residual_std_m:float=.005
+    length_total_std_m:float=.005
+    width_total_std_m:float=.00015
+    area_total_std_m2:float=.002
+    exposed_rebar_correct_probability:float=.97
+    crack_length_range_m:tuple=(.05,.30)
+    crack_width_range_m:tuple=(.0005,.002)
+    spall_area_range_m2:tuple=(.005,.04)
+    rust_area_range_m2:tuple=(.005,.03)
+    spall_exposed_rebar_probability:float=.3
+    bearing_quality_min:float=.6
+    bearing_offset_range_m:tuple=(-.02,.02)
+    bearing_gap_range_m:tuple=(0.,.01)
+    bearing_fixed_std_m:float=.001
+    bearing_residual_std_m:float=.0015
+
+    def __post_init__(self):
+        for name in ('inventory_nonempty_probability','detection_probability','classification_correct_probability',
+                     'false_instance_probability_per_capture','exposed_rebar_correct_probability','spall_exposed_rebar_probability'):
+            value=_number(getattr(self,name),name);_need(0<=value<=1,name+': probability outside [0,1]')
+        for name in ('inventory_positive_poisson_rate','inventory_min_centroid_separation_m',
+                     'inventory_position_fixed_std_m','inventory_position_residual_std_m','length_total_std_m',
+                     'width_total_std_m','area_total_std_m2','bearing_fixed_std_m','bearing_residual_std_m'):
+            _number(getattr(self,name),name,0.)
+        _need(self.inventory_positive_poisson_rate>0,'positive Poisson rate required')
+        _need(type(self.inventory_max_instances) is int and 1<=self.inventory_max_instances<=16,'bounded maximum instance count required')
+        _need(self.inventory_quality_min==.8 and self.bearing_quality_min==.6,'quality gates must match the mixed geometry contract')
+        for name in ('crack_length_range_m','crack_width_range_m','spall_area_range_m2','rust_area_range_m2',
+                     'bearing_offset_range_m','bearing_gap_range_m'):
+            interval=tuple(getattr(self,name));_need(len(interval)==2,name+': two bounds required')
+            lo,hi=(_number(v,name) for v in interval);_need(lo<hi,name+': nonempty interval required')
+            if name!='bearing_offset_range_m':_need(lo>=0,name+': true quantity must be nonnegative')
+            object.__setattr__(self,name,(lo,hi))
+
+    @property
+    def inventory_position_total_std_m(self):
+        return math.hypot(self.inventory_position_fixed_std_m,self.inventory_position_residual_std_m)
+
+    @property
+    def bearing_total_std_m(self):return math.hypot(self.bearing_fixed_std_m,self.bearing_residual_std_m)
+
+
+def _attribute_sigmas(config):
+    return dict(length_m=config.length_total_std_m,width_m=config.width_total_std_m,area_m2=config.area_total_std_m2)
+
+
+def public_observation_contract(config):
+    """Task-before-observation contract; no geometry, world or RNG is created."""
+    _need(type(config) is MixedWorldConfig,'explicit MixedWorldConfig required')
+    c=config;sigmas=_attribute_sigmas(c)
+    return dict(schema_version=VERSION+'.public_observation_contract',source_id='visual_0',
+        source_changes_on_task_switch=False,per_capture_one_task=True,field_calibration=False,
+        quality_gates=dict(inventory=.8,bearing=.6),detection_probability_given_qualified_instance=c.detection_probability,
+        inventory_registered_support_prerequisite='at least one currently qualified registered sample before any detections; then each private instance centre must independently pass the geometric quality gate',
+        registered_sample_coverage_is_not_continuous_surface_coverage=True,
+        classification_correct_probability=c.classification_correct_probability,
+        false_instance_probability_per_capture=c.false_instance_probability_per_capture,
+        no_persistent_clutter_or_extra_difficulty_stack=True,
+        noise_contract=dict(
+            inventory_position=dict(fixed_std_m=c.inventory_position_fixed_std_m,residual_std_m=c.inventory_position_residual_std_m,
+                reported_std_m_per_uv_axis=c.inventory_position_total_std_m,shared_bias_scope='visual_0 inventory coordinate channel across columns',
+                u_projection='periodic wrap',v_projection='clamp to known surface bounds',
+                reported_std_is_before_boundary_projection=True,calibrated_interval=False),
+            inventory_attributes={name:dict(total_std=value,fixed_std=value/math.sqrt(2),residual_std=value/math.sqrt(2),unit=ATTRIBUTE_UNITS[name],
+                nonnegative_estimate_projection='clamp at zero',reported_std_is_before_projection=True,
+                uncertainty_conditional_on_reported_class=True,calibrated_interval=False) for name,value in sigmas.items()},
+            exposed_rebar=dict(correct_probability=c.exposed_rebar_correct_probability,std=None,unit='bool'),
+            false_instance_location='uniform choice of a currently qualified registered sample centre, then the same public position-noise channel',
+            bearing=dict(fixed_std_m=c.bearing_fixed_std_m,residual_std_m=c.bearing_residual_std_m,
+                reported_total_std_m=c.bearing_total_std_m,
+                fixed_bias_semantics='common relative-measurement calibration residual per property across all bearings; not a cancellable rigid translation',
+                repeated_observations_do_not_remove_fixed_bias=True,negative_estimates_retained=True,
+                calibrated_interval=False)),
+        simulated_values_do_not_deform_large_scale_geometry=True,
+        realized_truth_or_instance_count_exposed=False,engineering_thresholds_defined=False)
+
+
+class MixedWorld:
+    def __init__(self,geometry,global_seed,*,config=None,inventory_overrides=None,bearing_overrides=None,fixed_bias_overrides=None):
+        _need(isinstance(geometry,MixedGeometry),'registered mixed public geometry required')
+        _need(type(global_seed) is int,'private integer world seed required')
+        self.geometry=geometry;self._seed=global_seed;self.config=MixedWorldConfig() if config is None else config
+        _need(type(self.config) is MixedWorldConfig,'explicit MixedWorldConfig required')
+        self._config_hash=_digest(asdict(self.config));self._audits=[];self._captures={}
+        inv={} if inventory_overrides is None else copy.deepcopy(inventory_overrides)
+        bearings={} if bearing_overrides is None else copy.deepcopy(bearing_overrides)
+        _need(isinstance(inv,dict) and set(inv)<=set(COMPONENT_IDS),'inventory fixture has unknown component')
+        _need(isinstance(bearings,dict) and set(bearings)<=set(BEARING_IDS),'bearing fixture has unknown asset')
+        self._inventory={};self._bearings={};truth_ids=set()
+        for cid in COMPONENT_IDS:
+            surface=self.geometry.geometry.surface(cid+':shell')
+            if cid in inv:
+                _need(isinstance(inv[cid],list),'inventory fixture must provide an explicit instance list')
+                instances=[self._validate_instance(cid,row) for row in inv[cid]]
+                generation=dict(mode='explicit_private_fixture',natural_spacing_constraint_applied=False)
+            else:
+                count=self._draw_count(cid);instances=[]
+                for index in range(count):
+                    rng=self._rng('inventory_truth_position',cid,index)
+                    for attempt in range(1024):
+                        uv=(rng.random()*surface.width,rng.random()*surface.height)
+                        if all(surface.distance_uv(uv,r['uv_m'])>=self.config.inventory_min_centroid_separation_m for r in instances):break
+                    else:raise ValueError('cannot place the declared inventory count without violating natural separation')
+                    category=self._rng('inventory_truth_category',cid,index).choice(CATEGORIES)
+                    instances.append(dict(truth_id=cid+f':private_instance_{index:03d}',component_id=cid,
+                        surface_id=surface.surface_id,category=category,uv_m=list(uv),
+                        attributes=self._draw_attributes(category,'inventory_truth_attributes',cid,index)))
+                generation=dict(mode='independent_component_hurdle_truncated_positive_poisson',
+                    nonempty_probability=self.config.inventory_nonempty_probability,
+                    positive_poisson_rate=self.config.inventory_positive_poisson_rate,
+                    max_instances=self.config.inventory_max_instances,
+                    positive_rate_is_not_the_truncated_conditional_mean=True,
+                    spatial_distribution='uniform full registered column surface with declared centroid separation',
+                    natural_spacing_constraint_applied=True)
+            for row in instances:
+                _need(row['truth_id'] not in truth_ids,'private truth identities must be globally unique')
+                truth_ids.add(row['truth_id'])
+            self._inventory[cid]=dict(component_id=cid,surface_id=surface.surface_id,instances=instances,generation=generation)
+        for cid in BEARING_IDS:
+            if cid in bearings:
+                row=bearings[cid];_need(isinstance(row,dict) and set(row)=={'offset_m','gap_m'},'bearing fixture requires exactly two true values')
+                offset=_number(row['offset_m'],'true offset');gap=_number(row['gap_m'],'true gap',0.)
+            else:
+                offset=self._rng('bearing_truth',cid,'offset_m').uniform(*self.config.bearing_offset_range_m)
+                gap=self._rng('bearing_truth',cid,'gap_m').uniform(*self.config.bearing_gap_range_m)
+            self._bearings[cid]=dict(component_id=cid,offset_m=offset,gap_m=gap,reference_id=cid+'_PED:front',
+                property_contracts=copy.deepcopy(self.geometry.tasks['bearing:'+cid]['property_contracts']),
+                origin='explicit_private_fixture' if cid in bearings else 'declared_synthetic_uniform_values',
+                collision_geometry_deformed=False,engineering_anomaly_label_assigned=False)
+        sigma=self._attribute_sigmas()
+        self._fixed_bias=dict(inventory_position=[self._rng('inventory_common_position_bias',i).gauss(0,self.config.inventory_position_fixed_std_m) for i in range(2)],
+            inventory_attributes={name:self._rng('inventory_common_attribute_bias',name).gauss(0,value/math.sqrt(2)) for name,value in sigma.items()},
+            bearing={name:self._rng('relative_measurement_common_calibration_residual',name).gauss(0,self.config.bearing_fixed_std_m)
+                     for name in ('offset_m','gap_m')})
+        bias={} if fixed_bias_overrides is None else copy.deepcopy(fixed_bias_overrides)
+        self._apply_bias_overrides(bias)
+        self._fixtures=dict(inventory=inv,bearings=bearings,fixed_bias=bias)
+
+    def _assert_config(self):
+        _need(_digest(asdict(self.config))==self._config_hash,'frozen mixed world configuration changed')
+
+    def _rng(self,*parts):
+        material=json.dumps([RNG_NAMESPACE,self._seed,*parts],ensure_ascii=False,separators=(',',':')).encode()
+        return random.Random(int.from_bytes(hashlib.sha256(material).digest()[:16],'big'))
+
+    def _draw_count(self,cid):
+        rng=self._rng('inventory_truth_count',cid)
+        if rng.random()>=self.config.inventory_nonempty_probability:return 0
+        weights=[self.config.inventory_positive_poisson_rate**n/math.factorial(n) for n in range(1,self.config.inventory_max_instances+1)]
+        threshold=rng.random()*math.fsum(weights);partial=0.
+        for n,w in enumerate(weights,1):
+            partial+=w
+            if threshold<partial:return n
+        return self.config.inventory_max_instances
+
+    def _draw_attributes(self,category,*namespace):
+        rng=self._rng(*namespace,category)
+        if category=='crack':return dict(length_m=rng.uniform(*self.config.crack_length_range_m),width_m=rng.uniform(*self.config.crack_width_range_m))
+        if category=='spall':return dict(area_m2=rng.uniform(*self.config.spall_area_range_m2),
+                                        exposed_rebar=rng.random()<self.config.spall_exposed_rebar_probability)
+        return dict(area_m2=rng.uniform(*self.config.rust_area_range_m2))
+
+    def _validate_instance(self,cid,row):
+        _need(isinstance(row,dict) and {'truth_id','category','uv_m','attributes'}<=set(row)
+              and set(row)<={'truth_id','component_id','surface_id','category','uv_m','attributes'},'invalid private inventory fixture fields')
+        surface=self.geometry.geometry.surface(cid+':shell')
+        _need(row.get('component_id',cid)==cid and row.get('surface_id',surface.surface_id)==surface.surface_id,'private instance belongs to another component')
+        identity=_identity(row['truth_id'],'private truth identity');category=row['category']
+        _need(category in CATEGORIES,'unknown private category')
+        uv=row['uv_m'];_need(isinstance(uv,(tuple,list)) and len(uv)==2,'private UV pair required')
+        u,v=(_number(x,'private UV') for x in uv)
+        _need(0<=u<surface.width and 0<=v<=surface.height,'private instance outside registered surface')
+        attrs=row['attributes'];_need(isinstance(attrs,dict) and set(attrs)==set(INVENTORY_PROPERTIES[category]),'private attributes do not match category')
+        for name,value in attrs.items():
+            if name=='exposed_rebar':_need(type(value) is bool,'true exposed_rebar must be Boolean')
+            else:_need(_number(value,'true '+name,0.)>0,'true physical dimensions must be positive')
+        return dict(truth_id=identity,component_id=cid,surface_id=surface.surface_id,category=category,uv_m=[u,v],attributes=copy.deepcopy(attrs))
+
+    def _attribute_sigmas(self):
+        return _attribute_sigmas(self.config)
+
+    def _apply_bias_overrides(self,bias):
+        _need(isinstance(bias,dict) and set(bias)<=set(self._fixed_bias),'unknown fixed-bias fixture channel')
+        for key,value in bias.items():
+            if key=='inventory_position':
+                _need(isinstance(value,(tuple,list)) and len(value)==2,'position bias fixture requires UV pair')
+                self._fixed_bias[key]=[_number(x,'fixed position bias') for x in value]
+            else:
+                _need(isinstance(value,dict) and set(value)<=set(self._fixed_bias[key]),'fixed bias fixture has unknown property')
+                for prop,x in value.items():self._fixed_bias[key][prop]=_number(x,'fixed property bias')
+
+    def public_observation_contract(self):
+        """Only observer assumptions, never realized counts, values or biases."""
+        self._assert_config();return public_observation_contract(self.config)
+
+    def _fixtures_for_observation(self,action,uniforms,normals):
+        u={} if uniforms is None else copy.deepcopy(uniforms);n={} if normals is None else copy.deepcopy(normals)
+        _need(isinstance(u,dict) and set(u)<={'detection','classification','classification_choice','false_positive','rebar'},'unknown uniform fixture channel')
+        _need(isinstance(n,dict) and set(n)<={'position','attributes','bearing'},'unknown normal fixture channel')
+        known={x['truth_id'] for x in self._inventory.get(action['component_id'],{}).get('instances',[])}|{'__false__'}
+        for key,value in u.items():
+            if key=='false_positive':
+                value=_number(value,'false-positive uniform');_need(0<=value<1,'uniform fixture must lie in [0,1)')
+            else:
+                _need(isinstance(value,dict) and set(value)<=known,'uniform fixture has unknown private instance')
+                for x in value.values():_need(0<=_number(x,'private uniform')<1,'uniform fixture must lie in [0,1)')
+        for key,value in n.items():
+            _need(isinstance(value,dict),'normal fixture channel must be a mapping')
+            if key=='bearing':
+                _need(set(value)<={'offset_m','gap_m'},'unknown bearing residual property')
+                for x in value.values():_number(x,'normal residual fixture')
+            elif key=='position':
+                _need(set(value)<=known,'position fixture has unknown private instance')
+                for xy in value.values():
+                    _need(isinstance(xy,(tuple,list)) and len(xy)==2,'position standard-normal pair required')
+                    for x in xy:_number(x,'normal position fixture')
+            else:
+                _need(set(value)<=known,'attribute fixture has unknown private instance')
+                for props in value.values():
+                    _need(isinstance(props,dict) and set(props)<=set(self._attribute_sigmas()),'unknown residual attribute')
+                    for x in props.values():_number(x,'attribute residual fixture')
+        return u,n
+
+    def _u(self,fixtures,channel,key,task_id,slot):
+        if channel=='false_positive':override=fixtures.get(channel)
+        else:override=fixtures.get(channel,{}).get(key)
+        return float(override) if override is not None else self._rng('observation_uniform',task_id,slot,channel,key).random()
+
+    def _normal(self,fixtures,channel,key,axis,task_id,slot):
+        values=fixtures.get(channel,{})
+        if channel=='bearing':override=values.get(axis)
+        elif channel=='position':override=values.get(key,[None,None])[axis]
+        else:override=values.get(key,{}).get(axis)
+        return float(override) if override is not None else self._rng('observation_normal',task_id,slot,channel,key,axis).gauss(0.,1.)
+
+    def _coverage(self,action_id,occluders):
+        return self.geometry.coverage_rows(action_id,occluders)
+
+    def _reported_instance(self,instance,category,truth_id,task,slot,uniforms,normals,*,false=False):
+        surface=self.geometry.geometry.surface(task['surface_id']);uv=instance['uv_m']
+        residual=[self.config.inventory_position_residual_std_m*self._normal(normals,'position',truth_id,i,task['task_id'],slot) for i in range(2)]
+        raw=[uv[i]+self._fixed_bias['inventory_position'][i]+residual[i] for i in range(2)]
+        estimate=[raw[0]%surface.width,min(surface.height,max(0.,raw[1]))]
+        same_class=category==instance['category']
+        nominal=(instance['attributes'] if same_class else
+                 self._draw_attributes(category,'misclassified_attribute_proxy',task['task_id'],slot,truth_id))
+        attributes={};attribute_audit={};sigmas=self._attribute_sigmas()
+        for name in INVENTORY_PROPERTIES[category]:
+            if name=='exposed_rebar':
+                draw=self._u(uniforms,'rebar',truth_id,task['task_id'],slot)
+                value=bool(nominal[name]) if draw<self.config.exposed_rebar_correct_probability else not bool(nominal[name])
+                attributes[name]=dict(status='estimated',value=value,std=None,unit='bool')
+                attribute_audit[name]=dict(nominal=nominal[name],uniform=draw,reported=value)
+            else:
+                z=self._normal(normals,'attributes',truth_id,name,task['task_id'],slot)
+                error=self._fixed_bias['inventory_attributes'][name]+sigmas[name]/math.sqrt(2)*z
+                raw_value=nominal[name]+error;value=max(0.,raw_value)
+                attributes[name]=dict(status='estimated',value=value,std=sigmas[name],unit=ATTRIBUTE_UNITS[name])
+                attribute_audit[name]=dict(nominal=nominal[name],fixed_bias=self._fixed_bias['inventory_attributes'][name],
+                    standardized_residual=z,unprojected_estimate=raw_value,reported=value)
+        public=dict(surface_id=surface.surface_id,uv_m=estimate,category=category,
+            position_std_m=[self.config.inventory_position_total_std_m]*2,attributes=attributes)
+        audit=dict(truth_id=None if false else truth_id,is_false_positive=false,true_uv_m=uv,
+            position_fixed_bias_m=self._fixed_bias['inventory_position'],position_residual_m=residual,
+            unprojected_uv_m=raw,reported_uv_m=estimate,reported_category=category,
+            attribute_truth_applies=not false and same_class,attribute_draws=attribute_audit)
+        return public,audit
+
+    def _inventory_body(self,action_id,capture_root,slot,occluders,uniforms,normals):
+        action=self.geometry.actions[action_id];task=self.geometry.tasks[action['task_id']]
+        coverage=self._coverage(action_id,occluders);qualified=[r['patch_id'] for r in coverage if r['status']=='observed']
+        generated=[];decisions=[];eligible=[]
+        for instance in self._inventory[action['component_id']]['instances']:
+            identity=instance['truth_id']
+            status,q=self.geometry.inventory_point_quality(action_id,instance['uv_m'],occluders)
+            qualifies=bool(qualified) and status=='observed' and q is not None and q>=self.config.inventory_quality_min
+            decision=dict(truth_id=identity,geometric_status=status,quality=q,qualified=qualifies,detected=False)
+            if qualifies:
+                eligible.append(identity);draw=self._u(uniforms,'detection',identity,task['task_id'],slot)
+                decision['detection_uniform']=draw;decision['detected']=draw<self.config.detection_probability
+                if decision['detected']:
+                    class_draw=self._u(uniforms,'classification',identity,task['task_id'],slot)
+                    correct=class_draw<self.config.classification_correct_probability;category=instance['category']
+                    if not correct:
+                        alternatives=[c for c in CATEGORIES if c!=category]
+                        choice=self._u(uniforms,'classification_choice',identity,task['task_id'],slot)
+                        category=alternatives[min(len(alternatives)-1,int(choice*len(alternatives)))];decision['class_choice_uniform']=choice
+                    decision.update(classification_uniform=class_draw,classification_correct=correct)
+                    generated.append(self._reported_instance(instance,category,identity,task,slot,uniforms,normals))
+            decisions.append(decision)
+        false_draw=self._u(uniforms,'false_positive','__false__',task['task_id'],slot)
+        false_trigger=bool(qualified) and false_draw<self.config.false_instance_probability_per_capture
+        if false_trigger:
+            rng=self._rng('false_instance',task['task_id'],slot);pid=rng.choice(sorted(qualified))
+            category=rng.choice(CATEGORIES);uv=list(self.geometry.patches[pid]['uv_m'])
+            pseudo=dict(category=category,uv_m=uv,attributes=self._draw_attributes(category,'false_attribute_proxy',task['task_id'],slot))
+            generated.append(self._reported_instance(pseudo,category,'__false__',task,slot,uniforms,normals,false=True))
+        self._rng('reported_detection_order',task['task_id'],slot).shuffle(generated)
+        detections=[];bindings=[]
+        for index,(d,audit) in enumerate(generated):
+            identity=capture_root+f':d{index:03d}';d=dict(id=identity,**d);audit=dict(detection_id=identity,**audit)
+            detections.append(d);bindings.append(audit)
+        body=dict(status='completed',coverage=coverage,detections=detections,measurements={})
+        audit=dict(qualified_patch_ids=qualified,eligible_truth_ids=eligible,instance_draws=decisions,
+            detection_bindings=bindings,false_instance_uniform=false_draw,false_instance_generated=false_trigger,
+            reference_visibility=None,measurement_statuses={})
+        return body,audit
+
+    def _bearing_body(self,action_id,capture_root,slot,occluders,uniforms,normals):
+        action=self.geometry.actions[action_id];task=self.geometry.tasks[action['task_id']]
+        coverage=self._coverage(action_id,occluders);visibility=self.geometry.bearing_reference_visibility(action_id,occluders)
+        values={};audit_values={};truth=self._bearings[action['component_id']]
+        for name in ('offset_m','gap_m'):
+            contract=task['property_contracts'][name]
+            value=dict(status='not_observable',value=None,std=None,unit='m',reference_id=contract['reference_id'],
+                reference_observed=visibility['reference_qualified'],reason=visibility['reason'],
+                axis=contract['axis'],nominal_value=contract['nominal_value'])
+            entry=dict(truth=truth[name],estimated=False,reference_observed=visibility['reference_qualified'])
+            if visibility['measurement_qualified']:
+                z=self._normal(normals,'bearing','bearing',name,task['task_id'],slot)
+                residual=self.config.bearing_residual_std_m*z
+                estimate=truth[name]+self._fixed_bias['bearing'][name]+residual
+                value.update(status='estimated',value=estimate,std=self.config.bearing_total_std_m)
+                entry.update(estimated=True,fixed_calibration_residual=self._fixed_bias['bearing'][name],
+                    standardized_residual=z,residual=residual,estimate=estimate,reported_std=self.config.bearing_total_std_m)
+            values[name]=value;audit_values[name]=entry
+        return dict(status='completed',coverage=coverage,detections=[],measurements=values),dict(
+            qualified_patch_ids=[r['patch_id'] for r in coverage if r['status']=='observed'],eligible_truth_ids=[],
+            detection_bindings=[],reference_visibility=visibility,measurement_statuses=audit_values)
+
+    def observe(self,action_id,capture_root,*,slot_index,occluders=(),uniform_overrides=None,normal_overrides=None):
+        self._assert_config();_identity(capture_root,'capture root')
+        _need(type(slot_index) is int and slot_index>=1,'positive global capture slot required')
+        _need(action_id in self.geometry.actions,'unknown mixed action')
+        action=self.geometry.actions[action_id];_need(action['task_kind'] in ('inventory','bearing'),'severe event world is routed separately')
+        boxes=boxes_from_records(occluders);u,n=self._fixtures_for_observation(action,uniform_overrides,normal_overrides)
+        inputs=dict(action_id=action_id,task_id=action['task_id'],slot_index=slot_index,
+            occluders=[asdict(b) for b in boxes],uniform_overrides=u,normal_overrides=n,configuration=self._config_hash)
+        identity=_digest(inputs)
+        if capture_root in self._captures:
+            old=self._captures[capture_root];_need(old['input_sha256']==identity,'one capture root cannot be reused for another task or processing input')
+            return copy.deepcopy(old['body'])
+        if action['task_kind']=='inventory':body,details=self._inventory_body(action_id,capture_root,slot_index,boxes,u,n)
+        else:body,details=self._bearing_body(action_id,capture_root,slot_index,boxes,u,n)
+        audit=dict(capture_root=capture_root,task_id=action['task_id'],task_kind=action['task_kind'],component_id=action['component_id'],
+            action_id=action_id,slot_index=slot_index,source_id='visual_0',input_sha256=identity,
+            fixture_overrides=dict(uniform=u,normal=n,occluders=[asdict(b) for b in boxes]),**details)
+        audit['public_body_sha256']=_digest(body);self._audits.append(audit)
+        self._captures[capture_root]=dict(input_sha256=identity,body=copy.deepcopy(body))
+        return copy.deepcopy(body)
+
+    def observe_inventory(self,action_id,capture_root,**kwargs):
+        _need(action_id in self.geometry.actions and self.geometry.actions[action_id]['task_kind']=='inventory','inventory action required')
+        return self.observe(action_id,capture_root,**kwargs)
+
+    def observe_bearing(self,action_id,capture_root,**kwargs):
+        _need(action_id in self.geometry.actions and self.geometry.actions[action_id]['task_kind']=='bearing','bearing action required')
+        return self.observe(action_id,capture_root,**kwargs)
+
+    def private_snapshot(self):
+        self._assert_config()
+        return _copy(dict(schema_version=VERSION,global_world_seed=self._seed,random_namespace=RNG_NAMESPACE,
+            config=asdict(self.config),config_sha256=self._config_hash,source_id='visual_0',
+            inventory=self._inventory,bearings=self._bearings,fixed_bias=self._fixed_bias,fixture_overrides=self._fixtures,
+            observation_audits=self._audits,engineering_calibration=False,bridge_event_probability_reported=False,
+            generation_relation='inventory and bearing latents are declared independent of severe-event worlds; no damage equivalence assumed'))
+
+
+P2MixedWorld=MixedWorld

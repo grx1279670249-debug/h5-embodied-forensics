@@ -1,0 +1,3 @@
+# Reproduced on CPython 3.12.3. Existing NumPy was retained.
+numpy==2.5.3
+scipy==1.18.1

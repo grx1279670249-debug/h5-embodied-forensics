@@ -1,0 +1,6 @@
+{
+  "samples_per_axis": 2,
+  "max_actions": 8,
+  "time_budget_s": 240.0,
+  "ultrasound_enabled": true
+}

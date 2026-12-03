@@ -1,0 +1,397 @@
+{
+  "schema_version": "h5.whole_bridge_budget_reference_matrix.v1",
+  "registered_before_world_generation": true,
+  "worlds": [
+    2026110801,
+    2026110802,
+    2026110803,
+    2026110804,
+    2026110805,
+    2026110806
+  ],
+  "world_seed_namespace": "2026110801..06, new, never used before (local and remote grep: no hits)",
+  "seen_seeds_excluded": [
+    2026110701,
+    2026110702
+  ],
+  "matrix": "R0/R1/R2 x {scarce,reference,review_room} x 6 worlds + R3 x reference x 6 worlds",
+  "tiers_dropped": [
+    "tight"
+  ],
+  "episodes": 60,
+  "runs": [
+    {
+      "policy": "R0",
+      "tier": "scarce",
+      "seed": 2026110801,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R0",
+      "tier": "reference",
+      "seed": 2026110801,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R0",
+      "tier": "review_room",
+      "seed": 2026110801,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R1",
+      "tier": "scarce",
+      "seed": 2026110801,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R1",
+      "tier": "reference",
+      "seed": 2026110801,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R1",
+      "tier": "review_room",
+      "seed": 2026110801,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R2",
+      "tier": "scarce",
+      "seed": 2026110801,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R2",
+      "tier": "reference",
+      "seed": 2026110801,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R2",
+      "tier": "review_room",
+      "seed": 2026110801,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R3",
+      "tier": "reference",
+      "seed": 2026110801,
+      "policy_seed": 2026110801
+    },
+    {
+      "policy": "R0",
+      "tier": "scarce",
+      "seed": 2026110802,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R0",
+      "tier": "reference",
+      "seed": 2026110802,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R0",
+      "tier": "review_room",
+      "seed": 2026110802,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R1",
+      "tier": "scarce",
+      "seed": 2026110802,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R1",
+      "tier": "reference",
+      "seed": 2026110802,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R1",
+      "tier": "review_room",
+      "seed": 2026110802,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R2",
+      "tier": "scarce",
+      "seed": 2026110802,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R2",
+      "tier": "reference",
+      "seed": 2026110802,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R2",
+      "tier": "review_room",
+      "seed": 2026110802,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R3",
+      "tier": "reference",
+      "seed": 2026110802,
+      "policy_seed": 2026110802
+    },
+    {
+      "policy": "R0",
+      "tier": "scarce",
+      "seed": 2026110803,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R0",
+      "tier": "reference",
+      "seed": 2026110803,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R0",
+      "tier": "review_room",
+      "seed": 2026110803,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R1",
+      "tier": "scarce",
+      "seed": 2026110803,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R1",
+      "tier": "reference",
+      "seed": 2026110803,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R1",
+      "tier": "review_room",
+      "seed": 2026110803,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R2",
+      "tier": "scarce",
+      "seed": 2026110803,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R2",
+      "tier": "reference",
+      "seed": 2026110803,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R2",
+      "tier": "review_room",
+      "seed": 2026110803,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R3",
+      "tier": "reference",
+      "seed": 2026110803,
+      "policy_seed": 2026110803
+    },
+    {
+      "policy": "R0",
+      "tier": "scarce",
+      "seed": 2026110804,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R0",
+      "tier": "reference",
+      "seed": 2026110804,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R0",
+      "tier": "review_room",
+      "seed": 2026110804,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R1",
+      "tier": "scarce",
+      "seed": 2026110804,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R1",
+      "tier": "reference",
+      "seed": 2026110804,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R1",
+      "tier": "review_room",
+      "seed": 2026110804,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R2",
+      "tier": "scarce",
+      "seed": 2026110804,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R2",
+      "tier": "reference",
+      "seed": 2026110804,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R2",
+      "tier": "review_room",
+      "seed": 2026110804,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R3",
+      "tier": "reference",
+      "seed": 2026110804,
+      "policy_seed": 2026110804
+    },
+    {
+      "policy": "R0",
+      "tier": "scarce",
+      "seed": 2026110805,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R0",
+      "tier": "reference",
+      "seed": 2026110805,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R0",
+      "tier": "review_room",
+      "seed": 2026110805,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R1",
+      "tier": "scarce",
+      "seed": 2026110805,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R1",
+      "tier": "reference",
+      "seed": 2026110805,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R1",
+      "tier": "review_room",
+      "seed": 2026110805,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R2",
+      "tier": "scarce",
+      "seed": 2026110805,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R2",
+      "tier": "reference",
+      "seed": 2026110805,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R2",
+      "tier": "review_room",
+      "seed": 2026110805,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R3",
+      "tier": "reference",
+      "seed": 2026110805,
+      "policy_seed": 2026110805
+    },
+    {
+      "policy": "R0",
+      "tier": "scarce",
+      "seed": 2026110806,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R0",
+      "tier": "reference",
+      "seed": 2026110806,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R0",
+      "tier": "review_room",
+      "seed": 2026110806,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R1",
+      "tier": "scarce",
+      "seed": 2026110806,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R1",
+      "tier": "reference",
+      "seed": 2026110806,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R1",
+      "tier": "review_room",
+      "seed": 2026110806,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R2",
+      "tier": "scarce",
+      "seed": 2026110806,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R2",
+      "tier": "reference",
+      "seed": 2026110806,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R2",
+      "tier": "review_room",
+      "seed": 2026110806,
+      "policy_seed": 0
+    },
+    {
+      "policy": "R3",
+      "tier": "reference",
+      "seed": 2026110806,
+      "policy_seed": 2026110806
+    }
+  ],
+  "statistical_unit": "base world (6); derived episodes are paired, not independent",
+  "archive": "delta (verified identical); streamed evaluation",
+  "cpu_limit_h": 150,
+  "concurrency": 16,
+  "per_worker_cpu_limit_s": 20000,
+  "per_worker_memory_limit_gib": 12,
+  "user_authorization": "2026-11-08 user: \"在服务器中跑，按你的建议来\" (60 episodes); then \"按A方案，在服务器上跑\" (remote, cap 150 CPU h, worker 20000 s)",
+  "no_seed_retry": true,
+  "no_result_based_changes": true,
+  "formal_effectiveness_claim": false,
+  "engineering_grade_status": "NOT_ASSESSED",
+  "limit_basis": "Remote single-core speed measured 2.7-3.3x slower than local (same-action equivalence runs, Python 3.12.3 on shared 128-core host, load ~47). R2 review_room estimated ~14000-15000 CPU s remotely; worker limit 20000 s. Launcher reserves (running+1)*20000 s against the cap before each launch; prep (remote tests + equivalence ~1.1 CPU h) is charged into the same cap.",
+  "prep_cpu_charged_s": 3951
+}

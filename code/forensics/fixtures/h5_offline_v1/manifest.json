@@ -1,0 +1,112 @@
+{
+  "cases": [
+    {
+      "private_file": "private/case_0001.json",
+      "private_sha256": "04392cb89c40c01f7b9811774a298effa33963ac18339e66177c28f516c25c25",
+      "public_file": "public/case_0001.json",
+      "public_id": "case_0001",
+      "public_sha256": "4b837e8459248b7d70cb3e51c1cade0e740eef474dd5cb4d57470f230670c297"
+    },
+    {
+      "private_file": "private/case_0002.json",
+      "private_sha256": "2b2556f81cda6f9cc7e4349726433a60b6224d7d59ef1c12df5c79aa4a1ee9a0",
+      "public_file": "public/case_0002.json",
+      "public_id": "case_0002",
+      "public_sha256": "4b837e8459248b7d70cb3e51c1cade0e740eef474dd5cb4d57470f230670c297"
+    },
+    {
+      "private_file": "private/case_0003.json",
+      "private_sha256": "60d79172cf41964d73df6649a7942ef3098dbfef2148f2bf891a598e2f0cc9a9",
+      "public_file": "public/case_0003.json",
+      "public_id": "case_0003",
+      "public_sha256": "a25ded51bd67fec8ab6c335cd7dd36f3354932eda1edde2e2b32d05bb6ec4f85"
+    },
+    {
+      "private_file": "private/case_0004.json",
+      "private_sha256": "cfea47b3c60a4b9be6f86053e682d00207684bd05e01e31bc4af74dba20ce4e5",
+      "public_file": "public/case_0004.json",
+      "public_id": "case_0004",
+      "public_sha256": "a25ded51bd67fec8ab6c335cd7dd36f3354932eda1edde2e2b32d05bb6ec4f85"
+    },
+    {
+      "private_file": "private/case_0005.json",
+      "private_sha256": "0213d529ba75335a0a4a60d81af3153e93d2f6174cc918cd674d49b047f2e19d",
+      "public_file": "public/case_0005.json",
+      "public_id": "case_0005",
+      "public_sha256": "a98f2af48d51c371e242b6b77e11a5c463b48735f1a31d11bddaa264a6817a4b"
+    },
+    {
+      "private_file": "private/case_0006.json",
+      "private_sha256": "64682515f99cdc1d21fb551144b752f60586bcea76b292896b26d1049a996490",
+      "public_file": "public/case_0006.json",
+      "public_id": "case_0006",
+      "public_sha256": "a98f2af48d51c371e242b6b77e11a5c463b48735f1a31d11bddaa264a6817a4b"
+    },
+    {
+      "private_file": "private/case_0007.json",
+      "private_sha256": "65f25661c4d8248733950636853198aeb5fa678f4921b1eaf977b18856aab584",
+      "public_file": "public/case_0007.json",
+      "public_id": "case_0007",
+      "public_sha256": "2670a0075a516ee6440cdf972db62187793f9b3992c6dc3e55f14e6edf4f8485"
+    },
+    {
+      "private_file": "private/case_0008.json",
+      "private_sha256": "ef14e4bf265431c6c4b0a91cc48eb9da5171780788aa18e638bf5cc8e3e2dd0b",
+      "public_file": "public/case_0008.json",
+      "public_id": "case_0008",
+      "public_sha256": "35b22eff61dd701bce7bbe5a1844044e385296d48b4fc6e868fac9355069ba26"
+    },
+    {
+      "private_file": "private/case_0009.json",
+      "private_sha256": "2966214b19f0adfea6fdfd6e2b543aaa545bab689aafc8870ccd5f0b63185d68",
+      "public_file": "public/case_0009.json",
+      "public_id": "case_0009",
+      "public_sha256": "2670a0075a516ee6440cdf972db62187793f9b3992c6dc3e55f14e6edf4f8485"
+    },
+    {
+      "private_file": "private/case_0010.json",
+      "private_sha256": "69ea93fb3e98b20a23602db84fdab0e762d24075980d3a05b9c861be88f83d46",
+      "public_file": "public/case_0010.json",
+      "public_id": "case_0010",
+      "public_sha256": "35b22eff61dd701bce7bbe5a1844044e385296d48b4fc6e868fac9355069ba26"
+    },
+    {
+      "private_file": "private/case_0011.json",
+      "private_sha256": "7350c8be68682f4a6850cd09ab88092a13c908f223bc33576e738d9a671015e3",
+      "public_file": "public/case_0011.json",
+      "public_id": "case_0011",
+      "public_sha256": "f872622490dff5cc2326c4a657d46b63982fca34ef3b1269106443bece0cb971"
+    },
+    {
+      "private_file": "private/case_0012.json",
+      "private_sha256": "6a290152bfe1d6de1f03a72777ba7364a51234c300d9136c5f985a9979ee8165",
+      "public_file": "public/case_0012.json",
+      "public_id": "case_0012",
+      "public_sha256": "f872622490dff5cc2326c4a657d46b63982fca34ef3b1269106443bece0cb971"
+    },
+    {
+      "private_file": "private/case_0013.json",
+      "private_sha256": "d15050f7bb4475c7fe49559e3bdad7093c05f5e06132ba8d6903471e5c608b01",
+      "public_file": "public/case_0013.json",
+      "public_id": "case_0013",
+      "public_sha256": "4b837e8459248b7d70cb3e51c1cade0e740eef474dd5cb4d57470f230670c297"
+    },
+    {
+      "private_file": "private/case_0014.json",
+      "private_sha256": "ac489dc624909b74c70eddf0206c73b7e9245eddbb45491d78d1555ab3c7912b",
+      "public_file": "public/case_0014.json",
+      "public_id": "case_0014",
+      "public_sha256": "a98f2af48d51c371e242b6b77e11a5c463b48735f1a31d11bddaa264a6817a4b"
+    },
+    {
+      "private_file": "private/case_0015.json",
+      "private_sha256": "fed3c4d142354bd27f0e8d07fb69b2778ceb93f1f203dc4917d7bebfdb4548fe",
+      "public_file": "public/case_0015.json",
+      "public_id": "case_0015",
+      "public_sha256": "c52e58fe45e076ccf4e7b4b71b5906cfce610e857a41e9370ed76ddfe2a3e54b"
+    }
+  ],
+  "schema_version": "h5.offline.fixtures.v1",
+  "scope_patch_count": 144,
+  "status": "frozen_for_authorized_offline_numerical_verification"
+}

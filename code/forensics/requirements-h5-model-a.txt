@@ -1,0 +1,4 @@
+# New model-A validation branch. Legacy requirements remain unchanged.
+numpy==2.5.3
+scipy==1.18.1
+mpmath==1.3.0

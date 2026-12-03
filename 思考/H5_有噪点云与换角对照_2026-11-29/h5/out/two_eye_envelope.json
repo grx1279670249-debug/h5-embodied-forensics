@@ -1,0 +1,54 @@
+{
+  "single_capture_alphabet": 13,
+  "q": 0.8,
+  "patch": "P2_C1:shell:r01:s2_1",
+  "cutoff_percent": 40,
+  "per_branch": {
+    "repeat": {
+      "two_step_paths": 169,
+      "positive_paths": 0,
+      "max_patch_p": 0.318491207059143,
+      "max_achieved_by": [
+        {
+          "schema": "surface_visual.v2",
+          "surface_mask": 16,
+          "surface_extent": "partial",
+          "exposure": "seen",
+          "contour_mask": 7,
+          "shape": "cue"
+        },
+        {
+          "schema": "surface_visual.v2",
+          "surface_mask": 16,
+          "surface_extent": "partial",
+          "exposure": "seen",
+          "contour_mask": 7,
+          "shape": "cue"
+        }
+      ]
+    },
+    "side": {
+      "two_step_paths": 169,
+      "positive_paths": 0,
+      "max_patch_p": 0.318491207059143,
+      "max_achieved_by": [
+        {
+          "schema": "surface_visual.v2",
+          "surface_mask": 16,
+          "surface_extent": "partial",
+          "exposure": "seen",
+          "contour_mask": 7,
+          "shape": "cue"
+        },
+        {
+          "schema": "surface_visual.v2",
+          "surface_mask": 16,
+          "surface_extent": "partial",
+          "exposure": "seen",
+          "contour_mask": 7,
+          "shape": "cue"
+        }
+      ]
+    }
+  }
+}

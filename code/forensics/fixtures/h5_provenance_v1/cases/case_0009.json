@@ -1,0 +1,174 @@
+{
+  "checkpoints": [
+    {
+      "after_step": 8,
+      "compute_posterior": false,
+      "expected_status": "pending",
+      "minimum_issue_count": 1,
+      "name": "second_patch_pending",
+      "require_previous_snapshots_not_current": false
+    },
+    {
+      "after_step": 9,
+      "compute_posterior": true,
+      "expected_counts": {
+        "captured_acquisitions": 1,
+        "projected_reports": 2
+      },
+      "expected_reports": [
+        {
+          "modality": "visual",
+          "outcome": "buckling_cue",
+          "patch_id": "P2_C1:shell:r00:s1_1",
+          "qualification": true,
+          "quality": "0.80",
+          "repeat_group": "visual_0:P2_C1:shell:r00:s1_1",
+          "source_group": "visual_0"
+        },
+        {
+          "modality": "visual",
+          "outcome": "local_no_detection",
+          "patch_id": "P2_C1:shell:r01:s2_1",
+          "qualification": true,
+          "quality": "0.80",
+          "repeat_group": "visual_0:P2_C1:shell:r01:s2_1",
+          "source_group": "visual_0"
+        }
+      ],
+      "expected_status": "ready",
+      "minimum_issue_count": 0,
+      "name": "both_patch_reports",
+      "require_previous_snapshots_not_current": false
+    }
+  ],
+  "description": "One acquisition and processing run may provide distinct reports for multiple patches.",
+  "events": [
+    {
+      "message_id": "m0001",
+      "record": {
+        "action_ref": null,
+        "cost_s": null,
+        "id": "e001",
+        "kind": "execution"
+      }
+    },
+    {
+      "message_id": "m0002",
+      "record": {
+        "basis": "simulated",
+        "captured_at": null,
+        "execution_ref": "e001",
+        "id": "a001",
+        "kind": "acquisition",
+        "pose": null,
+        "producer_id": "synthetic_fixture_sensor",
+        "status": "captured"
+      }
+    },
+    {
+      "message_id": "m0003",
+      "record": {
+        "acquisition_id": "a001",
+        "digest": {
+          "algorithm": "sha256",
+          "scope": "synthetic_fixture_descriptor_utf8_not_image_bytes",
+          "value": "faf9810c6d86dad4fd2ae3ca14d10c4eeacc11a2d29d40f6e5c7d92b8da95c5c"
+        },
+        "id": "d001",
+        "kind": "data",
+        "parents": []
+      }
+    },
+    {
+      "message_id": "m0004",
+      "record": {
+        "id": "p001",
+        "inputs": [
+          "d001"
+        ],
+        "kind": "processing_request",
+        "profile": {
+          "config_ref": "frozen_h5_reference_settings_v1",
+          "id": "synthetic_primary_profile_v1",
+          "processor_id": "synthetic_visual_frontend",
+          "quality_basis": "synthetic_quality_proxy_design",
+          "version": "fixture-v1"
+        },
+        "requested_at": null
+      }
+    },
+    {
+      "message_id": "m0005",
+      "record": {
+        "id": "s001",
+        "kind": "selection",
+        "patch_id": "P2_C1:shell:r00:s1_1",
+        "processing_id": "p001",
+        "property_id": "buckling_presence",
+        "scope_ref": "P2_C1:grid.v1"
+      }
+    },
+    {
+      "message_id": "m0006",
+      "record": {
+        "id": "s002",
+        "kind": "selection",
+        "patch_id": "P2_C1:shell:r01:s2_1",
+        "processing_id": "p001",
+        "property_id": "buckling_presence",
+        "scope_ref": "P2_C1:grid.v1"
+      }
+    },
+    {
+      "message_id": "m0007",
+      "record": {
+        "completed_at": null,
+        "id": "t001",
+        "kind": "processing_result",
+        "processing_id": "p001",
+        "status": "completed"
+      }
+    },
+    {
+      "message_id": "m0008",
+      "record": {
+        "assessment": "assessed",
+        "id": "r001",
+        "kind": "report",
+        "modality": "visual",
+        "outcome": "buckling_cue",
+        "patch_id": "P2_C1:shell:r00:s1_1",
+        "processing_id": "p001",
+        "property_id": "buckling_presence",
+        "qualification": true,
+        "quality": "0.80",
+        "repeat_group": "visual_0:P2_C1:shell:r00:s1_1",
+        "scope_ref": "P2_C1:grid.v1",
+        "source_group": "visual_0"
+      }
+    },
+    {
+      "message_id": "m0009",
+      "record": {
+        "assessment": "assessed",
+        "id": "r002",
+        "kind": "report",
+        "modality": "visual",
+        "outcome": "local_no_detection",
+        "patch_id": "P2_C1:shell:r01:s2_1",
+        "processing_id": "p001",
+        "property_id": "buckling_presence",
+        "qualification": true,
+        "quality": "0.80",
+        "repeat_group": "visual_0:P2_C1:shell:r01:s2_1",
+        "scope_ref": "P2_C1:grid.v1",
+        "source_group": "visual_0"
+      }
+    }
+  ],
+  "name": "one_acquisition_multiple_patches",
+  "origin": "synthetic_record_level_fixture_not_actual_sensor_acquisition",
+  "posterior_relations": [],
+  "schema_version": "h5.provenance.fixture.v1",
+  "scope_ref": "P2_C1:grid.v1"
+}

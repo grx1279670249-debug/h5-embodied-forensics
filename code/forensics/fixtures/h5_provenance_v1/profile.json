@@ -1,0 +1,7 @@
+{
+  "config_ref": "frozen_h5_reference_settings_v1",
+  "id": "synthetic_primary_profile_v1",
+  "processor_id": "synthetic_visual_frontend",
+  "quality_basis": "synthetic_quality_proxy_design",
+  "version": "fixture-v1"
+}

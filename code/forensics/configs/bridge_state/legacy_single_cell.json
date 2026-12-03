@@ -1,0 +1,8 @@
+{
+  "bridge": {"width_m": 10.0},
+  "agent_ids": ["ground", "spatial"],
+  "scope": "p2_mixed",
+  "platform_profile": "task_conditioned",
+  "max_actions": 32,
+  "time_budget_s": 240.0
+}

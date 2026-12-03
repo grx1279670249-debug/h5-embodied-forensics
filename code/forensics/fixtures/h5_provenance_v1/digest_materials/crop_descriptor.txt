@@ -1,0 +1,1 @@
+Synthetic provenance fixture descriptor: cropped descendant. This is not image data.

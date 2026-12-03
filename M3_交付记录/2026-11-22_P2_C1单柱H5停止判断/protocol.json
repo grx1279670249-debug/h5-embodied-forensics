@@ -1,0 +1,20 @@
+{
+  "version":"p2c1.stop.v1",
+  "authorization":"同意，服务器已开，不设资源上限",
+  "component":"P2_C1",
+  "scope_sites":144,
+  "historical_worlds":96,
+  "calibration":{"first_seed":20261122510000,"count":256},
+  "holdout":{"first_seed":20261122610000,"count":512},
+  "budget_s":240,
+  "threshold_grid":"integers 0 through 100 interpreted as percentages, plus never",
+  "risk_budget_all":0.05,
+  "primary":"declared, h5 vs independent, correctly supported autonomous completions / all held-out worlds",
+  "working_point":"Maximize qualified correct count under errors/all <= .05 on calibration; then minimize error count, all-world mean cost, then choose strictest. Fixed rules stay at their native point. One frozen set per method selected on the original map. Never read holdout results to choose any rule or threshold.",
+  "intervals":"paired independent-world percentile bootstrap, 10000 draws, seed 202611225; exact two-sided Clopper-Pearson 95% binomial intervals; zero condition denominator is undefined",
+  "collector":"Shared P2_C1 coverage-cost collector with one immediate unused affordable side view per triggered site. Trigger on first cue or reported exposure with unassessed shape; sides sorted by predicted shape readability given public site history, then current cost and action ID. Same physical history for both maps and every stopper. No hidden site or subsequent outcome enters a decision.",
+  "latency":"Charge physical prefix and measured public collector compute plus measured method initialization and incremental inference. Exclude simulator host compute. Require a planned capture to fit before issuance and the report to be processed by deadline. Old dual-column tape retains its original shared clock, replacing C1 posterior update compute. Budget truncation and transfer are distinct.",
+  "online_check":"first eight holdout seeds, original map, each of five frozen stoppers, actual Inspector and no subsequent action after terminal decision; heldout forecasts and matched clocks used for independent comparisons only",
+  "secondary":"shifted map at original cutoffs; fixed trust; minority subgroup, fixture and cost analyses descriptive",
+  "resources":"no user-imposed compute ceiling; CPU numerical work only, zero external API and no new language-model inference"
+}

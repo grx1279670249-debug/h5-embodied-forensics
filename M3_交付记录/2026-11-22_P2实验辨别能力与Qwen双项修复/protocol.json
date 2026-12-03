@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-22",
+  "development": {"start": 202611220101, "count": 16},
+  "holdout": {"start": 202611221001, "count": 96},
+  "maps": ["declared", "within_area_reversed"],
+  "arms": ["coverage", "active_fixed", "active_adaptive"],
+  "budgets_s": [120, 240],
+  "bootstrap_draws": 5000,
+  "bootstrap_seed": 261122,
+  "A": "Keep the 74 previous actions. Register public options for both columns and the nominal top-supported target of each base camera. Per target keep cheapest and best geometry (all views and side views) for each of the three hypothetical shielding states, without accessing actual shielding. Preserve all contour-feasible site/state combinations. Same physics, losses, budgets and frozen public policy constants. Develop on 16 new independent worlds; open 96 registered holdout worlds only when there is >=0.05 recall or >=0.10 relative time headroom on development vs expanded coverage. At each split evaluate both panels' geometry on identical hidden worlds after policies have acted. A separate one-capture diagnostic may use true position, exposure and occlusion, never future random readouts, to select a feasible view. It is a privileged sensitivity control. Preserve zero-target and no-detection cases. Run original-panel coverage on the same holdout. Report paired world-bootstrap intervals, discordant world counts, and same-coverage-history adaptive vs fixed Brier. The ability to distinguish ordinary policies requires meaningful interval precision and is assessed separately from geometric headroom and privileged control.",
+  "system_signal": {"recall_gain": 0.05, "relative_first_time_saving": 0.10, "max_false_cue_increase_per_world": 0.25, "max_coverage_loss_per_world": 2, "time_branch_recall_noninferior": true},
+  "B": "Existing local Qwen2.5-7B-Instruct Q4_K_M on CUDA only. Compile the document-backed severe-event contract using two newly worded work orders and a discordant request, verify source line identity and run accepted bundles against a manual reference. Exercise actual paired blocked/assessed first observations at two public sites with permuted action aliases and a common first model decision per site. Both second actions remain available in both conditions. Count first-pass raw choices, verified executions, and any retries separately. No external API. A small CPU and GPU job only; no goal mode or new model training.",
+  "B_max_calls_per_frozen_evaluation": 12
+}

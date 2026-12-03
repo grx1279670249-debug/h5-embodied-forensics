@@ -1,0 +1,65 @@
+{
+  "version": "ultrasound_allocation_factorial.v1",
+  "authorized_scope_sha256": "6ce730586e6de2fb05b9e69857765817c0742e4798cc5c6b2a7b5dc2d591a3f1",
+  "parent_manifest_sha256": "5085ca0c1a69901247104295232fb99c45ddea4349639e73420dce159df4dea3",
+  "parent_protocol_sha256": "ab7dba354cd186c1d79a76ac019e00a6033fa1d963d97ba4bd5e94e2ca2fa48f",
+  "worlds": [
+    "W01",
+    "W02",
+    "W03",
+    "W04",
+    "W05",
+    "W06",
+    "W07",
+    "W08",
+    "W09",
+    "W10",
+    "W11",
+    "W12"
+  ],
+  "priors": [
+    "declared",
+    "misplaced"
+  ],
+  "budgets": [
+    6332,
+    12663
+  ],
+  "arms": {
+    "original": {
+      "expand": false,
+      "reserve": false
+    },
+    "expanded": {
+      "expand": true,
+      "reserve": false
+    },
+    "reserved": {
+      "expand": false,
+      "reserve": true
+    },
+    "combined": {
+      "expand": true,
+      "reserve": true
+    }
+  },
+  "baseline": "previous verified adaptive_both, frames=False",
+  "pier_tokens": {
+    "P1": 1,
+    "P2": 1,
+    "P3": 1
+  },
+  "shared_reserved_arm": 3,
+  "pooled_shared_arm": 6,
+  "frames": false,
+  "thresholds": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "cpu_limit_s": 7200,
+  "max_cores": 2,
+  "gpu_count": 0,
+  "probe_world": "W01",
+  "study_type": "paired exploratory simulation in the 12 previously seen development worlds"
+}

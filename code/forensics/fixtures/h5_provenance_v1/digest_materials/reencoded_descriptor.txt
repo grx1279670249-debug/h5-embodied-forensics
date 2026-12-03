@@ -1,0 +1,1 @@
+Synthetic provenance fixture descriptor: reencoded descendant. This is not image data.

@@ -1,0 +1,37 @@
+{
+  "source_hashes": {
+    "M3_交付记录/2026-11-22_P2_C1单柱H5停止判断/results/cutoffs.lock.json": "39eac5be422651a6705975d553edce9307abe36ed6038959e770e7993b68440c",
+    "M3_交付记录/2026-11-22_P2_C1单柱H5停止判断/stop_common.py": "98f239a910acfbed0e01140a28955444aa08af795cdc9e0b89a8fcd589ca3062",
+    "M3_交付记录/2026-11-21_H5同历史先验纠偏/inputs/public/column_priors.json": "ef6666d405d5ce2285bfe8713fb8b5843dc555009619715e1c4e3f65d31ff3e4",
+    "M3_交付记录/2026-11-21_P2主动选点与Qwen决策/study.py": "0f19a5abeed04947b3af3721902ea35282b883c5a4be7165cf1d194ef1b96fc7",
+    "M3_交付记录/2026-11-18_视角相关取证与超声分配/protocol.json": "ab7dba354cd186c1d79a76ac019e00a6033fa1d963d97ba4bd5e94e2ca2fa48f",
+    "code/forensics/inference/h5_surface_evidence.py": "66cf6b539ace261cd652de0e453e2846d0d97d3a069cb6296f624d95361c68df",
+    "code/forensics/inference/h5_view_evidence.py": "dfe0f2549d94a47aa12b065ca973389530480dc83d2dff6676018a490a09db66",
+    "code/forensics/inference/h5_prior_trust.py": "08dcaf530e872a73a13c05be7ac64bf047759c40c3c46463a27330e79915d47c",
+    "code/forensics/policies/h5_column_stop.py": "d514ea2acd80758f2b269860de21c0e113bbb9d0a2fa32549328b0f82ce0a4e5",
+    "code/forensics/policies/h5_view_allocation.py": "fe6c4d5d1f4535a665b6c93f5a18a91b592d4503a2c6cd7d587f70187d59436b"
+  },
+  "channel": {
+    "exposure": 0.55,
+    "lip_probability": 0.5,
+    "mimic": 0.04,
+    "mimic_global_fraction": 0.5,
+    "internal_if_buckled": 0.75,
+    "internal_if_not_buckled": 0.18,
+    "contact_failure": 0.1,
+    "visual_sensitivity": 0.9,
+    "visual_fp": 0.02,
+    "visual_reject": 0.1,
+    "us_sensitivity": 0.8,
+    "us_fp": 0.1,
+    "us_quality": 0.85,
+    "exposure_if_buckled": 0.7,
+    "exposure_if_not_buckled": 0.4,
+    "exposure_sensitivity": 0.9,
+    "exposure_specificity": 0.95
+  },
+  "structural_prior_variant": "declared",
+  "patch": "P2_C1:shell:r01:s2_1",
+  "q": 0.8,
+  "cutoff_percent": 40
+}

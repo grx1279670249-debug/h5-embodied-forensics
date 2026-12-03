@@ -1,0 +1,21 @@
+{
+  "bridge": {"prototype": "four_box_reference_v1", "geometry_revision": "mid_tie_column7_2026_10_14", "pier_height_definition": "clear_column", "pier_height_m": 7.0, "width_m": 12.75, "crossfall": 0.0},
+  "agent_ids": ["ground", "spatial"],
+  "scope": "p2_mixed",
+  "platform_profile": "task_conditioned",
+  "max_actions": 32,
+  "time_budget_s": 240.0,
+  "samples_per_axis": 3,
+  "quality_threshold": 0.3,
+  "min_target_gap_m": 0.04,
+  "observation": {
+    "family": "rational",
+    "recall": 0.95,
+    "confusion": 0.06,
+    "transient_false_positive": 0.03,
+    "persistent_clutter": 0.05,
+    "quality_scale": 1.0,
+    "difficult_region_probability": 0.15,
+    "ideal": false
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "checkpoints": [
+    {
+      "after_step": 2,
+      "compute_posterior": false,
+      "expected_counts": {
+        "acquisition_failures": 1,
+        "projected_reports": 0
+      },
+      "expected_reports": [],
+      "expected_status": "ready",
+      "minimum_issue_count": 1,
+      "name": "empty_projection_with_failure_notice",
+      "require_previous_snapshots_not_current": false
+    }
+  ],
+  "description": "A failed acquisition with no data or selection yields no target report and does not fabricate R=0.",
+  "events": [
+    {
+      "message_id": "m0001",
+      "record": {
+        "action_ref": null,
+        "cost_s": null,
+        "id": "e001",
+        "kind": "execution"
+      }
+    },
+    {
+      "message_id": "m0002",
+      "record": {
+        "basis": "simulated",
+        "captured_at": null,
+        "execution_ref": "e001",
+        "id": "a001",
+        "kind": "acquisition",
+        "pose": null,
+        "producer_id": "synthetic_fixture_sensor",
+        "status": "failed"
+      }
+    }
+  ],
+  "name": "failed_acquisition_no_report",
+  "origin": "synthetic_record_level_fixture_not_actual_sensor_acquisition",
+  "posterior_relations": [],
+  "schema_version": "h5.provenance.fixture.v1",
+  "scope_ref": "P2_C1:grid.v1"
+}

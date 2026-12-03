@@ -1,0 +1,82 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>原图盲核</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f8f5;color:#20312e;font:15px/1.55 "Source Sans 3","Noto Sans CJK SC",sans-serif}main{max-width:1120px;margin:auto;padding:22px}h1{font-size:26px;margin:0}h2{font-size:18px;margin:13px 0 5px}a{color:#126048}header,.bar,.controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px}header{justify-content:space-between;border-bottom:1px solid #b9c4bc;padding-bottom:12px}section{background:white;border:1px solid #c5cfc6;border-radius:5px;margin-top:14px;padding:14px}label{display:inline-flex;gap:5px;align-items:center}input,select,button{font:inherit;color:inherit;padding:5px 8px;border:1px solid #a7b4ab;border-radius:4px;background:#fff}button{cursor:pointer}button.primary{background:#205b46;color:white}button:disabled{opacity:.45;cursor:default}.pictures{display:flex;gap:10px;flex-wrap:wrap}.picture{flex:1 1 280px;min-width:0}canvas{display:block;width:100%;height:auto;background:#e6e9e3;margin:4px 0}table{border-collapse:collapse;width:100%}th,td{padding:5px 3px;text-align:left;white-space:nowrap}th{border-bottom:1px solid #bbc9bf}small{color:#4c6359}.scroll{overflow:auto}p{margin:6px 0}.narrow{width:80px}#msg{font-weight:600;color:#185741}input.note{min-width:240px}
+</style>
+<main><header><h1>原图盲核</h1><label>核对者 <input id="who" placeholder="填写姓名或核对者编号"></label></header>
+<div class="bar"><label>任务 <select id="mode"><option value="p1">P1 分阶段测区</option><option value="p3">P3 跨视角身份</option><option value="p3split">P3 跨组误拆线索</option></select></label>
+<label id="unitLabel">试件 <select id="unit"></select></label><b id="progress"></b></div>
+<p id="help"></p><section><h2 id="task"></h2><div class="pictures" id="images"></div></section>
+<section><h2>独立判读</h2><div id="form" class="scroll"></div><div class="controls"><label>依据／遮挡 <input class="note" id="note"></label>
+<label><input id="checked" type="checkbox">已逐图核实原件和本次填写的内容</label></div>
+<div class="controls"><button class="primary" id="save">保存人工判读</button><button id="back">上一项</button><button id="next">下一项</button><button id="dl">导出本任务已核实 TSV</button></div>
+<p id="msg" aria-live="polite"></p></section></main>
+<script id="data" type="application/json">__PAYLOAD__</script><script>
+const model=JSON.parse(document.getElementById("data").textContent), $=id=>document.getElementById(id);
+const storage="forensics-photo-review-20261203-v1", fields=["readability","crack","spall","spall_extent","exposed_long","buckled","fractured"];
+const titles=["可读性","裂缝","剥落","剥落面积","露筋","可见纵筋弯曲","断裂"];
+const yes=["是","否","不可判"], choices=[["可判","部分","不可判"],yes,yes,["0","<25%","25–50%",">50%","不可判"],yes,yes,yes];
+let saved={};try{saved=JSON.parse(localStorage.getItem(storage)||"{}")}catch(e){}
+let position=0, items=[], mode="p1",activeKey="",lines={};
+function getKey(t){return mode==="p1"?t.zones[0]:t.key+"|"+t.files[1]}
+function elem(tag,txt){const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;return n}
+function options(v,a){for(const x of ["",...a]){const o=elem("option",x||"待填");o.value=x;v.append(o)}}
+function download(file,blob){let a=elem("a");a.href=URL.createObjectURL(blob);a.download=file;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+function message(s){$("msg").textContent=s}
+function setup(){
+ mode=$("mode").value;const p=mode==="p1";$("unitLabel").hidden=!p;
+ if(p&&!$("unit").options.length){for(const u of [...new Set(model.p1.map(x=>x.unit))])$("unit").append(elem("option",u))}
+ items=p?model.p1.filter(x=>x.unit===$("unit").value):model[mode];
+ position=items.findIndex(x=>!saved[getKey(x)]);if(position<0)position=items.length-1;show();
+}
+function picture(id,box,idx){
+ const v=model.images[id],src=v.path,wrap=elem("div");wrap.className="picture";const a=elem("a",(box?(mode==="p3split"?(idx?"同原片区域 B":"同原片区域 A"):(idx?"比对图":"参照图")):"当前原图")+" · "+id+"（打开全尺寸）");a.href=src;a.target="_blank";a.rel="noopener";wrap.append(a);
+ const cv=elem("canvas");wrap.append(cv);const im=new Image();
+ function draw(){
+   const max=box?740:920,r=Math.min(1,max/im.naturalWidth);cv.width=im.naturalWidth*r;cv.height=im.naturalHeight*r;
+   const c=cv.getContext("2d");c.drawImage(im,0,0,cv.width,cv.height);c.lineWidth=2;
+   if(box){c.strokeStyle="#d79500";c.strokeRect(box[0]*cv.width,box[1]*cv.height,(box[2]-box[0])*cv.width,(box[3]-box[1])*cv.height)}
+   const pts=lines[id]||[];pts.forEach((p,i)=>{c.strokeStyle=i<2?"#f36528":"#00a1c5";c.beginPath();c.arc(p[0]*cv.width,p[1]*cv.height,4,0,2*Math.PI);c.stroke();if(i%2){c.beginPath();c.moveTo(pts[i-1][0]*cv.width,pts[i-1][1]*cv.height);c.lineTo(p[0]*cv.width,p[1]*cv.height);c.stroke()}});
+ }
+ im.onload=draw;im.onerror=()=>message("原图打开失败，请检查目录位置。");im.src=src;
+ if(box){const detail=elem("canvas");wrap.append(detail);const old=im.onload;im.onload=()=>{old();const w=im.naturalWidth,h=im.naturalHeight,cx=(box[0]+box[2])*w/2,cy=(box[1]+box[3])*h/2,sz=Math.max(190,2.45*Math.max((box[2]-box[0])*w,(box[3]-box[1])*h)),x=Math.max(0,cx-sz/2),y=Math.max(0,cy-sz/2),cw=Math.min(w,cx+sz/2)-x,ch=Math.min(h,cy+sz/2)-y;
+ detail.width=Math.min(740,cw);detail.height=detail.width*ch/cw;detail.getContext("2d").drawImage(im,x,y,cw,ch,0,0,detail.width,detail.height)}}
+ else{
+  const info=elem("small","标线可选。依次点柱底线两端、可追溯的 D 参照两端。");wrap.append(info);
+  cv.onclick=e=>{if(!im.complete)return;const rect=cv.getBoundingClientRect();let pts=lines[id]||[];if(pts.length>=4)return;pts.push([(e.clientX-rect.left)/rect.width,(e.clientY-rect.top)/rect.height]);lines[id]=pts;draw()};
+  const clear=elem("button","清除本图标线");clear.onclick=()=>{lines[id]=[];draw()};wrap.append(clear);
+  const exp=elem("button","导出标线副本");exp.onclick=()=>{if((lines[id]||[]).length!==4){message("需标出两条线的四个端点。");return}cv.toBlob(blob=>download(id+"_人工标线.png",blob))};wrap.append(exp);
+ }
+ return wrap;
+}
+function show(){
+ const t=items[position];if(!t)return;activeKey=getKey(t);const prior=saved[activeKey]||{};lines=structuredClone(prior.lines||{});
+ $("progress").textContent=(position+1)+" / "+items.length;$("back").disabled=mode==="p1"||position===0;$("save").disabled=mode==="p1"&&Boolean(prior.verified);$("next").disabled=position===items.length-1||!saved[activeKey];
+ $("task").textContent=mode==="p1"?t.unit+" · "+t.stage+" · "+t.face:t.unit+" · "+t.key;
+ $("help").textContent=mode==="p1"?"先核对柱底与 D 的尺度依据，分别记录 0–0.5D、0.5–1D、1–2D、2D 以上四带。看不到受检钢筋时，屈曲或断裂记不可判。未能定位高度带时，记不可判并注明原因。":mode==="p3split"?"两框标注来自同一原片的不同作者组。寻找能证明病害边界或连续筋网对应的地标。仅仅相邻时记录不确定。":"用排水管、剥落边界、锈痕等固定地标对齐。黄色定位框来自作者轮廓，独立判定两图是否同一病区。";
+ if(mode==="p1"){const dims={"NIED_C1-1":"圆柱直径 1,800 mm","NIED_C1-2":"圆柱直径 1,800 mm","NIED_C1-5":"圆柱直径 2,000 mm","NIED_C1-6":"圆柱直径 2,000 mm","地震工程_PN3E1":"矩形截面 400 × 600 mm，须先核实所见面和同面尺度"};
+ const ruler=t.unit.startsWith("SDSU")?"上部八角主柱名义宽 610 mm。勿用夹具或缩颈代替柱宽":dims[t.unit];if(ruler)$("help").append(" 当前试件："+ruler+"。");}
+ $("images").replaceChildren(...t.files.map((id,i)=>picture(id,t.box?t.box[i]:null,i)));
+ $("form").replaceChildren();$("checked").checked=false;$("note").value=prior.note||"";message(prior.verified?"已有人工记录。":"");
+ if(mode==="p1"){const table=elem("table"),hr=elem("tr");["高度带",...titles].forEach(x=>hr.append(elem("th",x)));table.append(hr);
+  t.zones.forEach((z,i)=>{const tr=elem("tr");tr.append(elem("td",z.split("_").at(-1)));fields.forEach((f,j)=>{const td=elem("td"),s=elem("select");options(s,choices[j]);s.id="s"+i+"_"+j;s.value=(prior.values||[])[i]?.[j]||"";td.append(s);tr.append(td)});table.append(tr)});$("form").append(table);
+ }else{const select=elem("select");options(select,["是","否","不确定"]);select.id="same";select.value=prior.same||"";const count=elem("input");count.id="bars";count.placeholder="根数或不可判";count.className="narrow";count.value=prior.bars||"";if(mode==="p3split"){$("form").append("两个作者组是否同一物理病区 ",select)}else{$("form").append("同一病区 ",select,"　比对图可辨纵筋 ",count)}}
+}
+function save(){
+ const who=$("who").value.trim(),note=$("note").value.trim();if(mode==="p1"&&saved[activeKey])return;if(!who||!$("checked").checked){message("请填写核对者，并在查看原图后确认。");return}
+ const t=items[position];let data={mode,who,note,lines,verified:1,reviewed_at:new Date().toISOString()};
+ if(mode==="p1"){data.values=t.zones.map((z,i)=>fields.map((_,j)=>$("s"+i+"_"+j).value));if(data.values.flat().some(v=>!v)){message("请逐字段选择，也可明确选不可判。");return}
+  if(!Object.values(lines).some(v=>v.length===4)&&(data.values.flat().some(v=>v!=="不可判")||!note)){message("有测区判断时须标出柱底与尺度两条线。若四带均无法定位，请逐项记不可判并注明原因。");return}
+ }else{data.same=$("same").value;data.bars=mode==="p3split"?"不可判":$("bars").value.trim();if(!data.same||!note||!/^(\d+|不可判)$/.test(data.bars)){message("请填写同一性、地标依据和可辨根数（或不可判）。");return}}
+ saved[activeKey]=data;localStorage.setItem(storage,JSON.stringify(saved));$("next").disabled=position===items.length-1;message("已保存至本浏览器。导出 TSV 后可交回项目。");
+}
+function tsv(){
+ const result=[],clean=x=>String(x??"").replace(/[\t\r\n]+/g," ");
+ if(mode==="p1"){
+  result.push(["zone_id","file_ids","source_sha256s",...fields,"annotator","verifier","verified","notes","geometry_points_normalized","reviewed_at_utc"]);
+  for(const t of model.p1){const x=saved[t.zones[0]];if(!x?.verified)continue;t.zones.forEach((z,i)=>result.push([z,t.files.join("|"),t.files.map(id=>model.images[id].hash).join("|"),...x.values[i],x.who,x.who,1,x.note,JSON.stringify(x.lines),x.reviewed_at]))}
+ }else if(mode==="p3split"){result.push(["bridge_id","group_a","group_b","common_file_id","sha256","same_physical_region","landmarks","annotator","verifier","verified","reviewed_at_utc"]);for(const t of model.p3split){const x=saved[t.key+"|"+t.files[1]];if(x?.verified)result.push([t.unit,t.a,t.b,t.files[0],model.images[t.files[0]].hash,x.same,x.note,x.who,x.who,1,x.reviewed_at])}}else{result.push(["region_id","bridge_id","reference_file_id","view_file_id","reference_sha256","view_sha256","same_region","landmarks","n_bars_visible","annotator","verifier","verified","reviewed_at_utc"]);for(const t of model.p3){const x=saved[t.key+"|"+t.files[1]];if(x?.verified)result.push([t.key,t.unit,t.files[0],t.files[1],model.images[t.files[0]].hash,model.images[t.files[1]].hash,x.same,x.note,x.bars,x.who,x.who,1,x.reviewed_at])}}
+ if(result.length<2){message("目前没有可导出的人工核对记录。");return}download(mode+"_人工核对.tsv",new Blob([result.map(r=>r.map(clean).join("\t")).join("\n")+"\n"],{type:"text/tab-separated-values;charset=utf-8"}));
+}
+$("mode").onchange=setup;$("unit").onchange=setup;$("back").onclick=()=>{if(mode!=="p1"&&position>0){position--;show()}};$("next").onclick=()=>{if(saved[activeKey]&&position<items.length-1){position++;show()}};$("save").onclick=save;$("dl").onclick=tsv;setup();
+</script></html>

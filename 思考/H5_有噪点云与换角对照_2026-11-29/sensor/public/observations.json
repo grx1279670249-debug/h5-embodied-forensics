@@ -1,0 +1,728 @@
+{
+  "cases": [
+    {
+      "case_id": "a8f54f4427",
+      "shots": [
+        {
+          "shot": "front",
+          "rgb": "a8f54f4427/front.png",
+          "depth": "a8f54f4427/front.npz"
+        },
+        {
+          "shot": "repeat",
+          "rgb": "a8f54f4427/repeat.png",
+          "depth": "a8f54f4427/repeat.npz"
+        },
+        {
+          "shot": "side",
+          "rgb": "a8f54f4427/side.png",
+          "depth": "a8f54f4427/side.npz"
+        }
+      ]
+    },
+    {
+      "case_id": "2fc5567d2c",
+      "shots": [
+        {
+          "shot": "front",
+          "rgb": "2fc5567d2c/front.png",
+          "depth": "2fc5567d2c/front.npz"
+        },
+        {
+          "shot": "repeat",
+          "rgb": "2fc5567d2c/repeat.png",
+          "depth": "2fc5567d2c/repeat.npz"
+        },
+        {
+          "shot": "side",
+          "rgb": "2fc5567d2c/side.png",
+          "depth": "2fc5567d2c/side.npz"
+        }
+      ]
+    },
+    {
+      "case_id": "b6f2eef65b",
+      "shots": [
+        {
+          "shot": "front",
+          "rgb": "b6f2eef65b/front.png",
+          "depth": "b6f2eef65b/front.npz"
+        },
+        {
+          "shot": "repeat",
+          "rgb": "b6f2eef65b/repeat.png",
+          "depth": "b6f2eef65b/repeat.npz"
+        },
+        {
+          "shot": "side",
+          "rgb": "b6f2eef65b/side.png",
+          "depth": "b6f2eef65b/side.npz"
+        }
+      ]
+    },
+    {
+      "case_id": "ac17d9d2a1",
+      "shots": [
+        {
+          "shot": "front",
+          "rgb": "ac17d9d2a1/front.png",
+          "depth": "ac17d9d2a1/front.npz"
+        },
+        {
+          "shot": "repeat",
+          "rgb": "ac17d9d2a1/repeat.png",
+          "depth": "ac17d9d2a1/repeat.npz"
+        },
+        {
+          "shot": "side",
+          "rgb": "ac17d9d2a1/side.png",
+          "depth": "ac17d9d2a1/side.npz"
+        }
+      ]
+    },
+    {
+      "case_id": "f9d6e04693",
+      "shots": [
+        {
+          "shot": "front",
+          "rgb": "f9d6e04693/front.png",
+          "depth": "f9d6e04693/front.npz"
+        },
+        {
+          "shot": "repeat",
+          "rgb": "f9d6e04693/repeat.png",
+          "depth": "f9d6e04693/repeat.npz"
+        },
+        {
+          "shot": "side",
+          "rgb": "f9d6e04693/side.png",
+          "depth": "f9d6e04693/side.npz"
+        }
+      ]
+    },
+    {
+      "case_id": "a4c5833d3a",
+      "shots": [
+        {
+          "shot": "front",
+          "rgb": "a4c5833d3a/front.png",
+          "depth": "a4c5833d3a/front.npz"
+        },
+        {
+          "shot": "repeat",
+          "rgb": "a4c5833d3a/repeat.png",
+          "depth": "a4c5833d3a/repeat.npz"
+        },
+        {
+          "shot": "side",
+          "rgb": "a4c5833d3a/side.png",
+          "depth": "a4c5833d3a/side.npz"
+        }
+      ]
+    },
+    {
+      "case_id": "c6f470d770",
+      "shots": [
+        {
+          "shot": "front",
+          "rgb": "c6f470d770/front.png",
+          "depth": "c6f470d770/front.npz"
+        },
+        {
+          "shot": "repeat",
+          "rgb": "c6f470d770/repeat.png",
+          "depth": "c6f470d770/repeat.npz"
+        },
+        {
+          "shot": "side",
+          "rgb": "c6f470d770/side.png",
+          "depth": "c6f470d770/side.npz"
+        }
+      ]
+    },
+    {
+      "case_id": "7d6dafb07d",
+      "shots": [
+        {
+          "shot": "front",
+          "rgb": "7d6dafb07d/front.png",
+          "depth": "7d6dafb07d/front.npz"
+        },
+        {
+          "shot": "repeat",
+          "rgb": "7d6dafb07d/repeat.png",
+          "depth": "7d6dafb07d/repeat.npz"
+        },
+        {
+          "shot": "side",
+          "rgb": "7d6dafb07d/side.png",
+          "depth": "7d6dafb07d/side.npz"
+        }
+      ]
+    },
+    {
+      "case_id": "31b73428c9",
+      "shots": [
+        {
+          "shot": "front",
+          "rgb": "31b73428c9/front.png",
+          "depth": "31b73428c9/front.npz"
+        },
+        {
+          "shot": "repeat",
+          "rgb": "31b73428c9/repeat.png",
+          "depth": "31b73428c9/repeat.npz"
+        },
+        {
+          "shot": "side",
+          "rgb": "31b73428c9/side.png",
+          "depth": "31b73428c9/side.npz"
+        }
+      ]
+    },
+    {
+      "case_id": "7720d2d97a",
+      "shots": [
+        {
+          "shot": "front",
+          "rgb": "7720d2d97a/front.png",
+          "depth": "7720d2d97a/front.npz"
+        },
+        {
+          "shot": "repeat",
+          "rgb": "7720d2d97a/repeat.png",
+          "depth": "7720d2d97a/repeat.npz"
+        },
+        {
+          "shot": "side",
+          "rgb": "7720d2d97a/side.png",
+          "depth": "7720d2d97a/side.npz"
+        }
+      ]
+    },
+    {
+      "case_id": "2037bee193",
+      "shots": [
+        {
+          "shot": "front",
+          "rgb": "2037bee193/front.png",
+          "depth": "2037bee193/front.npz"
+        },
+        {
+          "shot": "repeat",
+          "rgb": "2037bee193/repeat.png",
+          "depth": "2037bee193/repeat.npz"
+        },
+        {
+          "shot": "side",
+          "rgb": "2037bee193/side.png",
+          "depth": "2037bee193/side.npz"
+        }
+      ]
+    },
+    {
+      "case_id": "41a595d232",
+      "shots": [
+        {
+          "shot": "front",
+          "rgb": "41a595d232/front.png",
+          "depth": "41a595d232/front.npz"
+        },
+        {
+          "shot": "repeat",
+          "rgb": "41a595d232/repeat.png",
+          "depth": "41a595d232/repeat.npz"
+        },
+        {
+          "shot": "side",
+          "rgb": "41a595d232/side.png",
+          "depth": "41a595d232/side.npz"
+        }
+      ]
+    },
+    {
+      "case_id": "05fbf754d4",
+      "shots": [
+        {
+          "shot": "front",
+          "rgb": "05fbf754d4/front.png",
+          "depth": "05fbf754d4/front.npz"
+        },
+        {
+          "shot": "repeat",
+          "rgb": "05fbf754d4/repeat.png",
+          "depth": "05fbf754d4/repeat.npz"
+        },
+        {
+          "shot": "side",
+          "rgb": "05fbf754d4/side.png",
+          "depth": "05fbf754d4/side.npz"
+        }
+      ]
+    },
+    {
+      "case_id": "76f87e0505",
+      "shots": [
+        {
+          "shot": "front",
+          "rgb": "76f87e0505/front.png",
+          "depth": "76f87e0505/front.npz"
+        },
+        {
+          "shot": "repeat",
+          "rgb": "76f87e0505/repeat.png",
+          "depth": "76f87e0505/repeat.npz"
+        },
+        {
+          "shot": "side",
+          "rgb": "76f87e0505/side.png",
+          "depth": "76f87e0505/side.npz"
+        }
+      ]
+    },
+    {
+      "case_id": "e525a0ee00",
+      "shots": [
+        {
+          "shot": "front",
+          "rgb": "e525a0ee00/front.png",
+          "depth": "e525a0ee00/front.npz"
+        },
+        {
+          "shot": "repeat",
+          "rgb": "e525a0ee00/repeat.png",
+          "depth": "e525a0ee00/repeat.npz"
+        },
+        {
+          "shot": "side",
+          "rgb": "e525a0ee00/side.png",
+          "depth": "e525a0ee00/side.npz"
+        }
+      ]
+    },
+    {
+      "case_id": "81cdc30753",
+      "shots": [
+        {
+          "shot": "front",
+          "rgb": "81cdc30753/front.png",
+          "depth": "81cdc30753/front.npz"
+        },
+        {
+          "shot": "repeat",
+          "rgb": "81cdc30753/repeat.png",
+          "depth": "81cdc30753/repeat.npz"
+        },
+        {
+          "shot": "side",
+          "rgb": "81cdc30753/side.png",
+          "depth": "81cdc30753/side.npz"
+        }
+      ]
+    },
+    {
+      "case_id": "e2a2b23b2b",
+      "shots": [
+        {
+          "shot": "front",
+          "rgb": "e2a2b23b2b/front.png",
+          "depth": "e2a2b23b2b/front.npz"
+        },
+        {
+          "shot": "repeat",
+          "rgb": "e2a2b23b2b/repeat.png",
+          "depth": "e2a2b23b2b/repeat.npz"
+        },
+        {
+          "shot": "side",
+          "rgb": "e2a2b23b2b/side.png",
+          "depth": "e2a2b23b2b/side.npz"
+        }
+      ]
+    },
+    {
+      "case_id": "164f04a635",
+      "shots": [
+        {
+          "shot": "front",
+          "rgb": "164f04a635/front.png",
+          "depth": "164f04a635/front.npz"
+        },
+        {
+          "shot": "repeat",
+          "rgb": "164f04a635/repeat.png",
+          "depth": "164f04a635/repeat.npz"
+        },
+        {
+          "shot": "side",
+          "rgb": "164f04a635/side.png",
+          "depth": "164f04a635/side.npz"
+        }
+      ]
+    },
+    {
+      "case_id": "779657e8b5",
+      "shots": [
+        {
+          "shot": "front",
+          "rgb": "779657e8b5/front.png",
+          "depth": "779657e8b5/front.npz"
+        },
+        {
+          "shot": "repeat",
+          "rgb": "779657e8b5/repeat.png",
+          "depth": "779657e8b5/repeat.npz"
+        },
+        {
+          "shot": "side",
+          "rgb": "779657e8b5/side.png",
+          "depth": "779657e8b5/side.npz"
+        }
+      ]
+    },
+    {
+      "case_id": "ab192afffd",
+      "shots": [
+        {
+          "shot": "front",
+          "rgb": "ab192afffd/front.png",
+          "depth": "ab192afffd/front.npz"
+        },
+        {
+          "shot": "repeat",
+          "rgb": "ab192afffd/repeat.png",
+          "depth": "ab192afffd/repeat.npz"
+        },
+        {
+          "shot": "side",
+          "rgb": "ab192afffd/side.png",
+          "depth": "ab192afffd/side.npz"
+        }
+      ]
+    },
+    {
+      "case_id": "390de31a15",
+      "shots": [
+        {
+          "shot": "front",
+          "rgb": "390de31a15/front.png",
+          "depth": "390de31a15/front.npz"
+        },
+        {
+          "shot": "repeat",
+          "rgb": "390de31a15/repeat.png",
+          "depth": "390de31a15/repeat.npz"
+        },
+        {
+          "shot": "side",
+          "rgb": "390de31a15/side.png",
+          "depth": "390de31a15/side.npz"
+        }
+      ]
+    },
+    {
+      "case_id": "4953737853",
+      "shots": [
+        {
+          "shot": "front",
+          "rgb": "4953737853/front.png",
+          "depth": "4953737853/front.npz"
+        },
+        {
+          "shot": "repeat",
+          "rgb": "4953737853/repeat.png",
+          "depth": "4953737853/repeat.npz"
+        },
+        {
+          "shot": "side",
+          "rgb": "4953737853/side.png",
+          "depth": "4953737853/side.npz"
+        }
+      ]
+    },
+    {
+      "case_id": "11ffa81cc1",
+      "shots": [
+        {
+          "shot": "front",
+          "rgb": "11ffa81cc1/front.png",
+          "depth": "11ffa81cc1/front.npz"
+        },
+        {
+          "shot": "repeat",
+          "rgb": "11ffa81cc1/repeat.png",
+          "depth": "11ffa81cc1/repeat.npz"
+        },
+        {
+          "shot": "side",
+          "rgb": "11ffa81cc1/side.png",
+          "depth": "11ffa81cc1/side.npz"
+        }
+      ]
+    },
+    {
+      "case_id": "ef2c121502",
+      "shots": [
+        {
+          "shot": "front",
+          "rgb": "ef2c121502/front.png",
+          "depth": "ef2c121502/front.npz"
+        },
+        {
+          "shot": "repeat",
+          "rgb": "ef2c121502/repeat.png",
+          "depth": "ef2c121502/repeat.npz"
+        },
+        {
+          "shot": "side",
+          "rgb": "ef2c121502/side.png",
+          "depth": "ef2c121502/side.npz"
+        }
+      ]
+    },
+    {
+      "case_id": "ec0fad034b",
+      "shots": [
+        {
+          "shot": "front",
+          "rgb": "ec0fad034b/front.png",
+          "depth": "ec0fad034b/front.npz"
+        },
+        {
+          "shot": "repeat",
+          "rgb": "ec0fad034b/repeat.png",
+          "depth": "ec0fad034b/repeat.npz"
+        },
+        {
+          "shot": "side",
+          "rgb": "ec0fad034b/side.png",
+          "depth": "ec0fad034b/side.npz"
+        }
+      ]
+    },
+    {
+      "case_id": "498ea18b08",
+      "shots": [
+        {
+          "shot": "front",
+          "rgb": "498ea18b08/front.png",
+          "depth": "498ea18b08/front.npz"
+        },
+        {
+          "shot": "repeat",
+          "rgb": "498ea18b08/repeat.png",
+          "depth": "498ea18b08/repeat.npz"
+        },
+        {
+          "shot": "side",
+          "rgb": "498ea18b08/side.png",
+          "depth": "498ea18b08/side.npz"
+        }
+      ]
+    },
+    {
+      "case_id": "1c238e83df",
+      "shots": [
+        {
+          "shot": "front",
+          "rgb": "1c238e83df/front.png",
+          "depth": "1c238e83df/front.npz"
+        },
+        {
+          "shot": "repeat",
+          "rgb": "1c238e83df/repeat.png",
+          "depth": "1c238e83df/repeat.npz"
+        },
+        {
+          "shot": "side",
+          "rgb": "1c238e83df/side.png",
+          "depth": "1c238e83df/side.npz"
+        }
+      ]
+    },
+    {
+      "case_id": "2e0fd0a791",
+      "shots": [
+        {
+          "shot": "front",
+          "rgb": "2e0fd0a791/front.png",
+          "depth": "2e0fd0a791/front.npz"
+        },
+        {
+          "shot": "repeat",
+          "rgb": "2e0fd0a791/repeat.png",
+          "depth": "2e0fd0a791/repeat.npz"
+        },
+        {
+          "shot": "side",
+          "rgb": "2e0fd0a791/side.png",
+          "depth": "2e0fd0a791/side.npz"
+        }
+      ]
+    },
+    {
+      "case_id": "6e2ee8fec4",
+      "shots": [
+        {
+          "shot": "front",
+          "rgb": "6e2ee8fec4/front.png",
+          "depth": "6e2ee8fec4/front.npz"
+        },
+        {
+          "shot": "repeat",
+          "rgb": "6e2ee8fec4/repeat.png",
+          "depth": "6e2ee8fec4/repeat.npz"
+        },
+        {
+          "shot": "side",
+          "rgb": "6e2ee8fec4/side.png",
+          "depth": "6e2ee8fec4/side.npz"
+        }
+      ]
+    },
+    {
+      "case_id": "d44b28244e",
+      "shots": [
+        {
+          "shot": "front",
+          "rgb": "d44b28244e/front.png",
+          "depth": "d44b28244e/front.npz"
+        },
+        {
+          "shot": "repeat",
+          "rgb": "d44b28244e/repeat.png",
+          "depth": "d44b28244e/repeat.npz"
+        },
+        {
+          "shot": "side",
+          "rgb": "d44b28244e/side.png",
+          "depth": "d44b28244e/side.npz"
+        }
+      ]
+    },
+    {
+      "case_id": "ebe760a677",
+      "shots": [
+        {
+          "shot": "front",
+          "rgb": "ebe760a677/front.png",
+          "depth": "ebe760a677/front.npz"
+        },
+        {
+          "shot": "repeat",
+          "rgb": "ebe760a677/repeat.png",
+          "depth": "ebe760a677/repeat.npz"
+        },
+        {
+          "shot": "side",
+          "rgb": "ebe760a677/side.png",
+          "depth": "ebe760a677/side.npz"
+        }
+      ]
+    },
+    {
+      "case_id": "a5a9332844",
+      "shots": [
+        {
+          "shot": "front",
+          "rgb": "a5a9332844/front.png",
+          "depth": "a5a9332844/front.npz"
+        },
+        {
+          "shot": "repeat",
+          "rgb": "a5a9332844/repeat.png",
+          "depth": "a5a9332844/repeat.npz"
+        },
+        {
+          "shot": "side",
+          "rgb": "a5a9332844/side.png",
+          "depth": "a5a9332844/side.npz"
+        }
+      ]
+    },
+    {
+      "case_id": "e29ab9f0c3",
+      "shots": [
+        {
+          "shot": "front",
+          "rgb": "e29ab9f0c3/front.png",
+          "depth": "e29ab9f0c3/front.npz"
+        },
+        {
+          "shot": "repeat",
+          "rgb": "e29ab9f0c3/repeat.png",
+          "depth": "e29ab9f0c3/repeat.npz"
+        },
+        {
+          "shot": "side",
+          "rgb": "e29ab9f0c3/side.png",
+          "depth": "e29ab9f0c3/side.npz"
+        }
+      ]
+    },
+    {
+      "case_id": "a9fdbf1ff9",
+      "shots": [
+        {
+          "shot": "front",
+          "rgb": "a9fdbf1ff9/front.png",
+          "depth": "a9fdbf1ff9/front.npz"
+        },
+        {
+          "shot": "repeat",
+          "rgb": "a9fdbf1ff9/repeat.png",
+          "depth": "a9fdbf1ff9/repeat.npz"
+        },
+        {
+          "shot": "side",
+          "rgb": "a9fdbf1ff9/side.png",
+          "depth": "a9fdbf1ff9/side.npz"
+        }
+      ]
+    },
+    {
+      "case_id": "384a3fd57d",
+      "shots": [
+        {
+          "shot": "front",
+          "rgb": "384a3fd57d/front.png",
+          "depth": "384a3fd57d/front.npz"
+        },
+        {
+          "shot": "repeat",
+          "rgb": "384a3fd57d/repeat.png",
+          "depth": "384a3fd57d/repeat.npz"
+        },
+        {
+          "shot": "side",
+          "rgb": "384a3fd57d/side.png",
+          "depth": "384a3fd57d/side.npz"
+        }
+      ]
+    },
+    {
+      "case_id": "3d3168c067",
+      "shots": [
+        {
+          "shot": "front",
+          "rgb": "3d3168c067/front.png",
+          "depth": "3d3168c067/front.npz"
+        },
+        {
+          "shot": "repeat",
+          "rgb": "3d3168c067/repeat.png",
+          "depth": "3d3168c067/repeat.npz"
+        },
+        {
+          "shot": "side",
+          "rgb": "3d3168c067/side.png",
+          "depth": "3d3168c067/side.npz"
+        }
+      ]
+    }
+  ],
+  "width": 480,
+  "height": 404,
+  "units": "metres",
+  "depth": "axial; pixel centres at integer OpenCV coordinates; world axes in c2w"
+}

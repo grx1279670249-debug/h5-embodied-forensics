@@ -1,0 +1,15 @@
+{
+  "exposure": 0.55,
+  "lip_probability": 0.5,
+  "mimic": 0.04,
+  "mimic_global_fraction": 0.5,
+  "internal_if_buckled": 0.75,
+  "internal_if_not_buckled": 0.18,
+  "contact_failure": 0.1,
+  "visual_sensitivity": 0.9,
+  "visual_fp": 0.02,
+  "visual_reject": 0.1,
+  "us_sensitivity": 0.8,
+  "us_fp": 0.1,
+  "us_quality": 0.85
+}

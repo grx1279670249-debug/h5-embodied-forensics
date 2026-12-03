@@ -1,0 +1,5 @@
+-r code/forensics/requirements-h5-model-a.txt
+shapely==2.1.2
+pytest
+matplotlib
+Pillow

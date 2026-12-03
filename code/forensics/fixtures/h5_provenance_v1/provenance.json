@@ -1,0 +1,15 @@
+{
+  "acquisition_basis": "simulated fixture declarations only",
+  "actual_actions_or_sensor_exposures": 0,
+  "authorization_basis": "user approved provenance identity and deduplication implementation on 2026-10-20",
+  "base_copy_change": "reports replaced by an empty list; frozen model/prior/scope decimal text preserved",
+  "base_source": "code/forensics/fixtures/h5_offline_v1/public/case_0001.json",
+  "base_source_sha256": "4b837e8459248b7d70cb3e51c1cade0e740eef474dd5cb4d57470f230670c297",
+  "digests": "SHA-256 of supplied descriptor text files, explicitly not image hashes",
+  "execution_costs": "unknown/null, not zero and not invented",
+  "images_generated_or_claimed": false,
+  "new_probability_parameters_or_independence_assumptions": false,
+  "old_fixtures_modified": false,
+  "timestamps_and_poses": "unknown/null, not reconstructed",
+  "world_reset_called": false
+}

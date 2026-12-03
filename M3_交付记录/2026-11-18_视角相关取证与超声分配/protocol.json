@@ -1,0 +1,88 @@
+{
+  "version": "view-modalities.development.v1",
+  "world_seeds": [
+    2026111501,
+    2026111502,
+    2026111503,
+    2026111504,
+    2026111505,
+    2026111506,
+    2026111507,
+    2026111508,
+    2026111509,
+    2026111510,
+    2026111511,
+    2026111512
+  ],
+  "budgets_s": [
+    6332,
+    12663
+  ],
+  "priors": [
+    "declared",
+    "misplaced"
+  ],
+  "main_arms": [
+    "B",
+    "survey",
+    "retry",
+    "cue_photo",
+    "fixed_us",
+    "cue_us",
+    "adaptive_visual",
+    "adaptive_both"
+  ],
+  "keyframe_arms": [
+    "survey",
+    "adaptive_both"
+  ],
+  "keyframe_budget_s": 6332,
+  "coverage_camera_poses_limit": 3,
+  "extra_limit_per_bridge": 12,
+  "extra_limit_per_column": 2,
+  "us_limit_per_bridge": 6,
+  "checkpoint_severe_actions": 8,
+  "visual_q": 0.8,
+  "contact_height_m": 1.5,
+  "us_request_s": 0.5,
+  "us_prep_s": 20,
+  "us_scan_s": 30,
+  "us_processing_s": 5,
+  "us_quality": 0.85,
+  "visual_reject": 0.1,
+  "exposure": 0.55,
+  "internal_if_buckled": 0.75,
+  "internal_if_not_buckled": 0.18,
+  "mimic": 0.04,
+  "mimic_global_fraction": 0.5,
+  "lip_probability": 0.5,
+  "contact_failure": 0.1,
+  "visual_sensitivity": 0.9,
+  "visual_fp": 0.02,
+  "us_sensitivity": 0.8,
+  "us_fp": 0.1,
+  "failure": 0.02,
+  "witness_offsets_m": [
+    -0.012,
+    0,
+    0.012
+  ],
+  "lip_depth_m": 0.08,
+  "lip_edge_m": 0.002,
+  "min_new_ray_deg": 12,
+  "review_display_thresholds": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "miss_to_false_referral_loss": 4,
+  "loss_tie_weight": 0.01,
+  "passive_pitch_m": 4,
+  "passive_processing_s": 0.4,
+  "trial_repetitions": 1024,
+  "slot_limit": 6000,
+  "cpu_cap_s": 14400,
+  "worker_cores": 2,
+  "reference_study": "11/15 B long-budget 12 closed worlds; base actions have single occurrences; nonsevere outcomes bound by executed action, additional retries generated from the same latent world",
+  "primary": "development localization/review and unresolved disclosures, not safety claims"
+}

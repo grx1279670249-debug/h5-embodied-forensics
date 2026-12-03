@@ -1,0 +1,529 @@
+{
+  "q": 0.8,
+  "cutoff_percent": 40,
+  "exact_duplicate_ignored": true,
+  "controls": {
+    "two_full_contours_cue": {
+      "repeat": {
+        "case": "explicit_control",
+        "modality": "control",
+        "branch": "repeat",
+        "patch": "P2_C1:shell:r01:s2_1",
+        "initial_patch_p": 0.005537550010299039,
+        "first": {
+          "shot": "front",
+          "capture": "explicit_control/front",
+          "pose": "blender_front_0deg",
+          "report": {
+            "schema": "surface_visual.v2",
+            "surface_mask": 16,
+            "surface_extent": "partial",
+            "exposure": "seen",
+            "contour_mask": 7,
+            "shape": "cue"
+          },
+          "shape": "cue",
+          "patch_p": 0.16015668885936624,
+          "column_p": 0.577740058888432,
+          "structural_trust": 0.47268472583247106,
+          "proposal": {
+            "patch": "P2_C1:shell:r01:s2_1",
+            "score": 0.16015668885936624,
+            "support": [
+              "explicit_control/front"
+            ],
+            "conflicting_shape": false,
+            "conflicting_exposure": false
+          },
+          "decision": "continue"
+        },
+        "forced_second": {
+          "shot": "repeat",
+          "capture": "explicit_control/repeat",
+          "pose": "blender_front_0deg",
+          "report": {
+            "schema": "surface_visual.v2",
+            "surface_mask": 16,
+            "surface_extent": "partial",
+            "exposure": "seen",
+            "contour_mask": 7,
+            "shape": "cue"
+          },
+          "shape": "cue",
+          "patch_p": 0.318491207059143,
+          "column_p": 0.6573481517839537,
+          "structural_trust": 0.44471308657096703,
+          "proposal": {
+            "patch": "P2_C1:shell:r01:s2_1",
+            "score": 0.318491207059143,
+            "support": [
+              "explicit_control/front",
+              "explicit_control/repeat"
+            ],
+            "conflicting_shape": false,
+            "conflicting_exposure": false
+          },
+          "decision": "continue"
+        },
+        "second_is_counterfactual": false,
+        "actual_first_stop": null,
+        "actual_decision": "undetermined",
+        "actual_patch_p": 0.318491207059143,
+        "actual_support": [],
+        "actual_captures": [
+          "explicit_control/front",
+          "explicit_control/repeat"
+        ]
+      },
+      "side": {
+        "case": "explicit_control",
+        "modality": "control",
+        "branch": "side",
+        "patch": "P2_C1:shell:r01:s2_1",
+        "initial_patch_p": 0.005537550010299039,
+        "first": {
+          "shot": "front",
+          "capture": "explicit_control/front",
+          "pose": "blender_front_0deg",
+          "report": {
+            "schema": "surface_visual.v2",
+            "surface_mask": 16,
+            "surface_extent": "partial",
+            "exposure": "seen",
+            "contour_mask": 7,
+            "shape": "cue"
+          },
+          "shape": "cue",
+          "patch_p": 0.16015668885936624,
+          "column_p": 0.577740058888432,
+          "structural_trust": 0.47268472583247106,
+          "proposal": {
+            "patch": "P2_C1:shell:r01:s2_1",
+            "score": 0.16015668885936624,
+            "support": [
+              "explicit_control/front"
+            ],
+            "conflicting_shape": false,
+            "conflicting_exposure": false
+          },
+          "decision": "continue"
+        },
+        "forced_second": {
+          "shot": "side",
+          "capture": "explicit_control/side",
+          "pose": "blender_side_30deg",
+          "report": {
+            "schema": "surface_visual.v2",
+            "surface_mask": 16,
+            "surface_extent": "partial",
+            "exposure": "seen",
+            "contour_mask": 7,
+            "shape": "cue"
+          },
+          "shape": "cue",
+          "patch_p": 0.318491207059143,
+          "column_p": 0.6573481517839537,
+          "structural_trust": 0.44471308657096703,
+          "proposal": {
+            "patch": "P2_C1:shell:r01:s2_1",
+            "score": 0.318491207059143,
+            "support": [
+              "explicit_control/front",
+              "explicit_control/side"
+            ],
+            "conflicting_shape": false,
+            "conflicting_exposure": false
+          },
+          "decision": "continue"
+        },
+        "second_is_counterfactual": false,
+        "actual_first_stop": null,
+        "actual_decision": "undetermined",
+        "actual_patch_p": 0.318491207059143,
+        "actual_support": [],
+        "actual_captures": [
+          "explicit_control/front",
+          "explicit_control/side"
+        ]
+      }
+    },
+    "cue_to_clear": {
+      "repeat": {
+        "case": "explicit_control",
+        "modality": "control",
+        "branch": "repeat",
+        "patch": "P2_C1:shell:r01:s2_1",
+        "initial_patch_p": 0.005537550010299039,
+        "first": {
+          "shot": "front",
+          "capture": "explicit_control/front",
+          "pose": "blender_front_0deg",
+          "report": {
+            "schema": "surface_visual.v2",
+            "surface_mask": 16,
+            "surface_extent": "partial",
+            "exposure": "seen",
+            "contour_mask": 7,
+            "shape": "cue"
+          },
+          "shape": "cue",
+          "patch_p": 0.16015668885936624,
+          "column_p": 0.577740058888432,
+          "structural_trust": 0.47268472583247106,
+          "proposal": {
+            "patch": "P2_C1:shell:r01:s2_1",
+            "score": 0.16015668885936624,
+            "support": [
+              "explicit_control/front"
+            ],
+            "conflicting_shape": false,
+            "conflicting_exposure": false
+          },
+          "decision": "continue"
+        },
+        "forced_second": {
+          "shot": "repeat",
+          "capture": "explicit_control/repeat",
+          "pose": "blender_front_0deg",
+          "report": {
+            "schema": "surface_visual.v2",
+            "surface_mask": 16,
+            "surface_extent": "partial",
+            "exposure": "seen",
+            "contour_mask": 7,
+            "shape": "clear"
+          },
+          "shape": "clear",
+          "patch_p": 0.07762300027196553,
+          "column_p": 0.5362434249088104,
+          "structural_trust": 0.48726526449413693,
+          "proposal": {
+            "patch": "P2_C1:shell:r01:s2_1",
+            "score": 0.07762300027196553,
+            "support": [
+              "explicit_control/front"
+            ],
+            "conflicting_shape": true,
+            "conflicting_exposure": false
+          },
+          "decision": "continue"
+        },
+        "second_is_counterfactual": false,
+        "actual_first_stop": null,
+        "actual_decision": "undetermined",
+        "actual_patch_p": 0.07762300027196553,
+        "actual_support": [],
+        "actual_captures": [
+          "explicit_control/front",
+          "explicit_control/repeat"
+        ]
+      },
+      "side": {
+        "case": "explicit_control",
+        "modality": "control",
+        "branch": "side",
+        "patch": "P2_C1:shell:r01:s2_1",
+        "initial_patch_p": 0.005537550010299039,
+        "first": {
+          "shot": "front",
+          "capture": "explicit_control/front",
+          "pose": "blender_front_0deg",
+          "report": {
+            "schema": "surface_visual.v2",
+            "surface_mask": 16,
+            "surface_extent": "partial",
+            "exposure": "seen",
+            "contour_mask": 7,
+            "shape": "cue"
+          },
+          "shape": "cue",
+          "patch_p": 0.16015668885936624,
+          "column_p": 0.577740058888432,
+          "structural_trust": 0.47268472583247106,
+          "proposal": {
+            "patch": "P2_C1:shell:r01:s2_1",
+            "score": 0.16015668885936624,
+            "support": [
+              "explicit_control/front"
+            ],
+            "conflicting_shape": false,
+            "conflicting_exposure": false
+          },
+          "decision": "continue"
+        },
+        "forced_second": {
+          "shot": "side",
+          "capture": "explicit_control/side",
+          "pose": "blender_side_30deg",
+          "report": {
+            "schema": "surface_visual.v2",
+            "surface_mask": 16,
+            "surface_extent": "partial",
+            "exposure": "seen",
+            "contour_mask": 7,
+            "shape": "clear"
+          },
+          "shape": "clear",
+          "patch_p": 0.07762300027196553,
+          "column_p": 0.5362434249088104,
+          "structural_trust": 0.48726526449413693,
+          "proposal": {
+            "patch": "P2_C1:shell:r01:s2_1",
+            "score": 0.07762300027196553,
+            "support": [
+              "explicit_control/front"
+            ],
+            "conflicting_shape": true,
+            "conflicting_exposure": false
+          },
+          "decision": "continue"
+        },
+        "second_is_counterfactual": false,
+        "actual_first_stop": null,
+        "actual_decision": "undetermined",
+        "actual_patch_p": 0.07762300027196553,
+        "actual_support": [],
+        "actual_captures": [
+          "explicit_control/front",
+          "explicit_control/side"
+        ]
+      }
+    },
+    "clear_to_cue": {
+      "repeat": {
+        "case": "explicit_control",
+        "modality": "control",
+        "branch": "repeat",
+        "patch": "P2_C1:shell:r01:s2_1",
+        "initial_patch_p": 0.005537550010299039,
+        "first": {
+          "shot": "front",
+          "capture": "explicit_control/front",
+          "pose": "blender_front_0deg",
+          "report": {
+            "schema": "surface_visual.v2",
+            "surface_mask": 16,
+            "surface_extent": "partial",
+            "exposure": "seen",
+            "contour_mask": 7,
+            "shape": "clear"
+          },
+          "shape": "clear",
+          "patch_p": 0.0028135012118757933,
+          "column_p": 0.4986303913242519,
+          "structural_trust": 0.5004812349902381,
+          "proposal": null,
+          "decision": "continue"
+        },
+        "forced_second": {
+          "shot": "repeat",
+          "capture": "explicit_control/repeat",
+          "pose": "blender_front_0deg",
+          "report": {
+            "schema": "surface_visual.v2",
+            "surface_mask": 16,
+            "surface_extent": "partial",
+            "exposure": "seen",
+            "contour_mask": 7,
+            "shape": "cue"
+          },
+          "shape": "cue",
+          "patch_p": 0.07762300027196553,
+          "column_p": 0.5362434249088104,
+          "structural_trust": 0.48726526449413693,
+          "proposal": {
+            "patch": "P2_C1:shell:r01:s2_1",
+            "score": 0.07762300027196553,
+            "support": [
+              "explicit_control/repeat"
+            ],
+            "conflicting_shape": true,
+            "conflicting_exposure": false
+          },
+          "decision": "continue"
+        },
+        "second_is_counterfactual": false,
+        "actual_first_stop": null,
+        "actual_decision": "undetermined",
+        "actual_patch_p": 0.07762300027196553,
+        "actual_support": [],
+        "actual_captures": [
+          "explicit_control/front",
+          "explicit_control/repeat"
+        ]
+      },
+      "side": {
+        "case": "explicit_control",
+        "modality": "control",
+        "branch": "side",
+        "patch": "P2_C1:shell:r01:s2_1",
+        "initial_patch_p": 0.005537550010299039,
+        "first": {
+          "shot": "front",
+          "capture": "explicit_control/front",
+          "pose": "blender_front_0deg",
+          "report": {
+            "schema": "surface_visual.v2",
+            "surface_mask": 16,
+            "surface_extent": "partial",
+            "exposure": "seen",
+            "contour_mask": 7,
+            "shape": "clear"
+          },
+          "shape": "clear",
+          "patch_p": 0.0028135012118757933,
+          "column_p": 0.4986303913242519,
+          "structural_trust": 0.5004812349902381,
+          "proposal": null,
+          "decision": "continue"
+        },
+        "forced_second": {
+          "shot": "side",
+          "capture": "explicit_control/side",
+          "pose": "blender_side_30deg",
+          "report": {
+            "schema": "surface_visual.v2",
+            "surface_mask": 16,
+            "surface_extent": "partial",
+            "exposure": "seen",
+            "contour_mask": 7,
+            "shape": "cue"
+          },
+          "shape": "cue",
+          "patch_p": 0.07762300027196553,
+          "column_p": 0.5362434249088104,
+          "structural_trust": 0.48726526449413693,
+          "proposal": {
+            "patch": "P2_C1:shell:r01:s2_1",
+            "score": 0.07762300027196553,
+            "support": [
+              "explicit_control/side"
+            ],
+            "conflicting_shape": true,
+            "conflicting_exposure": false
+          },
+          "decision": "continue"
+        },
+        "second_is_counterfactual": false,
+        "actual_first_stop": null,
+        "actual_decision": "undetermined",
+        "actual_patch_p": 0.07762300027196553,
+        "actual_support": [],
+        "actual_captures": [
+          "explicit_control/front",
+          "explicit_control/side"
+        ]
+      }
+    },
+    "two_unread": {
+      "repeat": {
+        "case": "explicit_control",
+        "modality": "control",
+        "branch": "repeat",
+        "patch": "P2_C1:shell:r01:s2_1",
+        "initial_patch_p": 0.005537550010299039,
+        "first": {
+          "shot": "front",
+          "capture": "explicit_control/front",
+          "pose": "blender_front_0deg",
+          "report": {
+            "schema": "surface_visual.v2",
+            "surface_mask": 0,
+            "surface_extent": "none",
+            "exposure": "unknown",
+            "contour_mask": 0,
+            "shape": "unassessed"
+          },
+          "shape": "unassessed",
+          "patch_p": 0.005537550010299041,
+          "column_p": 0.5000000000000001,
+          "structural_trust": 0.5,
+          "proposal": null,
+          "decision": "continue"
+        },
+        "forced_second": {
+          "shot": "repeat",
+          "capture": "explicit_control/repeat",
+          "pose": "blender_front_0deg",
+          "report": {
+            "schema": "surface_visual.v2",
+            "surface_mask": 0,
+            "surface_extent": "none",
+            "exposure": "unknown",
+            "contour_mask": 0,
+            "shape": "unassessed"
+          },
+          "shape": "unassessed",
+          "patch_p": 0.005537550010299041,
+          "column_p": 0.5000000000000001,
+          "structural_trust": 0.5,
+          "proposal": null,
+          "decision": "continue"
+        },
+        "second_is_counterfactual": false,
+        "actual_first_stop": null,
+        "actual_decision": "undetermined",
+        "actual_patch_p": 0.005537550010299041,
+        "actual_support": [],
+        "actual_captures": [
+          "explicit_control/front",
+          "explicit_control/repeat"
+        ]
+      },
+      "side": {
+        "case": "explicit_control",
+        "modality": "control",
+        "branch": "side",
+        "patch": "P2_C1:shell:r01:s2_1",
+        "initial_patch_p": 0.005537550010299039,
+        "first": {
+          "shot": "front",
+          "capture": "explicit_control/front",
+          "pose": "blender_front_0deg",
+          "report": {
+            "schema": "surface_visual.v2",
+            "surface_mask": 0,
+            "surface_extent": "none",
+            "exposure": "unknown",
+            "contour_mask": 0,
+            "shape": "unassessed"
+          },
+          "shape": "unassessed",
+          "patch_p": 0.005537550010299041,
+          "column_p": 0.5000000000000001,
+          "structural_trust": 0.5,
+          "proposal": null,
+          "decision": "continue"
+        },
+        "forced_second": {
+          "shot": "side",
+          "capture": "explicit_control/side",
+          "pose": "blender_side_30deg",
+          "report": {
+            "schema": "surface_visual.v2",
+            "surface_mask": 0,
+            "surface_extent": "none",
+            "exposure": "unknown",
+            "contour_mask": 0,
+            "shape": "unassessed"
+          },
+          "shape": "unassessed",
+          "patch_p": 0.005537550010299041,
+          "column_p": 0.5000000000000001,
+          "structural_trust": 0.5,
+          "proposal": null,
+          "decision": "continue"
+        },
+        "second_is_counterfactual": false,
+        "actual_first_stop": null,
+        "actual_decision": "undetermined",
+        "actual_patch_p": 0.005537550010299041,
+        "actual_support": [],
+        "actual_captures": [
+          "explicit_control/front",
+          "explicit_control/side"
+        ]
+      }
+    }
+  }
+}

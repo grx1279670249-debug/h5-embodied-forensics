@@ -1,0 +1,329 @@
+{
+  "actions": {
+    "P2_C1::column_view_0003_01": {
+      "column": "P2_C1",
+      "patch": "P2_C1:shell:r00:s1_0",
+      "recipe": [
+        "surface_visual.v2",
+        0.86538462,
+        [
+          7,
+          1,
+          4
+        ],
+        [
+          511,
+          73,
+          292
+        ]
+      ]
+    },
+    "P2_C1::column_view_0105_02": {
+      "column": "P2_C1",
+      "patch": "P2_C1:shell:r11:s2_0",
+      "recipe": [
+        "surface_visual.v2",
+        0.82568807,
+        [
+          7,
+          1,
+          4
+        ],
+        [
+          186,
+          8,
+          32
+        ]
+      ]
+    },
+    "P2_C1::column_view_0030_02": {
+      "column": "P2_C1",
+      "patch": "P2_C1:shell:r03:s1_0",
+      "recipe": [
+        "surface_visual.v2",
+        0.82568807,
+        [
+          7,
+          1,
+          4
+        ],
+        [
+          186,
+          8,
+          32
+        ]
+      ]
+    },
+    "P2_C1::column_view_0088_02": {
+      "column": "P2_C1",
+      "patch": "P2_C1:shell:r09:s2_1",
+      "recipe": [
+        "surface_visual.v2",
+        0.82568807,
+        [
+          7,
+          1,
+          4
+        ],
+        [
+          186,
+          8,
+          32
+        ]
+      ]
+    },
+    "P2_C1::column_view_0051_02": {
+      "column": "P2_C1",
+      "patch": "P2_C1:shell:r05:s2_0",
+      "recipe": [
+        "surface_visual.v2",
+        0.82568807,
+        [
+          7,
+          1,
+          4
+        ],
+        [
+          186,
+          8,
+          32
+        ]
+      ]
+    },
+    "P2_C1::column_view_0127_02": {
+      "column": "P2_C1",
+      "patch": "P2_C1:shell:r14:s0_1",
+      "recipe": [
+        "surface_visual.v2",
+        0.82568807,
+        [
+          7,
+          1,
+          4
+        ],
+        [
+          186,
+          8,
+          32
+        ]
+      ]
+    },
+    "P2_C1:shell:r00:s1_0@near": {
+      "column": "P2_C1",
+      "patch": "P2_C1:shell:r00:s1_0",
+      "recipe": [
+        "surface_visual.v2",
+        0.89108911,
+        [
+          7,
+          1,
+          4
+        ],
+        [
+          511,
+          73,
+          292
+        ]
+      ]
+    },
+    "P2_C1:shell:r00:s1_0@left": {
+      "column": "P2_C1",
+      "patch": "P2_C1:shell:r00:s1_0",
+      "recipe": [
+        "surface_visual.v2",
+        0.85427713,
+        [
+          7,
+          7,
+          0
+        ],
+        [
+          219,
+          219,
+          0
+        ]
+      ]
+    },
+    "P2_C1:shell:r00:s1_0@right": {
+      "column": "P2_C1",
+      "patch": "P2_C1:shell:r00:s1_0",
+      "recipe": [
+        "surface_visual.v2",
+        0.80096406,
+        [
+          6,
+          0,
+          6
+        ],
+        [
+          310,
+          0,
+          310
+        ]
+      ]
+    },
+    "P2_C2::column_view_0003_01": {
+      "column": "P2_C2",
+      "patch": "P2_C2:shell:r00:s1_0",
+      "recipe": [
+        "surface_visual.v2",
+        0.86538462,
+        [
+          7,
+          1,
+          4
+        ],
+        [
+          511,
+          73,
+          292
+        ]
+      ]
+    },
+    "P2_C2::column_view_0105_02": {
+      "column": "P2_C2",
+      "patch": "P2_C2:shell:r11:s2_0",
+      "recipe": [
+        "surface_visual.v2",
+        0.82568807,
+        [
+          7,
+          1,
+          4
+        ],
+        [
+          186,
+          8,
+          32
+        ]
+      ]
+    },
+    "P2_C2::column_view_0030_02": {
+      "column": "P2_C2",
+      "patch": "P2_C2:shell:r03:s1_0",
+      "recipe": [
+        "surface_visual.v2",
+        0.82568807,
+        [
+          7,
+          1,
+          4
+        ],
+        [
+          186,
+          8,
+          32
+        ]
+      ]
+    },
+    "P2_C2::column_view_0088_02": {
+      "column": "P2_C2",
+      "patch": "P2_C2:shell:r09:s2_1",
+      "recipe": [
+        "surface_visual.v2",
+        0.82568807,
+        [
+          7,
+          1,
+          4
+        ],
+        [
+          186,
+          8,
+          32
+        ]
+      ]
+    },
+    "P2_C2::column_view_0054_02": {
+      "column": "P2_C2",
+      "patch": "P2_C2:shell:r06:s0_0",
+      "recipe": [
+        "surface_visual.v2",
+        0.82568807,
+        [
+          7,
+          1,
+          4
+        ],
+        [
+          186,
+          8,
+          32
+        ]
+      ]
+    },
+    "P2_C2::column_view_0141_02": {
+      "column": "P2_C2",
+      "patch": "P2_C2:shell:r15:s2_0",
+      "recipe": [
+        "surface_visual.v2",
+        0.82568807,
+        [
+          7,
+          1,
+          4
+        ],
+        [
+          186,
+          8,
+          32
+        ]
+      ]
+    },
+    "P2_C2:shell:r00:s1_0@near": {
+      "column": "P2_C2",
+      "patch": "P2_C2:shell:r00:s1_0",
+      "recipe": [
+        "surface_visual.v2",
+        0.89108911,
+        [
+          7,
+          1,
+          4
+        ],
+        [
+          511,
+          73,
+          292
+        ]
+      ]
+    },
+    "P2_C2:shell:r00:s1_0@left": {
+      "column": "P2_C2",
+      "patch": "P2_C2:shell:r00:s1_0",
+      "recipe": [
+        "surface_visual.v2",
+        0.85427713,
+        [
+          7,
+          7,
+          0
+        ],
+        [
+          219,
+          219,
+          0
+        ]
+      ]
+    },
+    "P2_C2:shell:r00:s1_0@right": {
+      "column": "P2_C2",
+      "patch": "P2_C2:shell:r00:s1_0",
+      "recipe": [
+        "surface_visual.v2",
+        0.80096406,
+        [
+          6,
+          0,
+          6
+        ],
+        [
+          310,
+          0,
+          310
+        ]
+      ]
+    }
+  },
+  "worst_case_s": 232.06268947662883
+}

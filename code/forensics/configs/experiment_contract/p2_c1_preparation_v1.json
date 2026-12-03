@@ -1,0 +1,361 @@
+{
+  "schema_version": "forensics.experiment_preparation.v1",
+  "contract_id": "p2_c1_preparation_v1",
+  "status": "preparation_only",
+  "task1_scientific_contract_complete": false,
+  "capabilities": [
+    "motion_math",
+    "nominal_observation"
+  ],
+  "runtime_authority": "none",
+  "hash_meaning": "content_integrity_only_not_authorization_or_acquisition_authenticity",
+  "motion": {
+    "cost_semantics": "distance_over_speed_times_multiplier_plus_unscaled_single_column_stage_costs",
+    "stress": {
+      "status": "pending_disabled",
+      "hazard_per_m": {
+        "value": null,
+        "unit": "1/m",
+        "basis": "pending",
+        "source_refs": [
+          "任务协议/实验规则与参数表_首批准备接口_v0.1.md",
+          "任务协议/近期任务推进计划_环境定稿到M5_v0.1.md"
+        ]
+      },
+      "failure_location": {
+        "value": null,
+        "unit": "category",
+        "basis": "pending",
+        "source_refs": [
+          "任务协议/实验规则与参数表_首批准备接口_v0.1.md",
+          "任务协议/近期任务推进计划_环境定稿到M5_v0.1.md"
+        ]
+      },
+      "recovery_semantics": {
+        "value": null,
+        "unit": "category",
+        "basis": "pending",
+        "source_refs": [
+          "任务协议/实验规则与参数表_首批准备接口_v0.1.md",
+          "任务协议/近期任务推进计划_环境定稿到M5_v0.1.md"
+        ]
+      }
+    },
+    "core_random_navigation_failure_probability": {
+      "value": 0.0,
+      "unit": "probability",
+      "basis": "user_accepted_direction",
+      "source_refs": [
+        "任务协议/实验规则与参数表_首批准备接口_v0.1.md",
+        "任务协议/近期任务推进计划_环境定稿到M5_v0.1.md"
+      ]
+    },
+    "speed_m_s": {
+      "value": 1.5,
+      "unit": "m/s",
+      "basis": "existing_synthetic",
+      "source_refs": [
+        "code/forensics/sim/bridge_agents.py",
+        "任务协议/实验规则与参数表_首批准备接口_v0.1.md"
+      ]
+    },
+    "time_multiplier": {
+      "value": 1.5,
+      "unit": "dimensionless",
+      "basis": "existing_synthetic",
+      "source_refs": [
+        "code/forensics/sim/bridge_agents.py",
+        "任务协议/实验规则与参数表_首批准备接口_v0.1.md"
+      ]
+    },
+    "request_s": {
+      "value": 0.5,
+      "unit": "s",
+      "basis": "existing_synthetic",
+      "source_refs": [
+        "code/forensics/sim/h5_sequential_env.py",
+        "任务协议/实验规则与参数表_首批准备接口_v0.1.md"
+      ]
+    },
+    "preparation_s": {
+      "value": 0.3,
+      "unit": "s",
+      "basis": "existing_synthetic",
+      "source_refs": [
+        "code/forensics/sim/h5_sequential_env.py",
+        "任务协议/实验规则与参数表_首批准备接口_v0.1.md"
+      ]
+    },
+    "acquisition_s": {
+      "value": 2.0,
+      "unit": "s",
+      "basis": "existing_synthetic",
+      "source_refs": [
+        "code/forensics/sim/h5_sequential_env.py",
+        "任务协议/实验规则与参数表_首批准备接口_v0.1.md"
+      ]
+    },
+    "processing_s": {
+      "value": 0.4,
+      "unit": "s",
+      "basis": "existing_synthetic",
+      "source_refs": [
+        "code/forensics/sim/h5_sequential_env.py",
+        "任务协议/实验规则与参数表_首批准备接口_v0.1.md"
+      ]
+    }
+  },
+  "observation": {
+    "status": "compatibility_profile_not_engineering_calibration",
+    "sampling_enabled": false,
+    "low_quality": {
+      "status": "pending_disabled",
+      "qualification_likelihood": {
+        "value": null,
+        "unit": "model",
+        "basis": "pending",
+        "source_refs": [
+          "任务协议/实验规则与参数表_首批准备接口_v0.1.md",
+          "任务协议/近期任务推进计划_环境定稿到M5_v0.1.md"
+        ]
+      }
+    },
+    "lighting": {
+      "status": "not_modelled",
+      "model": {
+        "value": null,
+        "unit": "model",
+        "basis": "not_modelled",
+        "source_refs": [
+          "任务协议/实验规则与参数表_首批准备接口_v0.1.md",
+          "任务协议/近期任务推进计划_环境定稿到M5_v0.1.md"
+        ]
+      }
+    },
+    "camera": {
+      "status": "missing",
+      "gsd_m_per_pixel": {
+        "value": null,
+        "unit": "m/pixel",
+        "basis": "missing",
+        "source_refs": [
+          "任务协议/实验规则与参数表_首批准备接口_v0.1.md",
+          "任务协议/近期任务推进计划_环境定稿到M5_v0.1.md"
+        ]
+      },
+      "intrinsic_matrix": {
+        "value": null,
+        "unit": "pixel",
+        "basis": "missing",
+        "source_refs": [
+          "任务协议/实验规则与参数表_首批准备接口_v0.1.md",
+          "任务协议/近期任务推进计划_环境定稿到M5_v0.1.md"
+        ]
+      },
+      "minimum_buckling_feature_m": {
+        "value": null,
+        "unit": "m",
+        "basis": "missing",
+        "source_refs": [
+          "任务协议/实验规则与参数表_首批准备接口_v0.1.md",
+          "任务协议/近期任务推进计划_环境定稿到M5_v0.1.md"
+        ]
+      }
+    },
+    "quality_family": {
+      "value": "rational",
+      "unit": "category",
+      "basis": "existing_synthetic",
+      "source_refs": [
+        "code/forensics/sim/bridge_observation.py",
+        "任务协议/实验规则与参数表_首批准备接口_v0.1.md"
+      ]
+    },
+    "quality_scale": {
+      "value": 1.0,
+      "unit": "dimensionless",
+      "basis": "existing_synthetic",
+      "source_refs": [
+        "code/forensics/sim/bridge_observation.py",
+        "任务协议/实验规则与参数表_首批准备接口_v0.1.md"
+      ]
+    },
+    "platform_quality_multiplier": {
+      "value": 0.9,
+      "unit": "dimensionless",
+      "basis": "existing_synthetic",
+      "source_refs": [
+        "code/forensics/sim/bridge_agents.py",
+        "任务协议/实验规则与参数表_首批准备接口_v0.1.md"
+      ]
+    },
+    "distance_scale_m": {
+      "value": 5.0,
+      "unit": "m",
+      "basis": "existing_synthetic",
+      "source_refs": [
+        "code/forensics/sim/bridge_observation.py",
+        "任务协议/实验规则与参数表_首批准备接口_v0.1.md"
+      ]
+    },
+    "fov_deg": {
+      "value": 85.0,
+      "unit": "degree",
+      "basis": "existing_synthetic",
+      "source_refs": [
+        "code/forensics/sim/bridge_agents.py",
+        "任务协议/实验规则与参数表_首批准备接口_v0.1.md"
+      ]
+    },
+    "max_range_m": {
+      "value": 8.0,
+      "unit": "m",
+      "basis": "existing_synthetic",
+      "source_refs": [
+        "code/forensics/sim/bridge_agents.py",
+        "任务协议/实验规则与参数表_首批准备接口_v0.1.md"
+      ]
+    },
+    "reference_quality_min": {
+      "value": 0.8,
+      "unit": "dimensionless",
+      "basis": "compatibility_profile",
+      "source_refs": [
+        "code/forensics/sim/h5_reference_world.py",
+        "任务协议/实验规则与参数表_首批准备接口_v0.1.md"
+      ]
+    },
+    "acquisition_failure_probability": {
+      "value": 0.02,
+      "unit": "probability",
+      "basis": "existing_synthetic_record_only",
+      "source_refs": [
+        "code/forensics/sim/h5_sequential_env.py",
+        "任务协议/实验规则与参数表_首批准备接口_v0.1.md"
+      ]
+    }
+  },
+  "legacy_q": {
+    "status": "record_only_not_expanded",
+    "max_joint_observed_positions": {
+      "value": 2,
+      "unit": "count",
+      "basis": "existing_contract",
+      "source_refs": [
+        "code/forensics/inference/h5_condition.py",
+        "任务协议/实验规则与参数表_首批准备接口_v0.1.md"
+      ]
+    }
+  },
+  "data_split": {
+    "status": "algorithm_only_manifest_pending",
+    "algorithm": {
+      "value": "sha256_utf8_first8_hex_mod10",
+      "unit": "algorithm",
+      "basis": "existing_algorithm",
+      "source_refs": [
+        "code/forensics/scripts/bridge_state.py",
+        "任务协议/实验规则与参数表_首批准备接口_v0.1.md"
+      ]
+    },
+    "bucket_counts": {
+      "value": [
+        6,
+        2,
+        1,
+        1
+      ],
+      "unit": "buckets_of_10",
+      "basis": "existing_algorithm",
+      "source_refs": [
+        "code/forensics/scripts/bridge_state.py",
+        "任务协议/实验规则与参数表_首批准备接口_v0.1.md"
+      ]
+    },
+    "labels": {
+      "value": [
+        "train",
+        "selection",
+        "calibration",
+        "test"
+      ],
+      "unit": "ordered_labels",
+      "basis": "existing_algorithm",
+      "source_refs": [
+        "code/forensics/scripts/bridge_state.py",
+        "任务协议/实验规则与参数表_首批准备接口_v0.1.md"
+      ]
+    },
+    "manifest": {
+      "value": null,
+      "unit": "local_path",
+      "basis": "pending",
+      "source_refs": [
+        "任务协议/实验规则与参数表_首批准备接口_v0.1.md",
+        "任务协议/近期任务推进计划_环境定稿到M5_v0.1.md"
+      ]
+    }
+  },
+  "scope": {
+    "component_id": {
+      "value": "P2_C1",
+      "unit": "identifier",
+      "basis": "existing_task",
+      "source_refs": [
+        "任务协议/单柱纵筋屈曲确认任务卡_v0.8.md",
+        "任务协议/实验规则与参数表_首批准备接口_v0.1.md"
+      ]
+    },
+    "geometry_revision": {
+      "value": "mid_tie_column7_2026_10_14",
+      "unit": "identifier",
+      "basis": "existing_synthetic",
+      "source_refs": [
+        "code/forensics/sim/bridge_reference.py",
+        "任务协议/实验规则与参数表_首批准备接口_v0.1.md"
+      ]
+    },
+    "column_bottom_m": {
+      "value": 0.8,
+      "unit": "m",
+      "basis": "existing_synthetic",
+      "source_refs": [
+        "code/forensics/sim/bridge_reference.py",
+        "任务协议/单柱纵筋屈曲确认任务卡_v0.8.md"
+      ]
+    },
+    "column_top_m": {
+      "value": 7.8,
+      "unit": "m",
+      "basis": "existing_synthetic",
+      "source_refs": [
+        "code/forensics/sim/bridge_reference.py",
+        "任务协议/单柱纵筋屈曲确认任务卡_v0.8.md"
+      ]
+    },
+    "full_circumference": {
+      "value": true,
+      "unit": "boolean",
+      "basis": "existing_task",
+      "source_refs": [
+        "任务协议/单柱纵筋屈曲确认任务卡_v0.8.md"
+      ]
+    },
+    "region_count": {
+      "value": 16,
+      "unit": "count",
+      "basis": "existing_task",
+      "source_refs": [
+        "任务协议/单柱纵筋屈曲确认任务卡_v0.8.md"
+      ]
+    },
+    "patch_count": {
+      "value": 144,
+      "unit": "count",
+      "basis": "existing_task",
+      "source_refs": [
+        "任务协议/单柱纵筋屈曲确认任务卡_v0.8.md"
+      ]
+    }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "base_payload": "base_payload.json",
+  "base_payload_sha256": "d7eefcfd473465a2aa26fd199617627e02fd04f3b27ba161885c934c7f6cf213",
+  "case_count": 18,
+  "cases": [
+    {
+      "coverage": "report_retransmission",
+      "file": "cases/case_0001.json",
+      "id": "case_0001",
+      "sha256": "e5aa280bda39f49714260c577b12b16880ae0a4ca25c38e6631cd9dbf50cec43"
+    },
+    {
+      "coverage": "renamed_report_alias",
+      "file": "cases/case_0002.json",
+      "id": "case_0002",
+      "sha256": "ab19fe862fcb619726ce8e94c033c904fed866e26eb8b66182cb7738b268af54"
+    },
+    {
+      "coverage": "same_report_id_conflict",
+      "file": "cases/case_0003.json",
+      "id": "case_0003",
+      "sha256": "b7476e2add4809f8d111b6d7f5c3e3018a45d57297fa3ed340d6ada8d0637f21"
+    },
+    {
+      "coverage": "logical_report_conflict",
+      "file": "cases/case_0004.json",
+      "id": "case_0004",
+      "sha256": "f28a4772c1284b96a16e705e08e80e159d94a7e78608800ba1fb5a67bbe2f85c"
+    },
+    {
+      "coverage": "same_input_processing_rerun",
+      "file": "cases/case_0005.json",
+      "id": "case_0005",
+      "sha256": "a9d452aa945f853ae305259a438db0965f96389b43f7654d6a80fa6dd3660f1c"
+    },
+    {
+      "coverage": "alternate_processor_returns_first",
+      "file": "cases/case_0006.json",
+      "id": "case_0006",
+      "sha256": "ac47f06b478622fc46509aeb9a3ca995b11c21236a74b9bba4c9863320b071f9"
+    },
+    {
+      "coverage": "primary_processing_failed",
+      "file": "cases/case_0007.json",
+      "id": "case_0007",
+      "sha256": "040062e8383bbfe0fff1f7293d89d4b31f3b8dd501d67eed691790c2271f356a"
+    },
+    {
+      "coverage": "new_acquisition_equal_digest",
+      "file": "cases/case_0008.json",
+      "id": "case_0008",
+      "sha256": "6ae3004203875b222827f17e1f85d17d880b8dc40c2ac703027a048f72f85ff3"
+    },
+    {
+      "coverage": "one_acquisition_multiple_patches",
+      "file": "cases/case_0009.json",
+      "id": "case_0009",
+      "sha256": "6b9d517a16e98e9e33b51d77530e4997f5e73d0395f4bd9a7b6e308811d8a076"
+    },
+    {
+      "coverage": "failed_acquisition_no_report",
+      "file": "cases/case_0010.json",
+      "id": "case_0010",
+      "sha256": "356ed3cfb1f1019d5b8b47c15cf319fcab64de565867eefe7f27d3c987a6eacb"
+    },
+    {
+      "coverage": "unknown_data_origin",
+      "file": "cases/case_0011.json",
+      "id": "case_0011",
+      "sha256": "e267b89aacf98fa1e084cdc135dbfd16c72833e7363d93f8043bdc2734abe54b"
+    },
+    {
+      "coverage": "derived_primary_input",
+      "file": "cases/case_0012.json",
+      "id": "case_0012",
+      "sha256": "00b42608d7ef5087b339e1209c3dfb31a23fa7f0e528032c159f0e6b407d8655"
+    },
+    {
+      "coverage": "derived_secondary_not_new_capture",
+      "file": "cases/case_0013.json",
+      "id": "case_0013",
+      "sha256": "c57c2a66e917c12f2534103851566eb9392637e5cd881a48c848a374f345311e"
+    },
+    {
+      "coverage": "multiple_acquisition_input_fusion",
+      "file": "cases/case_0014.json",
+      "id": "case_0014",
+      "sha256": "3ef455521bf972d6f4cc72937dd0f44553b851595bfd45c147d63599cfb8b19d"
+    },
+    {
+      "coverage": "qualification_not_assessed",
+      "file": "cases/case_0015.json",
+      "id": "case_0015",
+      "sha256": "4f8db987e3679d6280e2bb97a26fc50a0fcaa02b349697d5bbb36db5044dcb37"
+    },
+    {
+      "coverage": "quality_outside_frozen_model",
+      "file": "cases/case_0016.json",
+      "id": "case_0016",
+      "sha256": "84208d46a91ddc4e7861e482943e5d65896c9079c38230915cd15ecf95fc0c43"
+    },
+    {
+      "coverage": "primary_qualification_rejection",
+      "file": "cases/case_0017.json",
+      "id": "case_0017",
+      "sha256": "2d2f411b2693a372db9736fee9166b8fa7c0a0afa29477fe03da29b860b28e3b"
+    },
+    {
+      "coverage": "selection_after_report",
+      "file": "cases/case_0018.json",
+      "id": "case_0018",
+      "sha256": "34423374754e1be4997dd53fdd3abfd3ec61ce2f8dac061e2bf86fac2c54cee2"
+    }
+  ],
+  "checkpoint_count": 23,
+  "event_count": 150,
+  "old_fixture_integrity": "old_fixture_integrity.json",
+  "origin": "synthetic_record_level_fixtures_no_sensor_or_simulator_run",
+  "posterior_checkpoints": 8,
+  "profile": "profile.json",
+  "profile_sha256": "c49cfd5f9aad16626a6876eb58e86594f69ddb999b44dd675bc1a3cc9492641b",
+  "schema_version": "h5.provenance.fixtures.v1",
+  "scope_ref": "P2_C1:grid.v1"
+}

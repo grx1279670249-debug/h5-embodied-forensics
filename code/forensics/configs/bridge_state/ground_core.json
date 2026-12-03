@@ -1,0 +1,6 @@
+{
+  "bridge": {"prototype": "four_box_reference_v1", "geometry_revision": "mid_tie_column7_2026_10_14", "pier_height_definition": "clear_column", "pier_height_m": 7.0},
+  "agent_ids": ["ground"], "scope": "ground_core",
+  "platform_profile": "task_conditioned", "max_actions": 24,
+  "time_budget_s": 120.0, "samples_per_axis": 5
+}

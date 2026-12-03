@@ -1,0 +1,14 @@
+{
+  "cutoffs": {
+    "first": 0,
+    "vote": 0,
+    "independent": 90,
+    "h5": 40,
+    "fixed": 39
+  },
+  "calibration_n": 256,
+  "calibrated_summary_sha": "229697b7446b00f35b8f26fc0d5b67cd163a25aecd99ab6c6996ec221212379c",
+  "freeze": "ee5e8c2d0e7f7b99f3872f5dc01d061f130c13b30114f75c53d60f759b64af9b",
+  "decisions_sha": "c2429ac08a244c5682e038f2f8a6af17d58c5c3e349c325b59afa5faf0c50447",
+  "utc": 1795355162.4176047
+}

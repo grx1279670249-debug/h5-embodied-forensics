@@ -1,0 +1,38 @@
+{
+  "actual_actions_or_acquisitions": 0,
+  "authorization_basis": "user approved complete offline execution specification on 2026-10-19",
+  "nominal_quality_is_not_offline_design_quality": true,
+  "nominal_reference_quality": {
+    "pA": 0.8077297746318891,
+    "pB": 0.8141190964215076
+  },
+  "offline_design_quality": "0.80",
+  "paired_groups": 6,
+  "position_selection_rule": "pA=min stable ID among nominal q>=0.80; pB=min stable ID in the same set with different region priority overlap",
+  "prior_values": "canonical decimal texts copied without regeneration or rounding",
+  "private_states_or_design_metadata_are_not_in_inference_payloads": true,
+  "public_pair_files_byte_identical": true,
+  "public_position_binding": {
+    "pA": "P2_C1:shell:r00:s1_1",
+    "pB": "P2_C1:shell:r01:s2_1"
+  },
+  "schema_version": "h5.offline.fixture_provenance.v1",
+  "scope": "complete 144 patches; area normalization must use the complete scope",
+  "source_files": [
+    {
+      "path_relative_to_project": "方案重审交付/2026-10-19_H5数值路线确认/公开先验_候选.json",
+      "sha256": "ff5ca89257c9cb12eaa353ad222a39d5098097e7d531c6a697aadcf66c70dbd7"
+    },
+    {
+      "path_relative_to_project": "方案重审交付/2026-10-19_H5数值路线确认/公开几何输入核查.json",
+      "sha256": "7d313da868a2d3572c85ca09b366365cbd2cc7da317af57019a3d79b0f472ee1"
+    },
+    {
+      "path_relative_to_project": "方案重审交付/2026-10-18_H5固定资格反例设计/固定反例设计.json",
+      "sha256": "477b88e86f96d9695d2b91b6f7168acd122fd1b73a91c6247fa5b00ea078084e"
+    }
+  ],
+  "source_group": "visual_0",
+  "statistical_interpretation": "selected numerical fixtures, not incidence samples or effectiveness evidence",
+  "world_reset_called": false
+}

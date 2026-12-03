@@ -1,0 +1,19 @@
+{
+  "source_study": "2026-11-18_视角相关取证与超声分配",
+  "source_manifest_sha256": "5085ca0c1a69901247104295232fb99c45ddea4349639e73420dce159df4dea3",
+  "approved_protocol_sha256": "9ac8775f974efe8addff0324e48bac2d1cf1d668c68ae262c019df40e8e511d3",
+  "priors": [0.2, 0.5, 0.8],
+  "assumed_mimic": [0, 0.04, 0.08],
+  "nominal_prior": 0.5,
+  "generating_mimic": 0.04,
+  "views": ["near", "far", "left", "right"],
+  "methods": ["prior_only", "independent", "shared"],
+  "assignment_seed": 2026112001,
+  "bootstrap_seed": 2026112002,
+  "bootstrap_draws": 2000,
+  "nominal_tolerance": 1e-10,
+  "gain_tie_tolerance": 1e-12,
+  "interval": "95% pointwise percentile, fixed 1024 positive and 1024 negative, resample whole specimen within class across all paired conditions",
+  "effect": "independent final Brier minus shared final Brier",
+  "case_selection": "At the generating mimic rate under each assumed prior and view, report largest positive and negative second-step shared Brier gains within each truth class where present. At nominal prior/rate also report the most common identical public history observed in both classes per view."
+}

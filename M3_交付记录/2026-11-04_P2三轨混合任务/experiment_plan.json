@@ -1,0 +1,148 @@
+{
+  "schema_version": "h5.p2_mixed_functional_plan.v1",
+  "registered_at_utc": "2026-11-04T11:28:30.336687+00:00",
+  "visibility": "runner_private_never_selector_input",
+  "purpose": "three-task functional integration, not method effectiveness",
+  "worlds": [
+    {
+      "world_index": 0,
+      "global_seed": 2026110460,
+      "scene_id": "mixed_development_0000"
+    },
+    {
+      "world_index": 1,
+      "global_seed": 2026110461,
+      "scene_id": "mixed_development_0001"
+    },
+    {
+      "world_index": 2,
+      "global_seed": 2026110462,
+      "scene_id": "mixed_development_0002"
+    },
+    {
+      "world_index": 3,
+      "global_seed": 2026110463,
+      "scene_id": "mixed_development_0003"
+    }
+  ],
+  "budget_contract": {
+    "reference": {
+      "max_actions": 736,
+      "time_budget_s": 2057.0
+    },
+    "review_room": {
+      "max_actions": 1104,
+      "time_budget_s": 3086.0
+    },
+    "tight": {
+      "max_actions": 553,
+      "time_budget_s": 1543.0
+    }
+  },
+  "policy_id": "task_round_robin",
+  "episodes": [
+    {
+      "episode_id": "episode_0000",
+      "world_index": 0,
+      "budget_id": "tight",
+      "role": "mixed_functional_development",
+      "policy_id": "task_round_robin",
+      "output": "episodes/episode_0000"
+    },
+    {
+      "episode_id": "episode_0001",
+      "world_index": 1,
+      "budget_id": "tight",
+      "role": "mixed_functional_development",
+      "policy_id": "task_round_robin",
+      "output": "episodes/episode_0001"
+    },
+    {
+      "episode_id": "episode_0002",
+      "world_index": 2,
+      "budget_id": "tight",
+      "role": "mixed_functional_development",
+      "policy_id": "task_round_robin",
+      "output": "episodes/episode_0002"
+    },
+    {
+      "episode_id": "episode_0003",
+      "world_index": 3,
+      "budget_id": "tight",
+      "role": "mixed_functional_development",
+      "policy_id": "task_round_robin",
+      "output": "episodes/episode_0003"
+    },
+    {
+      "episode_id": "episode_0004",
+      "world_index": 0,
+      "budget_id": "reference",
+      "role": "mixed_functional_development",
+      "policy_id": "task_round_robin",
+      "output": "episodes/episode_0004"
+    },
+    {
+      "episode_id": "episode_0005",
+      "world_index": 1,
+      "budget_id": "reference",
+      "role": "mixed_functional_development",
+      "policy_id": "task_round_robin",
+      "output": "episodes/episode_0005"
+    },
+    {
+      "episode_id": "episode_0006",
+      "world_index": 2,
+      "budget_id": "reference",
+      "role": "mixed_functional_development",
+      "policy_id": "task_round_robin",
+      "output": "episodes/episode_0006"
+    },
+    {
+      "episode_id": "episode_0007",
+      "world_index": 3,
+      "budget_id": "reference",
+      "role": "mixed_functional_development",
+      "policy_id": "task_round_robin",
+      "output": "episodes/episode_0007"
+    },
+    {
+      "episode_id": "episode_0008",
+      "world_index": 0,
+      "budget_id": "review_room",
+      "role": "mixed_functional_development",
+      "policy_id": "task_round_robin",
+      "output": "episodes/episode_0008"
+    },
+    {
+      "episode_id": "episode_0009",
+      "world_index": 1,
+      "budget_id": "review_room",
+      "role": "mixed_functional_development",
+      "policy_id": "task_round_robin",
+      "output": "episodes/episode_0009"
+    },
+    {
+      "episode_id": "episode_0010",
+      "world_index": 2,
+      "budget_id": "review_room",
+      "role": "mixed_functional_development",
+      "policy_id": "task_round_robin",
+      "output": "episodes/episode_0010"
+    },
+    {
+      "episode_id": "episode_0011",
+      "world_index": 3,
+      "budget_id": "review_room",
+      "role": "mixed_functional_development",
+      "policy_id": "task_round_robin",
+      "output": "episodes/episode_0011"
+    }
+  ],
+  "max_cpu_s": 10800,
+  "phase_cpu_budgets": {
+    "preparation": 2400,
+    "main": 5200,
+    "review": 3200
+  },
+  "worlds_drawn_before_registration": 0
+}

@@ -1,0 +1,447 @@
+{
+  "schema_version": "h5.p2_omission_plan.v1",
+  "registered_at_utc": "2026-11-04T03:40:58.800489+00:00",
+  "visibility": "runner_private_never_selector_input",
+  "policies": [
+    "discovery_greedy",
+    "search_review_risk_greedy",
+    "coverage_count_cost",
+    "first_pass_risk"
+  ],
+  "worlds": [
+    {
+      "world_index": 0,
+      "scene_id": "omission_dev_0000",
+      "global_seed": 2026110400,
+      "role": "new_development"
+    },
+    {
+      "world_index": 1,
+      "scene_id": "omission_dev_0001",
+      "global_seed": 2026110401,
+      "role": "new_development"
+    },
+    {
+      "world_index": 2,
+      "scene_id": "omission_dev_0002",
+      "global_seed": 2026110402,
+      "role": "new_development"
+    },
+    {
+      "world_index": 3,
+      "scene_id": "omission_dev_0003",
+      "global_seed": 2026110403,
+      "role": "new_development"
+    },
+    {
+      "world_index": 4,
+      "scene_id": "omission_dev_0004",
+      "global_seed": 2026110404,
+      "role": "new_development"
+    },
+    {
+      "world_index": 5,
+      "scene_id": "omission_dev_0005",
+      "global_seed": 2026110405,
+      "role": "new_development"
+    },
+    {
+      "world_index": 6,
+      "scene_id": "omission_dev_0006",
+      "global_seed": 2026110406,
+      "role": "new_development"
+    },
+    {
+      "world_index": 7,
+      "scene_id": "omission_dev_0007",
+      "global_seed": 2026110407,
+      "role": "new_development"
+    },
+    {
+      "world_index": 8,
+      "scene_id": "omission_seen_0000",
+      "global_seed": 2026110330,
+      "role": "seen_diagnostic"
+    },
+    {
+      "world_index": 9,
+      "scene_id": "omission_seen_0001",
+      "global_seed": 2026110331,
+      "role": "seen_diagnostic"
+    }
+  ],
+  "episodes": [
+    {
+      "episode_id": "episode_0000",
+      "world_index": 0,
+      "policy_id": "discovery_greedy",
+      "role": "new_development",
+      "shard": 0,
+      "output": "episodes/episode_0000"
+    },
+    {
+      "episode_id": "episode_0001",
+      "world_index": 0,
+      "policy_id": "search_review_risk_greedy",
+      "role": "new_development",
+      "shard": 1,
+      "output": "episodes/episode_0001"
+    },
+    {
+      "episode_id": "episode_0002",
+      "world_index": 0,
+      "policy_id": "coverage_count_cost",
+      "role": "new_development",
+      "shard": 2,
+      "output": "episodes/episode_0002"
+    },
+    {
+      "episode_id": "episode_0003",
+      "world_index": 0,
+      "policy_id": "first_pass_risk",
+      "role": "new_development",
+      "shard": 3,
+      "output": "episodes/episode_0003"
+    },
+    {
+      "episode_id": "episode_0004",
+      "world_index": 1,
+      "policy_id": "discovery_greedy",
+      "role": "new_development",
+      "shard": 0,
+      "output": "episodes/episode_0004"
+    },
+    {
+      "episode_id": "episode_0005",
+      "world_index": 1,
+      "policy_id": "search_review_risk_greedy",
+      "role": "new_development",
+      "shard": 1,
+      "output": "episodes/episode_0005"
+    },
+    {
+      "episode_id": "episode_0006",
+      "world_index": 1,
+      "policy_id": "coverage_count_cost",
+      "role": "new_development",
+      "shard": 2,
+      "output": "episodes/episode_0006"
+    },
+    {
+      "episode_id": "episode_0007",
+      "world_index": 1,
+      "policy_id": "first_pass_risk",
+      "role": "new_development",
+      "shard": 3,
+      "output": "episodes/episode_0007"
+    },
+    {
+      "episode_id": "episode_0008",
+      "world_index": 2,
+      "policy_id": "discovery_greedy",
+      "role": "new_development",
+      "shard": 0,
+      "output": "episodes/episode_0008"
+    },
+    {
+      "episode_id": "episode_0009",
+      "world_index": 2,
+      "policy_id": "search_review_risk_greedy",
+      "role": "new_development",
+      "shard": 1,
+      "output": "episodes/episode_0009"
+    },
+    {
+      "episode_id": "episode_0010",
+      "world_index": 2,
+      "policy_id": "coverage_count_cost",
+      "role": "new_development",
+      "shard": 2,
+      "output": "episodes/episode_0010"
+    },
+    {
+      "episode_id": "episode_0011",
+      "world_index": 2,
+      "policy_id": "first_pass_risk",
+      "role": "new_development",
+      "shard": 3,
+      "output": "episodes/episode_0011"
+    },
+    {
+      "episode_id": "episode_0012",
+      "world_index": 3,
+      "policy_id": "discovery_greedy",
+      "role": "new_development",
+      "shard": 0,
+      "output": "episodes/episode_0012"
+    },
+    {
+      "episode_id": "episode_0013",
+      "world_index": 3,
+      "policy_id": "search_review_risk_greedy",
+      "role": "new_development",
+      "shard": 1,
+      "output": "episodes/episode_0013"
+    },
+    {
+      "episode_id": "episode_0014",
+      "world_index": 3,
+      "policy_id": "coverage_count_cost",
+      "role": "new_development",
+      "shard": 2,
+      "output": "episodes/episode_0014"
+    },
+    {
+      "episode_id": "episode_0015",
+      "world_index": 3,
+      "policy_id": "first_pass_risk",
+      "role": "new_development",
+      "shard": 3,
+      "output": "episodes/episode_0015"
+    },
+    {
+      "episode_id": "episode_0016",
+      "world_index": 4,
+      "policy_id": "discovery_greedy",
+      "role": "new_development",
+      "shard": 0,
+      "output": "episodes/episode_0016"
+    },
+    {
+      "episode_id": "episode_0017",
+      "world_index": 4,
+      "policy_id": "search_review_risk_greedy",
+      "role": "new_development",
+      "shard": 1,
+      "output": "episodes/episode_0017"
+    },
+    {
+      "episode_id": "episode_0018",
+      "world_index": 4,
+      "policy_id": "coverage_count_cost",
+      "role": "new_development",
+      "shard": 2,
+      "output": "episodes/episode_0018"
+    },
+    {
+      "episode_id": "episode_0019",
+      "world_index": 4,
+      "policy_id": "first_pass_risk",
+      "role": "new_development",
+      "shard": 3,
+      "output": "episodes/episode_0019"
+    },
+    {
+      "episode_id": "episode_0020",
+      "world_index": 5,
+      "policy_id": "discovery_greedy",
+      "role": "new_development",
+      "shard": 0,
+      "output": "episodes/episode_0020"
+    },
+    {
+      "episode_id": "episode_0021",
+      "world_index": 5,
+      "policy_id": "search_review_risk_greedy",
+      "role": "new_development",
+      "shard": 1,
+      "output": "episodes/episode_0021"
+    },
+    {
+      "episode_id": "episode_0022",
+      "world_index": 5,
+      "policy_id": "coverage_count_cost",
+      "role": "new_development",
+      "shard": 2,
+      "output": "episodes/episode_0022"
+    },
+    {
+      "episode_id": "episode_0023",
+      "world_index": 5,
+      "policy_id": "first_pass_risk",
+      "role": "new_development",
+      "shard": 3,
+      "output": "episodes/episode_0023"
+    },
+    {
+      "episode_id": "episode_0024",
+      "world_index": 6,
+      "policy_id": "discovery_greedy",
+      "role": "new_development",
+      "shard": 0,
+      "output": "episodes/episode_0024"
+    },
+    {
+      "episode_id": "episode_0025",
+      "world_index": 6,
+      "policy_id": "search_review_risk_greedy",
+      "role": "new_development",
+      "shard": 1,
+      "output": "episodes/episode_0025"
+    },
+    {
+      "episode_id": "episode_0026",
+      "world_index": 6,
+      "policy_id": "coverage_count_cost",
+      "role": "new_development",
+      "shard": 2,
+      "output": "episodes/episode_0026"
+    },
+    {
+      "episode_id": "episode_0027",
+      "world_index": 6,
+      "policy_id": "first_pass_risk",
+      "role": "new_development",
+      "shard": 3,
+      "output": "episodes/episode_0027"
+    },
+    {
+      "episode_id": "episode_0028",
+      "world_index": 7,
+      "policy_id": "discovery_greedy",
+      "role": "new_development",
+      "shard": 0,
+      "output": "episodes/episode_0028"
+    },
+    {
+      "episode_id": "episode_0029",
+      "world_index": 7,
+      "policy_id": "search_review_risk_greedy",
+      "role": "new_development",
+      "shard": 1,
+      "output": "episodes/episode_0029"
+    },
+    {
+      "episode_id": "episode_0030",
+      "world_index": 7,
+      "policy_id": "coverage_count_cost",
+      "role": "new_development",
+      "shard": 2,
+      "output": "episodes/episode_0030"
+    },
+    {
+      "episode_id": "episode_0031",
+      "world_index": 7,
+      "policy_id": "first_pass_risk",
+      "role": "new_development",
+      "shard": 3,
+      "output": "episodes/episode_0031"
+    },
+    {
+      "episode_id": "episode_0032",
+      "world_index": 8,
+      "policy_id": "discovery_greedy",
+      "role": "seen_diagnostic",
+      "shard": 0,
+      "output": "episodes/episode_0032"
+    },
+    {
+      "episode_id": "episode_0033",
+      "world_index": 8,
+      "policy_id": "search_review_risk_greedy",
+      "role": "seen_diagnostic",
+      "shard": 1,
+      "output": "episodes/episode_0033"
+    },
+    {
+      "episode_id": "episode_0034",
+      "world_index": 8,
+      "policy_id": "coverage_count_cost",
+      "role": "seen_diagnostic",
+      "shard": 2,
+      "output": "episodes/episode_0034"
+    },
+    {
+      "episode_id": "episode_0035",
+      "world_index": 8,
+      "policy_id": "first_pass_risk",
+      "role": "seen_diagnostic",
+      "shard": 3,
+      "output": "episodes/episode_0035"
+    },
+    {
+      "episode_id": "episode_0036",
+      "world_index": 9,
+      "policy_id": "discovery_greedy",
+      "role": "seen_diagnostic",
+      "shard": 0,
+      "output": "episodes/episode_0036"
+    },
+    {
+      "episode_id": "episode_0037",
+      "world_index": 9,
+      "policy_id": "search_review_risk_greedy",
+      "role": "seen_diagnostic",
+      "shard": 1,
+      "output": "episodes/episode_0037"
+    },
+    {
+      "episode_id": "episode_0038",
+      "world_index": 9,
+      "policy_id": "coverage_count_cost",
+      "role": "seen_diagnostic",
+      "shard": 2,
+      "output": "episodes/episode_0038"
+    },
+    {
+      "episode_id": "episode_0039",
+      "world_index": 9,
+      "policy_id": "first_pass_risk",
+      "role": "seen_diagnostic",
+      "shard": 3,
+      "output": "episodes/episode_0039"
+    }
+  ],
+  "preflight": [
+    {
+      "episode_id": "preflight_00",
+      "global_seed": 2026110330,
+      "world_index": 8,
+      "policy_id": "coverage_count_cost",
+      "role": "resource_preflight_seen_world",
+      "output": "episodes/preflight_00"
+    },
+    {
+      "episode_id": "preflight_01",
+      "global_seed": 2026110330,
+      "world_index": 8,
+      "policy_id": "first_pass_risk",
+      "role": "resource_preflight_seen_world",
+      "output": "episodes/preflight_01"
+    }
+  ],
+  "contract": {
+    "time_budget_s": 1200.0,
+    "max_requests": 864,
+    "pose_cap": 3,
+    "report_cap_per_position": 32,
+    "component_initial_any_event_probability": 0.5,
+    "independent_component_latents": true,
+    "core_observation_unchanged": true,
+    "agent_prior_variant": "structural",
+    "bridge_probability_enabled": false,
+    "engineering_completion_enabled": false,
+    "first_pass_basis": "actual report_count > 0; not an informative or sufficient evidence guarantee",
+    "guard_zero_risk_fallback": "new report position count per complete nominal cost, stable action ID tie break",
+    "new_world_selection_from_truth": false,
+    "seen_worlds_pooled_with_new": false
+  },
+  "resource_plan": {
+    "total_cpu_s": 10800,
+    "preparation_cpu_s": 1200,
+    "main_cpu_s": 8640,
+    "review_cpu_s": 960,
+    "main_shards": 4,
+    "per_shard_charged_cpu_s": 2160,
+    "parent_reserve_per_invocation_s": 30,
+    "main_worker_cpu_limit_s": 2129,
+    "worker_memory_mib": 4096,
+    "threads_per_worker": 1,
+    "per_shard_output_limit_bytes": 5368709120,
+    "disk_reserve_bytes": 10737418240,
+    "startup_confirmation_only": true,
+    "automatic_retry": false,
+    "orchestration_reserve_within_preparation_s": 30,
+    "supervisor_hard_cpu_s": 20
+  }
+}

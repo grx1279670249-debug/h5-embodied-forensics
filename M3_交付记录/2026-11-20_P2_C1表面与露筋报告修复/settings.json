@@ -1,0 +1,17 @@
+{
+  "schema": "surface_exposure_study.v2",
+  "implementation_revision": 2,
+  "contour_semantics": "Geometry of the apparent candidate is measured equally for genuine and mistaken exposure reports. A hidden buckled bar does not generate a physical shape cue.",
+  "approved_protocol_sha256": "e5fb0d87dd7dd3da56844127aaf8c0e4d4a23a0dae32f68cba578a86263552ff",
+  "old_manifest_sha256": "5085ca0c1a69901247104295232fb99c45ddea4349639e73420dce159df4dea3",
+  "column": "P2_C1",
+  "fixture": "P2_C1:shell:r00:s1_0",
+  "views": ["near","far","left","right"],
+  "relations": {"independent":[0.55,0.55],"positive":[0.70,0.40]},
+  "sensitivity": 0.90, "specificity": 0.95, "prior": 0.50,
+  "seed": 2026112003, "opaque_seed": 2026112004,
+  "bridge_world": "W01", "bridge_arm": "B", "bridge_budget_s": 12663,
+  "bridge_relation": "positive",
+  "frequency_alpha_familywise": 0.001,
+  "numerical_tolerance": 1e-10, "cpu_budget_seconds": 7200, "max_cores": 2
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": "column_public_view_design.v1",
+  "scope": "P2_C1_complete_column",
+  "geometry_revision": "mid_tie_column7_2026_10_14",
+  "mode": "public_geometry_design_only",
+  "normal_offsets_m": [0.5, 1.0, 1.5],
+  "offset_basis": "predeclared_development_sampling_not_camera_calibration_or_optimal_standoff",
+  "q_ref": 0.8,
+  "q_diag": 0.3,
+  "quality_profile": "synthetic_rational_q.v1",
+  "connection_family": "all_reachable_legacy_anchors_six_axis_orders",
+  "camera_platform_relation": "coincident_as_existing_abstract_spatial_platform",
+  "selection_basis": "public_geometry_only",
+  "probability_model_changed": false,
+  "hidden_world_access": false,
+  "execution_enabled": false
+}
