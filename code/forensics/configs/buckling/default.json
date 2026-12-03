@@ -1,4 +1,5 @@
 {
+  "p2_column_engineering": "p2_column_engineering.json",
   "samples_per_axis": 3,
   "max_actions": 32,
   "time_budget_s": 600.0,

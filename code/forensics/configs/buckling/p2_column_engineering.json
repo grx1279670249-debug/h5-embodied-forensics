@@ -1,0 +1,30 @@
+{
+  "schema_version": "h5.p2_column_engineering.v1",
+  "profile_id": "p2_nominal_gravity_spiral_2026_12_03",
+  "geometry_revision": "mid_tie_column7_2026_10_14",
+  "seismic_design_intensity_degree": 8,
+  "component_ids": ["P2_C1", "P2_C2"],
+  "section": {
+    "diameter_m": 1.2,
+    "clear_height_m": 7.0,
+    "nominal_axial_load_ratio": 0.15,
+    "volumetric_spiral_ratio": 0.00567,
+    "axial_reference": "N_base / (Ag * fcd)"
+  },
+  "materials": {
+    "concrete_grade": "C40",
+    "concrete_axial_design_strength_mpa": 18.4,
+    "concrete_axial_characteristic_strength_mpa": 26.8,
+    "spiral_steel_grade": "HRB400",
+    "spiral_tensile_design_strength_mpa": 330.0
+  },
+  "reinforcement": {
+    "extent": "uniform_full_clear_height",
+    "longitudinal_layout": "uniform_circumferential",
+    "longitudinal_bar_count": 24,
+    "longitudinal_bar_diameter_mm": 25.0,
+    "spiral_bar_diameter_mm": 14.0,
+    "spiral_pitch_mm": 100.0,
+    "cover_to_spiral_outer_face_mm": 50.0
+  }
+}

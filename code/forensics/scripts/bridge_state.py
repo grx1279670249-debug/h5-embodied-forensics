@@ -9,6 +9,8 @@ import time
 from dataclasses import asdict,replace
 from pathlib import Path
 
+from forensics.engineering.p2_column import load_p2_column_engineering
+from forensics.engineering.run_config import read_run_settings, write_run_engineering
 from forensics.evidence.bridge_state_contract import write_json,write_jsonl,read_jsonl,replay,public_copy
 from forensics.evaluation.bridge_state_eval import evaluate,aggregate
 from forensics.sim.bridge_state_env import BridgeStateEnv,BridgeStateConfig,InvalidAction
@@ -18,6 +20,8 @@ from forensics.sim.bridge_reference import DrawingBridgeConfig
 from forensics.sim.bridge_agents import AgentConfig
 from forensics.sim.bridge_scenarios import fixed_scenario,SCENARIOS
 from forensics.state.bridge_state import BridgeEvidenceState
+
+DEFAULT_CONFIG = Path(__file__).resolve().parents[1] / 'configs/bridge_state/default.json'
 
 
 def choose_action(start,state,policy,rng):
@@ -34,7 +38,7 @@ def choose_action(start,state,policy,rng):
     return dict(type='inspect',agent_id=c['agent_id'],action_id=c['id'])
 
 
-def run_episode(env,seed=0,episode_id='episode_000',policy='random',actions=None,reset_kwargs=None,out=None):
+def run_episode(env,seed=0,episode_id='episode_000',policy='random',actions=None,reset_kwargs=None,out=None,*,engineering=None):
     started=time.perf_counter();start=env.reset(seed,episode_id=episode_id,**(reset_kwargs or {}));state=BridgeEvidenceState(start)
     results=[];model_inputs=[];rng=random.Random(seed+991);invalid=0
     script=None if actions is None else iter(actions)
@@ -66,6 +70,7 @@ def run_episode(env,seed=0,episode_id='episode_000',policy='random',actions=None
         out=Path(out)
         if out.exists():raise FileExistsError('output already exists; preserve previous run: '+str(out))
         (out/'public').mkdir(parents=True);(out/'private').mkdir()
+        write_run_engineering(out, engineering)
         write_json(out/'public/start.json',start);write_jsonl(out/'public/executions.jsonl',results)
         write_jsonl(out/'public/model_inputs.jsonl',model_inputs)
         write_json(out/'public/end.json',end);write_json(out/'private/truth.json',private)
@@ -92,7 +97,7 @@ def run_episode(env,seed=0,episode_id='episode_000',policy='random',actions=None
 
 def code_hash():
     root=Path(__file__).resolve().parents[1]
-    files=sorted(p for folder in ('sim','evidence','state','evaluation','scripts') for p in (root/folder).glob('*.py'))
+    files=sorted(p for folder in ('sim','evidence','state','evaluation','scripts','engineering') for p in (root/folder).glob('*.py'))
     h=hashlib.sha256()
     for p in files:h.update(str(p.relative_to(root)).encode());h.update(p.read_bytes())
     return h.hexdigest()
@@ -103,9 +108,8 @@ def split_for_base(base_scene_id:str) -> str:
     return 'train' if bucket<6 else 'selection' if bucket<8 else 'calibration' if bucket==8 else 'test'
 
 
-def load_config(path):
-    if path is None:return BridgeStateConfig(bridge=DrawingBridgeConfig())
-    data=json.loads(Path(path).read_text())
+def _read_config(path):
+    data, profile_path = read_run_settings(path, DEFAULT_CONFIG)
     if 'bridge' in data:
         cls=DrawingBridgeConfig if data['bridge'].get('prototype')=='four_box_reference_v1' else BridgeConfig
         if cls is DrawingBridgeConfig:
@@ -117,7 +121,19 @@ def load_config(path):
     if 'observation' in data:data['observation']=ObservationConfig(**data['observation'])
     if 'agent_ids' in data:data['agent_ids']=tuple(data['agent_ids'])
     if 'agent_configs' in data:data['agent_configs']=tuple(AgentConfig(**a) for a in data['agent_configs'])
-    return BridgeStateConfig(**data)
+    return BridgeStateConfig(**data), profile_path
+
+
+def load_config(path):
+    config, _ = _read_config(path)
+    return config
+
+
+def load_environment(path=None):
+    config, profile_path = _read_config(path)
+    env = BridgeStateEnv(config)
+    engineering = None if profile_path is None else load_p2_column_engineering(env._geometry, profile_path)
+    return env, engineering
 
 
 def main():
@@ -134,14 +150,17 @@ def main():
         else:result=evaluate(start['task'],json.loads((source/'private/truth.json').read_text()),json.loads((source/'public/end.json').read_text()))
         print(json.dumps(result,ensure_ascii=False,allow_nan=False));return
     if args.out is None:parser.error('--out required')
-    if args.command=='run':
-        result=run_episode(BridgeStateEnv(load_config(args.config)),args.seed,policy=args.policy,out=args.out)
-        print(json.dumps(result['metrics'],ensure_ascii=False));return
     if args.out.exists():raise FileExistsError('refuse overwrite: '+str(args.out))
+    if args.command != 'fixed-suite':
+        env, engineering = load_environment(args.config)
+    if args.command=='run':
+        result=run_episode(env,args.seed,policy=args.policy,out=args.out,engineering=engineering)
+        print(json.dumps(result['metrics'],ensure_ascii=False));return
     args.out.mkdir(parents=True)
     if args.command=='generate':
-        env=BridgeStateEnv(load_config(args.config));start=env.reset(args.seed)
+        start=env.reset(args.seed)
         (args.out/'public').mkdir();(args.out/'private').mkdir()
+        write_run_engineering(args.out, engineering)
         write_json(args.out/'public/start.json',start);write_json(args.out/'private/truth.json',env._evaluation_snapshot())
         print('Generated public task and separately stored private world');return
     metrics=[];manifest=[]
@@ -152,9 +171,8 @@ def main():
             metrics.append(result['metrics']);manifest.append(dict(public_id=f'episode_{index:03d}',scenario=sid,description=SCENARIOS[sid],seed=100+index))
     else:
         if args.episodes<1:parser.error('positive episode count required')
-        env=BridgeStateEnv(load_config(args.config))
         for i in range(args.episodes):
-            result=run_episode(env,args.seed+i,f'episode_{i:04d}',args.policy,out=args.out/f'episode_{i:04d}')
+            result=run_episode(env,args.seed+i,f'episode_{i:04d}',args.policy,out=args.out/f'episode_{i:04d}',engineering=engineering)
             metrics.append(result['metrics']);manifest.append(dict(public_id=f'episode_{i:04d}',base_scene=f'base_{args.seed+i}',seed=args.seed+i,
                 split=split_for_base(f'base_{args.seed+i}')))
     write_json(args.out/'private_manifest.json',manifest);write_json(args.out/'aggregate.json',aggregate(metrics))

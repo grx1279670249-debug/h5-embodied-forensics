@@ -16,6 +16,12 @@ code/forensics/.venv/bin/python -B -m pytest code/forensics/tests/test_buckling.
 
 默认配置在 `configs/buckling/default.json`。`--prior informative|uniform|miscalibrated` 改变公开先验，保持相同种子的物理世界；改变模态机会时，同动作重复编号的随机残差仍使用稳定分流。新单柱任务采用单个抽象空间平台，相机不自主操作探头；超声请求由另列的辅助执行方完成。
 
+## P2 双柱工程参数
+
+P2_C1 和 P2_C2 共用一组名义工况。两柱的柱径均为 1.20 m，净高 7.00 m，柱脚轴压比 0.15，地上全柱的体积配箍率为 0.567%（配置中的无量纲值为 0.00567）。[工程参数 JSON](../../configs/buckling/p2_column_engineering.json) · [取值与复算说明](../../../../数值模拟/P2墩柱仿真参数说明.docx)
+
+单柱默认与短测配置、桥梁状态级默认与整桥配置通过 `p2_column_engineering` 引用同一个文件，路径相对于所选配置。启动时核对两根实际柱面的尺寸，并按材料和配筋计算单柱轴压力、螺旋箍中心线直径与实配体积配箍率。`generate`、`run` 和 `smoke` 会将当次使用的参数与派生量写入每个回合的 `private/p2_column_engineering.json`。这些参数描述仿真工况；屈曲事件生成和停止推断仍采用各自已登记的模型。旧预设省略该字段时沿用原工况。
+
 ## 模块职责
 
 | 模块 | 职责 |

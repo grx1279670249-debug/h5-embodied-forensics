@@ -8,6 +8,8 @@ import random
 from dataclasses import asdict
 from pathlib import Path
 
+from forensics.engineering.p2_column import load_p2_column_engineering
+from forensics.engineering.run_config import read_run_settings, write_run_engineering
 from forensics.sim.buckling_env import BucklingEnv, BucklingConfig
 from forensics.sim.buckling_world import WorldConfig
 from forensics.state.buckling_state import BucklingEvidenceLedger
@@ -35,7 +37,7 @@ def choose_action(start, ledger, policy, rng):
 
 
 def run_episode(env, seed=0, episode_id='episode_000', *, policy='visual_sequence',
-                actions=None, reset_kwargs=None, out=None):
+                actions=None, reset_kwargs=None, out=None, engineering=None):
     if out is not None and Path(out).exists():
         raise FileExistsError('refuse overwrite: ' + str(out))
     start = env.reset(seed, episode_id=episode_id, **(reset_kwargs or {}))
@@ -68,19 +70,30 @@ def run_episode(env, seed=0, episode_id='episode_000', *, policy='visual_sequenc
             split=split_for_base(f'buckling_base_{seed}'), config=asdict(env.config), policy=policy,
             code_hash=code_hash(), pairing='same base scene and per-action occurrence noise; group all variants together',
             interpretation='functional development run; no H5 training or risk calibration'))
+        write_run_engineering(out, engineering)
         manifest = {str(p.relative_to(out)):hashlib.sha256(p.read_bytes()).hexdigest()
                     for p in sorted(out.rglob('*')) if p.is_file()}
         write_json(out/'private/artifact_sha256.json', manifest)
     return result
 
 
-def load_config(path):
-    if path is None:
-        return BucklingConfig()
-    data = json.loads(Path(path).read_text())
+def _run_config(path):
+    default = Path(__file__).resolve().parents[1] / 'configs/buckling/default.json'
+    data, profile_path = read_run_settings(path, default)
     if 'world' in data:
         data['world'] = WorldConfig(**data['world'])
-    return BucklingConfig(**data)
+    return BucklingConfig(**data), profile_path
+
+
+def load_config(path):
+    return _run_config(path)[0]
+
+
+def load_environment(path=None):
+    config, profile_path = _run_config(path)
+    env = BucklingEnv(config)
+    engineering = None if profile_path is None else load_p2_column_engineering(env._geometry, profile_path)
+    return env, engineering
 
 
 def main():
@@ -104,21 +117,24 @@ def main():
     if args.command=='fixed-suite':
         from forensics.scripts.buckling_delivery import deliver
         print(json.dumps(deliver(args.out),ensure_ascii=False,allow_nan=False)); return
-    cfg = load_config(args.config); env = BucklingEnv(cfg)
+    env, engineering = load_environment(args.config)
     if args.command=='generate':
         start = env.reset(args.seed, prior_mode=args.prior)
         (args.out/'public').mkdir(parents=True); (args.out/'private').mkdir()
         write_json(args.out/'public/start.json', start); write_json(args.out/'private/truth.json', env._evaluation_snapshot())
+        write_run_engineering(args.out, engineering)
         print('Generated public scope/prior and isolated private three-layer world'); return
     if args.command=='run':
-        result = run_episode(env, args.seed, policy=args.policy, reset_kwargs={'prior_mode':args.prior}, out=args.out)
+        result = run_episode(env, args.seed, policy=args.policy, reset_kwargs={'prior_mode':args.prior},
+                             out=args.out, engineering=engineering)
         print(json.dumps(result['metrics'], ensure_ascii=False, allow_nan=False)); return
     if args.episodes < 1: parser.error('positive --episodes required')
     args.out.mkdir(parents=True)
     metrics = []; manifest = []
     for index in range(args.episodes):
         seed = args.seed+index; eid = f'episode_{index:04d}'; base = f'buckling_base_{seed}'
-        result = run_episode(env, seed, eid, policy=args.policy, reset_kwargs={'prior_mode':args.prior}, out=args.out/eid)
+        result = run_episode(env, seed, eid, policy=args.policy, reset_kwargs={'prior_mode':args.prior},
+                             out=args.out/eid, engineering=engineering)
         metrics.append(result['metrics'])
         manifest.append(dict(public_id=eid, seed=seed, base_scene_id=base, split=split_for_base(base)))
     summary = aggregate(metrics)
