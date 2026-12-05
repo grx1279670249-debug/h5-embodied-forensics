@@ -1,0 +1,38 @@
+{
+  "rows": 1400,
+  "verified": 0,
+  "missing_specimen_parameters": [],
+  "excluded_or_unrankable_verified_rows": 0,
+  "stages": [],
+  "metrics": {
+    "progression": {
+      "positive_stages": 0,
+      "specimens": 0,
+      "estimates": null,
+      "cluster_ci95": null
+    },
+    "fixed": {
+      "positive_stages": 0,
+      "specimens": 0,
+      "estimates": null,
+      "cluster_ci95": null
+    },
+    "random": {
+      "positive_stages": 0,
+      "specimens": 0,
+      "estimates": null,
+      "cluster_ci95": null
+    },
+    "extent": {
+      "positive_stages": 0,
+      "specimens": 0,
+      "estimates": null,
+      "cluster_ci95": null
+    }
+  },
+  "metrics_by_specimen_split": {},
+  "tie_seed": 20261205,
+  "cluster_seed": 20261206,
+  "zones_sha256": "0e4c54fa49a2bce6976d7158a60070556608b9e4e7da2a28d03422684346218c",
+  "specimens_sha256": null
+}

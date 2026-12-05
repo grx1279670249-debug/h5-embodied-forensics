@@ -1,0 +1,393 @@
+{
+  "schema": "h5.progression.examples.v1",
+  "unit": "one P2_C1 column, each report from a different capture",
+  "config_sha256": "309869f683fadc52ac7ae04a4f605e44ce3f2d4c5738a890f79b8687520beb7f",
+  "node_sha256": "c4ebeb42a2b0e5c56dd5e06cf53c9474dd2d7941b9940f66b06a33a63c57c7f9",
+  "mu_z": 0.3183934046235027,
+  "quadrature": [
+    "geometry_aware",
+    40
+  ],
+  "bearing_mu_d": 0.2,
+  "fixed_tie_rule": "cardinal-angle distance rounded at 12 decimals then registered patch ID",
+  "faces": {
+    "bottom_y": [
+      "P2_C1:shell:r00:s0_2",
+      "P2_C1:shell:r08:s0_2"
+    ],
+    "top_y": [
+      "P2_C1:shell:r03:s2_2",
+      "P2_C1:shell:r11:s2_2"
+    ],
+    "bottom_x": [
+      "P2_C1:shell:r00:s0_0",
+      "P2_C1:shell:r04:s0_2"
+    ]
+  },
+  "T10": {
+    "no_evidence": {
+      "acquired": [],
+      "trust": 0.5000000000000001,
+      "any": 0.5,
+      "direction": {
+        "T": 0.33333333333333326,
+        "B": 0.33333333333333326,
+        "L": 0.33333333333333326
+      },
+      "demand": {
+        "P2_C1": {
+          "mean": 0.3183934046235053,
+          "q10": -0.4922433804523209,
+          "q50": 0.2656534458753721,
+          "q90": 1.0781645024927324
+        }
+      },
+      "top3": [
+        {
+          "patch_id": "P2_C1:shell:r03:s2_2",
+          "score": 0.0744607610429585
+        },
+        {
+          "patch_id": "P2_C1:shell:r07:s2_0",
+          "score": 0.0744607610429585
+        },
+        {
+          "patch_id": "P2_C1:shell:r11:s2_2",
+          "score": 0.0744607610429585
+        }
+      ],
+      "adaptive_patch": {
+        "P2_C1:shell:r00:s0_2": 0.10694788999204413,
+        "P2_C1:shell:r08:s0_2": 0.10694788999204413,
+        "P2_C1:shell:r03:s2_2": 0.13538320189628816,
+        "P2_C1:shell:r11:s2_2": 0.13538320189628816,
+        "P2_C1:shell:r00:s0_0": 0.01853012600837449,
+        "P2_C1:shell:r04:s0_2": 0.01853012600837447
+      },
+      "adaptive_spall": {
+        "P2_C1:shell:r00:s0_2": 0.22638539754913323,
+        "P2_C1:shell:r08:s0_2": 0.2263853975491332,
+        "P2_C1:shell:r03:s2_2": 0.29519518783828125,
+        "P2_C1:shell:r11:s2_2": 0.29519518783828125,
+        "P2_C1:shell:r00:s0_0": 0.09350868459921197,
+        "P2_C1:shell:r04:s0_2": 0.09350868459921194
+      }
+    },
+    "bottom_y_seen": {
+      "acquired": [
+        {
+          "patch": "P2_C1:shell:r00:s0_2",
+          "quality": 0.8,
+          "report": "seen"
+        },
+        {
+          "patch": "P2_C1:shell:r08:s0_2",
+          "quality": 0.8,
+          "report": "seen"
+        }
+      ],
+      "trust": 0.9399257320350793,
+      "any": 0.9323940914622477,
+      "direction": {
+        "T": 0.49634566300612265,
+        "B": 0.49870600531454035,
+        "L": 0.004948331679337004
+      },
+      "demand": {
+        "P2_C1": {
+          "mean": 0.7778194599346165,
+          "q10": 0.16639394656681805,
+          "q50": 0.6934709436402557,
+          "q90": 1.2970602713994164
+        }
+      },
+      "top3": [
+        {
+          "patch_id": "P2_C1:shell:r03:s2_2",
+          "score": 0.3330693690118366
+        },
+        {
+          "patch_id": "P2_C1:shell:r11:s2_2",
+          "score": 0.3330693690118366
+        },
+        {
+          "patch_id": "P2_C1:shell:r07:s2_0",
+          "score": 0.33306936901183654
+        }
+      ],
+      "adaptive_patch": {
+        "P2_C1:shell:r00:s0_2": 0.5907908470908037,
+        "P2_C1:shell:r08:s0_2": 0.5907908470908037,
+        "P2_C1:shell:r03:s2_2": 0.6055806709306119,
+        "P2_C1:shell:r11:s2_2": 0.6055806709306119,
+        "P2_C1:shell:r00:s0_0": 0.08741173672232833,
+        "P2_C1:shell:r04:s0_2": 0.08741173672232823
+      },
+      "adaptive_spall": {
+        "P2_C1:shell:r00:s0_2": 0.9474837130442592,
+        "P2_C1:shell:r08:s0_2": 0.9474837130442592,
+        "P2_C1:shell:r03:s2_2": 0.874905035414641,
+        "P2_C1:shell:r11:s2_2": 0.874905035414641,
+        "P2_C1:shell:r00:s0_0": 0.1927050883587732,
+        "P2_C1:shell:r04:s0_2": 0.192705088358773
+      }
+    },
+    "top_y_seen_bottom_y_not_seen": {
+      "acquired": [
+        {
+          "patch": "P2_C1:shell:r03:s2_2",
+          "quality": 0.8,
+          "report": "seen"
+        },
+        {
+          "patch": "P2_C1:shell:r11:s2_2",
+          "quality": 0.8,
+          "report": "seen"
+        },
+        {
+          "patch": "P2_C1:shell:r00:s0_2",
+          "quality": 0.8,
+          "report": "not_seen"
+        },
+        {
+          "patch": "P2_C1:shell:r08:s0_2",
+          "quality": 0.8,
+          "report": "not_seen"
+        }
+      ],
+      "trust": 0.8447043428962522,
+      "any": 0.739802323599012,
+      "direction": {
+        "T": 0.49583505712152587,
+        "B": 0.49185528409526774,
+        "L": 0.012309658783206081
+      },
+      "demand": {
+        "P2_C1": {
+          "mean": 0.2130158422562492,
+          "q10": -0.27417245007489377,
+          "q50": 0.16639394656681805,
+          "q90": 0.6934709436402557
+        }
+      },
+      "top3": [
+        {
+          "patch_id": "P2_C1:shell:r03:s2_2",
+          "score": 0.15342519835495877
+        },
+        {
+          "patch_id": "P2_C1:shell:r11:s2_2",
+          "score": 0.15342519835495877
+        },
+        {
+          "patch_id": "P2_C1:shell:r07:s2_0",
+          "score": 0.13220042952843813
+        }
+      ],
+      "adaptive_patch": {
+        "P2_C1:shell:r00:s0_2": 0.08184584986181322,
+        "P2_C1:shell:r08:s0_2": 0.08184584986181322,
+        "P2_C1:shell:r03:s2_2": 0.27895490609992496,
+        "P2_C1:shell:r11:s2_2": 0.27895490609992496,
+        "P2_C1:shell:r00:s0_0": 0.023972718026992773,
+        "P2_C1:shell:r04:s0_2": 0.023972718026992735
+      },
+      "adaptive_spall": {
+        "P2_C1:shell:r00:s0_2": 0.15587835889394125,
+        "P2_C1:shell:r08:s0_2": 0.15587835889394125,
+        "P2_C1:shell:r03:s2_2": 0.9079575793506969,
+        "P2_C1:shell:r11:s2_2": 0.9079575793506969,
+        "P2_C1:shell:r00:s0_0": 0.09907654384320604,
+        "P2_C1:shell:r04:s0_2": 0.09907654384320597
+      }
+    }
+  },
+  "T5": [
+    {
+      "bearing_mu_d": 0.2,
+      "theta_cap": 0.030333333333333327,
+      "node_sha256": "c4ebeb42a2b0e5c56dd5e06cf53c9474dd2d7941b9940f66b06a33a63c57c7f9",
+      "prior": {
+        "T": 0.33333333333333326,
+        "B": 0.33333333333333326,
+        "L": 0.33333333333333326
+      },
+      "one_top_y_seen": {
+        "T": 0.48162878456922487,
+        "B": 0.48162878456922487,
+        "L": 0.03674243086155003
+      },
+      "bottom_x_pair_seen": {
+        "T": 0.3439483987808165,
+        "B": 0.5222577679777888,
+        "L": 0.13379383324139466
+      },
+      "bottom_x_seen_and_top_y_actually_not_seen": {
+        "T": 0.10258520470685792,
+        "B": 0.21256464420844226,
+        "L": 0.6848501510847004
+      },
+      "T_increased": true,
+      "L_increased": false
+    },
+    {
+      "bearing_mu_d": 0.25,
+      "theta_cap": null,
+      "node_sha256": "8d229c03e16b41bcfb17f9cca0ef0f1d80b7c1fb1c89d184de3a260616473b5d",
+      "prior": {
+        "T": 0.33333333333333326,
+        "B": 0.33333333333333326,
+        "L": 0.33333333333333326
+      },
+      "one_top_y_seen": {
+        "T": 0.4764715420582688,
+        "B": 0.4764715420582688,
+        "L": 0.04705691588346242
+      },
+      "bottom_x_pair_seen": {
+        "T": 0.03895678580201302,
+        "B": 0.5027207503049661,
+        "L": 0.45832246389302117
+      },
+      "bottom_x_seen_and_top_y_actually_not_seen": {
+        "T": 0.010308705177852706,
+        "B": 0.08263153618613983,
+        "L": 0.9070597586360075
+      },
+      "T_increased": true,
+      "L_increased": true
+    }
+  ],
+  "T3_all_signed_faces": {
+    "fixed": {
+      "comparisons": 864,
+      "negative_changes": 0,
+      "largest_violation": null,
+      "by_report": {
+        "seen": {
+          "wrong_sign": 0,
+          "tested": 432
+        },
+        "not_seen": {
+          "wrong_sign": 0,
+          "tested": 432
+        }
+      },
+      "same_azimuth_and_inside_face": {
+        "wrong_sign": 0,
+        "tested": 112,
+        "largest_violation": null
+      },
+      "minimum_signed_improvement": 6.464041785336338e-06
+    },
+    "adaptive": {
+      "comparisons": 864,
+      "negative_changes": 152,
+      "largest_violation": {
+        "hinge": "L",
+        "origin": 0.0,
+        "face_rad": 0.0,
+        "observed": "P2_C1:shell:r00:s0_1",
+        "other": "P2_C1:shell:r00:s2_1",
+        "report": "seen",
+        "prior": 0.0019762896453556535,
+        "posterior": 0.0011652479179982546,
+        "weight_before": 0.5000000000000001,
+        "weight_after": 0.7125587060283607,
+        "by_branch": {
+          "structural": [
+            1.0120750830012326e-08,
+            8.687031717783611e-09
+          ],
+          "fallback": [
+            0.0039525691699604775,
+            0.004053842479894849
+          ]
+        }
+      },
+      "by_report": {
+        "seen": {
+          "wrong_sign": 76,
+          "tested": 432
+        },
+        "not_seen": {
+          "wrong_sign": 76,
+          "tested": 432
+        }
+      },
+      "same_azimuth_and_inside_face": {
+        "wrong_sign": 16,
+        "tested": 112,
+        "largest_violation": {
+          "hinge": "L",
+          "origin": 0.0,
+          "face_rad": 0.0,
+          "observed": "P2_C1:shell:r00:s0_0",
+          "other": "P2_C1:shell:r00:s2_0",
+          "report": "seen",
+          "prior": 0.0019762938302523747,
+          "posterior": 0.0018386274980508985,
+          "weight_before": 0.5000000000000001,
+          "weight_after": 0.5464507717383058,
+          "by_branch": {
+            "structural": [
+              1.8490544272620883e-08,
+              1.8976640995578686e-08
+            ],
+            "fallback": [
+              0.0039525691699604775,
+              0.004053842479894849
+            ]
+          },
+          "signed_delta": -0.00013766633220147623
+        }
+      },
+      "minimum_signed_improvement": -0.0008110417273573989
+    }
+  },
+  "T3_independent_continuous_check": {
+    "largest": {
+      "prior": 0.001976289645355652,
+      "posterior": 0.001165247917998237,
+      "trust": 0.7125587060283607,
+      "structural": {
+        "prior": 1.012075083001241e-08,
+        "likelihood": 0.2806497640466398,
+        "posterior": 8.68703171778368e-09
+      },
+      "fallback": {
+        "prior": 0.003952569169960474,
+        "likelihood": 0.11321218960335129,
+        "posterior": 0.004053842479894787
+      },
+      "max_norm_quadrature_error": 1.4439295109723967e-14,
+      "mu_z_input": 0.3183934046235027,
+      "observed": "P2_C1:shell:r00:s0_1",
+      "other": "P2_C1:shell:r00:s2_1",
+      "report": "seen",
+      "maximum_absolute_difference": 1.7564075194265172e-17
+    },
+    "strict_same_azimuth": {
+      "prior": 0.0019762938302523734,
+      "posterior": 0.0018386274980508705,
+      "trust": 0.5464507717383058,
+      "structural": {
+        "prior": 1.8490544272621032e-08,
+        "likelihood": 0.13640170575538751,
+        "posterior": 1.8976640995578855e-08
+      },
+      "fallback": {
+        "prior": 0.003952569169960474,
+        "likelihood": 0.11321218960335129,
+        "posterior": 0.004053842479894787
+      },
+      "max_norm_quadrature_error": 6.114839750398871e-15,
+      "mu_z_input": 0.3183934046235027,
+      "observed": "P2_C1:shell:r00:s0_0",
+      "other": "P2_C1:shell:r00:s2_0",
+      "report": "seen",
+      "maximum_absolute_difference": 2.7972416050126014e-17
+    }
+  },
+  "T3_counting_rule": "Unique ordered observed and evaluated patches per seen/not_seen reading, with height overlap in the same hinge and center angle within 45 degrees of its signed loading axis. Duplicate hinge memberships count once. Strict-azimuth subset also requires equal angular intervals and excludes the 45-degree boundary."
+}

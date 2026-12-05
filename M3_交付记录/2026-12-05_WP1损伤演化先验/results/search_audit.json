@@ -1,0 +1,46 @@
+{
+  "schema": "h5.progression.paired_trace_audit.v1",
+  "pass": true,
+  "study_file_sha256": "cc290767c91a1d7170ae22fe0524f8053e22a5f655fbae59b31db889f3bcea72",
+  "protocol_file_sha256": "6527f78cd0ce353f17feb7c2c62ddd28ba1a015cf716c8004d359355fcbb509f",
+  "panel_file_sha256": "be1e6389932b499b4b85568dfad4db0c50143c44dfb5f891ba7273a1a1760806",
+  "auditor_file_sha256": "9566da237ba53808f35934aa9de287d49a6d797beb0fc4b9cf606f0418483e70",
+  "settings": {
+    "capped": {
+      "worlds": 192,
+      "positive": 86,
+      "reachable_positive": 82,
+      "arms": 17,
+      "rankings_recomputed": 3264,
+      "replayed_histories": 3840,
+      "public_readouts_shared_and_matched": 4056,
+      "distinct_near_readouts": 5160,
+      "paired_estimates_and_bootstrap_intervals": 120,
+      "private_trace_set_sha256": "3974aba540acaf30e31721360d8d07d576849a24e874c5e4f73d3f243c6ac6c9"
+    },
+    "junction": {
+      "worlds": 192,
+      "positive": 96,
+      "reachable_positive": 95,
+      "arms": 6,
+      "rankings_recomputed": 1152,
+      "replayed_histories": 1728,
+      "public_readouts_shared_and_matched": 3850,
+      "distinct_near_readouts": 5366,
+      "paired_estimates_and_bootstrap_intervals": 43,
+      "private_trace_set_sha256": "bcdd0e95b7df63b0a2a944d2bba637919883dfca80f327ca75bbaf3da12a5a67"
+    },
+    "uncapped": {
+      "worlds": 192,
+      "positive": 94,
+      "reachable_positive": 89,
+      "arms": 6,
+      "rankings_recomputed": 1152,
+      "replayed_histories": 1728,
+      "public_readouts_shared_and_matched": 3509,
+      "distinct_near_readouts": 5707,
+      "paired_estimates_and_bootstrap_intervals": 43,
+      "private_trace_set_sha256": "25d1bed7959c93849a9d4e28c61958adb628f481a8e6f4119b5e10df66b90496"
+    }
+  }
+}

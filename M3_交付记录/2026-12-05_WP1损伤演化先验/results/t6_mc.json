@@ -1,0 +1,5882 @@
+{
+  "schema": "h5.progression.t6_mc.v1",
+  "worlds": 1000000,
+  "seed": 512052026,
+  "batch_size": 2048,
+  "numpy": "2.5.3",
+  "world_config_sha256": "ea36df85feadef81c2287f0470424e3b7e27268f7043d8af9211e5da42e93837",
+  "world_calibrated_mu": 0.31839340462081733,
+  "agent_config_sha256": "309869f683fadc52ac7ae04a4f605e44ce3f2d4c5738a890f79b8687520beb7f",
+  "agent_calibrated_mu": 0.3183934046235027,
+  "agent_node_table_sha256": "c4ebeb42a2b0e5c56dd5e06cf53c9474dd2d7941b9940f66b06a33a63c57c7f9",
+  "target": "structural branch, complete P2_C1, every registered patch",
+  "interval_method": "two-sided exact binomial, Bonferroni across all outcomes and cases",
+  "familywise_alpha": 0.01,
+  "registered_evidence": [
+    {
+      "patch_id": "P2_C1:shell:r00:s0_2",
+      "quality": 0.8,
+      "report": "seen"
+    },
+    {
+      "patch_id": "P2_C1:shell:r03:s2_2",
+      "quality": 0.6,
+      "report": "not_seen"
+    }
+  ],
+  "checks": {
+    "unconditional": {
+      "accepted_worlds": 1000000,
+      "outside": [],
+      "metrics": {
+        "any": {
+          "count": 499766,
+          "empirical": 0.499766,
+          "posterior": 0.49999999999999994,
+          "ci": [
+            0.49761579539331013,
+            0.5019162105320343
+          ],
+          "in_interval": true
+        },
+        "direction/T": {
+          "count": 333281,
+          "empirical": 0.333281,
+          "posterior": 0.33333333333333326,
+          "ci": [
+            0.33125592590402003,
+            0.3353102958384997
+          ],
+          "in_interval": true
+        },
+        "direction/B": {
+          "count": 333105,
+          "empirical": 0.333105,
+          "posterior": 0.33333333333333326,
+          "ci": [
+            0.33108019591751364,
+            0.33513403028196675
+          ],
+          "in_interval": true
+        },
+        "direction/L": {
+          "count": 333614,
+          "empirical": 0.333614,
+          "posterior": 0.33333333333333326,
+          "ci": [
+            0.33158841589577454,
+            0.3356437974139748
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r00:s0_0": {
+          "count": 32888,
+          "empirical": 0.032888,
+          "posterior": 0.03310768284678849,
+          "ci": [
+            0.03212663318681585,
+            0.033661202188121485
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r00:s0_1": {
+          "count": 143117,
+          "empirical": 0.143117,
+          "posterior": 0.14317976095560786,
+          "ci": [
+            0.14161539409990023,
+            0.14462764419040225
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r00:s0_2": {
+          "count": 209616,
+          "empirical": 0.209616,
+          "posterior": 0.20994321081412773,
+          "ci": [
+            0.20786916406864697,
+            0.21137018959752854
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r00:s1_0": {
+          "count": 17231,
+          "empirical": 0.017231,
+          "posterior": 0.017167906766176744,
+          "ci": [
+            0.016677113128484324,
+            0.017797123189789286
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r00:s1_1": {
+          "count": 84740,
+          "empirical": 0.08474,
+          "posterior": 0.08436416851500396,
+          "ci": [
+            0.0835473897740614,
+            0.08594312825256623
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r00:s1_2": {
+          "count": 134382,
+          "empirical": 0.134382,
+          "posterior": 0.13429040748422863,
+          "ci": [
+            0.1329197574953063,
+            0.1358535021337066
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r00:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 1.8490544272620883e-08,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r00:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 1.0120750830012326e-08,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r00:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 1.750957277575518e-09,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r01:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r01:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r01:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r01:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r01:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r01:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r01:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r01:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r01:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r02:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r02:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r02:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r02:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r02:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r02:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r02:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r02:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r02:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r03:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r03:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r03:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r03:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r03:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r03:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r03:s2_0": {
+          "count": 47762,
+          "empirical": 0.047762,
+          "posterior": 0.0479520686801726,
+          "ci": [
+            0.046850315904276144,
+            0.048685140842124684
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r03:s2_1": {
+          "count": 187090,
+          "empirical": 0.18709,
+          "posterior": 0.1868676055762783,
+          "ci": [
+            0.1854167574139942,
+            0.18877116684274897
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r03:s2_2": {
+          "count": 259687,
+          "empirical": 0.259687,
+          "posterior": 0.2593893932001871,
+          "ci": [
+            0.2578044074787399,
+            0.26157567801175985
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r04:s0_0": {
+          "count": 209926,
+          "empirical": 0.209926,
+          "posterior": 0.20994321081412767,
+          "ci": [
+            0.20817821006235782,
+            0.21168113575174538
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r04:s0_1": {
+          "count": 143542,
+          "empirical": 0.143542,
+          "posterior": 0.14317976095560783,
+          "ci": [
+            0.14203852882229315,
+            0.145054498699253
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r04:s0_2": {
+          "count": 33356,
+          "empirical": 0.033356,
+          "posterior": 0.03310768284678845,
+          "ci": [
+            0.03258937783103213,
+            0.034134445610659155
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r04:s1_0": {
+          "count": 134690,
+          "empirical": 0.13469,
+          "posterior": 0.1342904074842286,
+          "ci": [
+            0.13322633532597608,
+            0.1361629164982237
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r04:s1_1": {
+          "count": 84295,
+          "empirical": 0.084295,
+          "posterior": 0.08436416851500393,
+          "ci": [
+            0.08310525314010941,
+            0.08549527617302731
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r04:s1_2": {
+          "count": 17228,
+          "empirical": 0.017228,
+          "posterior": 0.017167906766176723,
+          "ci": [
+            0.016674161018437952,
+            0.0177940753772108
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r04:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 1.7509572775755202e-09,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r04:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 1.0120750830012331e-08,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r04:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 1.8490544272620886e-08,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r05:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r05:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r05:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r05:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r05:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r05:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r05:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r05:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r05:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r06:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r06:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r06:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r06:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r06:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r06:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r06:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r06:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r06:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r07:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r07:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r07:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r07:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r07:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r07:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r07:s2_0": {
+          "count": 259185,
+          "empirical": 0.259185,
+          "posterior": 0.2593893932001871,
+          "ci": [
+            0.2573035983631946,
+            0.2610724998410196
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r07:s2_1": {
+          "count": 187460,
+          "empirical": 0.18746,
+          "posterior": 0.18686760557627824,
+          "ci": [
+            0.1857854775828606,
+            0.18914243730125518
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r07:s2_2": {
+          "count": 48129,
+          "empirical": 0.048129,
+          "posterior": 0.04795206868017254,
+          "ci": [
+            0.04721397270424375,
+            0.04905547471212574
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r08:s0_0": {
+          "count": 33187,
+          "empirical": 0.033187,
+          "posterior": 0.03310768284678849,
+          "ci": [
+            0.03242227086440757,
+            0.03396355688630845
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r08:s0_1": {
+          "count": 143339,
+          "empirical": 0.143339,
+          "posterior": 0.14317976095560786,
+          "ci": [
+            0.14183641920375836,
+            0.14485061346144767
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r08:s0_2": {
+          "count": 210193,
+          "empirical": 0.210193,
+          "posterior": 0.20994321081412773,
+          "ci": [
+            0.20844438961181946,
+            0.21194894943937606
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r08:s1_0": {
+          "count": 16940,
+          "empirical": 0.01694,
+          "posterior": 0.017167906766176744,
+          "ci": [
+            0.016390779065053592,
+            0.017501464760334085
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r08:s1_1": {
+          "count": 84276,
+          "empirical": 0.084276,
+          "posterior": 0.08436416851500397,
+          "ci": [
+            0.08308637561661025,
+            0.08547615417842595
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r08:s1_2": {
+          "count": 134052,
+          "empirical": 0.134052,
+          "posterior": 0.13429040748422866,
+          "ci": [
+            0.13259128410036225,
+            0.13552198389097697
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r08:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 1.8490544272620883e-08,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r08:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 1.0120750830012321e-08,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r08:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 1.750957277575516e-09,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r09:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r09:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r09:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r09:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r09:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r09:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r09:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r09:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r09:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r10:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r10:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r10:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r10:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r10:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r10:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r10:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r10:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r10:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r11:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r11:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r11:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r11:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r11:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r11:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r11:s2_0": {
+          "count": 47750,
+          "empirical": 0.04775,
+          "posterior": 0.0479520686801726,
+          "ci": [
+            0.04683842546982675,
+            0.04867303158165071
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r11:s2_1": {
+          "count": 186695,
+          "empirical": 0.186695,
+          "posterior": 0.18686760557627832,
+          "ci": [
+            0.18502312645836322,
+            0.18837480780430968
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r11:s2_2": {
+          "count": 259650,
+          "empirical": 0.25965,
+          "posterior": 0.2593893932001871,
+          "ci": [
+            0.2577674951433264,
+            0.2615385912842395
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r12:s0_0": {
+          "count": 210163,
+          "empirical": 0.210163,
+          "posterior": 0.20994321081412767,
+          "ci": [
+            0.20841448174075308,
+            0.21191885807031943
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r12:s0_1": {
+          "count": 142947,
+          "empirical": 0.142947,
+          "posterior": 0.1431797609556078,
+          "ci": [
+            0.14144614147579995,
+            0.144456901122016
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r12:s0_2": {
+          "count": 33392,
+          "empirical": 0.033392,
+          "posterior": 0.03310768284678842,
+          "ci": [
+            0.03262497526766039,
+            0.03417084725616141
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r12:s1_0": {
+          "count": 134149,
+          "empirical": 0.134149,
+          "posterior": 0.1342904074842286,
+          "ci": [
+            0.13268783506429854,
+            0.1356194304690207
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r12:s1_1": {
+          "count": 84368,
+          "empirical": 0.084368,
+          "posterior": 0.08436416851500392,
+          "ci": [
+            0.08317778274075385,
+            0.08556874472087694
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r12:s1_2": {
+          "count": 17491,
+          "empirical": 0.017491,
+          "posterior": 0.017167906766176695,
+          "ci": [
+            0.016932979220380024,
+            0.018061250393420242
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r12:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 1.750957277575519e-09,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r12:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 1.0120750830012331e-08,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r12:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 1.8490544272620893e-08,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r13:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r13:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r13:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r13:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r13:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r13:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r13:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r13:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r13:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r14:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r14:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r14:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r14:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r14:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r14:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r14:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r14:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r14:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r15:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r15:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r15:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r15:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r15:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r15:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r15:s2_0": {
+          "count": 259978,
+          "empirical": 0.259978,
+          "posterior": 0.2593893932001871,
+          "ci": [
+            0.2580947186169555,
+            0.26186735950364753
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r15:s2_1": {
+          "count": 187130,
+          "empirical": 0.18713,
+          "posterior": 0.18686760557627824,
+          "ci": [
+            0.1854566189343669,
+            0.1888113043091185
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r15:s2_2": {
+          "count": 48005,
+          "empirical": 0.048005,
+          "posterior": 0.04795206868017248,
+          "ci": [
+            0.04709110062734259,
+            0.04893034994135877
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r00:s0_0": {
+          "count": 108105,
+          "empirical": 0.108105,
+          "posterior": 0.10800213219423464,
+          "ci": [
+            0.10677443362202665,
+            0.10944549197951074
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r00:s0_1": {
+          "count": 289132,
+          "empirical": 0.289132,
+          "posterior": 0.28831220505830046,
+          "ci": [
+            0.2871849887302967,
+            0.29108435105148656
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r00:s0_2": {
+          "count": 374436,
+          "empirical": 0.374436,
+          "posterior": 0.3737555580940771,
+          "ci": [
+            0.3723562714381918,
+            0.3765189081270512
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r00:s1_0": {
+          "count": 94345,
+          "empirical": 0.094345,
+          "posterior": 0.0942117364522386,
+          "ci": [
+            0.09309287774286704,
+            0.09560739670766524
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r00:s1_1": {
+          "count": 255922,
+          "empirical": 0.255922,
+          "posterior": 0.2555009326548255,
+          "ci": [
+            0.2540484178592349,
+            0.2578017629844203
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r00:s1_2": {
+          "count": 342856,
+          "empirical": 0.342856,
+          "posterior": 0.3427701353442045,
+          "ci": [
+            0.3408167119928297,
+            0.3448992672768728
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r00:s2_0": {
+          "count": 77461,
+          "empirical": 0.077461,
+          "posterior": 0.07741546373977053,
+          "ci": [
+            0.07631651849624417,
+            0.07861618416855316
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r00:s2_1": {
+          "count": 201678,
+          "empirical": 0.201678,
+          "posterior": 0.20157091576764505,
+          "ci": [
+            0.19995612170887045,
+            0.20340743302382747
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r00:s2_2": {
+          "count": 279265,
+          "empirical": 0.279265,
+          "posterior": 0.27935050263590433,
+          "ci": [
+            0.2773384125271298,
+            0.2811971771372587
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r01:s0_0": {
+          "count": 1973,
+          "empirical": 0.001973,
+          "posterior": 0.00203804013885779,
+          "ci": [
+            0.001787987141883837,
+            0.0021706664366096984
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r01:s0_1": {
+          "count": 1168,
+          "empirical": 0.001168,
+          "posterior": 0.0011163255651407138,
+          "ci": [
+            0.0010269213986857724,
+            0.0013217660964041458
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r01:s0_2": {
+          "count": 215,
+          "empirical": 0.000215,
+          "posterior": 0.00019327196569419853,
+          "ci": [
+            0.00015769036618285532,
+            0.00028509402183849684
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r01:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r01:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r01:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r01:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r01:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r01:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r02:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r02:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r02:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r02:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r02:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r02:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r02:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r02:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r02:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r03:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r03:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r03:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r03:s1_0": {
+          "count": 4003,
+          "empirical": 0.004003,
+          "posterior": 0.003962205053275203,
+          "ci": [
+            0.003737280224929603,
+            0.004281308218217127
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r03:s1_1": {
+          "count": 22606,
+          "empirical": 0.022606,
+          "posterior": 0.022318179552696524,
+          "ci": [
+            0.02197245275609828,
+            0.023251645399621667
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r03:s1_2": {
+          "count": 39769,
+          "empirical": 0.039769,
+          "posterior": 0.03975361951120768,
+          "ci": [
+            0.03893414468303457,
+            0.04061551538999868
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r03:s2_0": {
+          "count": 142130,
+          "empirical": 0.14213,
+          "posterior": 0.1426001829901587,
+          "ci": [
+            0.14063274340162388,
+            0.14363631989768327
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r03:s2_1": {
+          "count": 415378,
+          "empirical": 0.415378,
+          "posterior": 0.41487112129616316,
+          "ci": [
+            0.413259874750183,
+            0.4174982680574011
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r03:s2_2": {
+          "count": 504502,
+          "empirical": 0.504502,
+          "posterior": 0.5045102071318002,
+          "ci": [
+            0.5023518223373744,
+            0.5066520636630489
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r04:s0_0": {
+          "count": 373566,
+          "empirical": 0.373566,
+          "posterior": 0.37375555809407707,
+          "ci": [
+            0.37148725648002834,
+            0.37564794511611077
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r04:s0_1": {
+          "count": 288861,
+          "empirical": 0.288861,
+          "posterior": 0.28831220505830046,
+          "ci": [
+            0.2869145345173257,
+            0.2908128121275079
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r04:s0_2": {
+          "count": 108142,
+          "empirical": 0.108142,
+          "posterior": 0.10800213219423456,
+          "ci": [
+            0.10681123240821687,
+            0.10948269225540543
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r04:s1_0": {
+          "count": 342662,
+          "empirical": 0.342662,
+          "posterior": 0.3427701353442045,
+          "ci": [
+            0.3406229907728954,
+            0.3447049934095527
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r04:s1_1": {
+          "count": 255929,
+          "empirical": 0.255929,
+          "posterior": 0.25550093265482543,
+          "ci": [
+            0.2540554009375511,
+            0.2578087797288201
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r04:s1_2": {
+          "count": 94071,
+          "empirical": 0.094071,
+          "posterior": 0.09421173645223854,
+          "ci": [
+            0.09282051766234935,
+            0.09533176373577465
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r04:s2_0": {
+          "count": 279556,
+          "empirical": 0.279556,
+          "posterior": 0.2793505026359043,
+          "ci": [
+            0.27762879377910604,
+            0.2814887885156305
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r04:s2_1": {
+          "count": 202378,
+          "empirical": 0.202378,
+          "posterior": 0.20157091576764502,
+          "ci": [
+            0.20065387936861584,
+            0.20410965763312378
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r04:s2_2": {
+          "count": 77339,
+          "empirical": 0.077339,
+          "posterior": 0.07741546373977047,
+          "ci": [
+            0.0761953495452058,
+            0.07849335621464934
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r05:s0_0": {
+          "count": 206,
+          "empirical": 0.000206,
+          "posterior": 0.00019327196569419877,
+          "ci": [
+            0.000150021317375009,
+            0.0002747658731320217
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r05:s0_1": {
+          "count": 1093,
+          "empirical": 0.001093,
+          "posterior": 0.0011163255651407144,
+          "ci": [
+            0.0009567086118091993,
+            0.0012419827394340138
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r05:s0_2": {
+          "count": 2033,
+          "empirical": 0.002033,
+          "posterior": 0.0020380401388577904,
+          "ci": [
+            0.0018451134778700348,
+            0.0022335379027836884
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r05:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r05:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r05:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r05:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r05:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r05:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r06:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r06:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r06:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r06:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r06:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r06:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r06:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r06:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r06:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r07:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r07:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r07:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r07:s1_0": {
+          "count": 39838,
+          "empirical": 0.039838,
+          "posterior": 0.03975361951120768,
+          "ci": [
+            0.039002445486024766,
+            0.04068521283058017
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r07:s1_1": {
+          "count": 22318,
+          "empirical": 0.022318,
+          "posterior": 0.022318179552696514,
+          "ci": [
+            0.021688446778870014,
+            0.022959658760636315
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r07:s1_2": {
+          "count": 4119,
+          "empirical": 0.004119,
+          "posterior": 0.0039622050532751975,
+          "ci": [
+            0.0038493897577527086,
+            0.004401195284214436
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r07:s2_0": {
+          "count": 503948,
+          "empirical": 0.503948,
+          "posterior": 0.5045102071318002,
+          "ci": [
+            0.50179780922408,
+            0.5060980908047233
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r07:s2_1": {
+          "count": 415387,
+          "empirical": 0.415387,
+          "posterior": 0.41487112129616305,
+          "ci": [
+            0.4132688679919188,
+            0.417507274587764
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r07:s2_2": {
+          "count": 142521,
+          "empirical": 0.142521,
+          "posterior": 0.14260018299015853,
+          "ci": [
+            0.14102201749624202,
+            0.14402903589572366
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r08:s0_0": {
+          "count": 108167,
+          "empirical": 0.108167,
+          "posterior": 0.10800213219423464,
+          "ci": [
+            0.106836096480752,
+            0.10950782754914415
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r08:s0_1": {
+          "count": 289456,
+          "empirical": 0.289456,
+          "posterior": 0.28831220505830046,
+          "ci": [
+            0.287508337314435,
+            0.29140899426208106
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r08:s0_2": {
+          "count": 373557,
+          "empirical": 0.373557,
+          "posterior": 0.37375555809407707,
+          "ci": [
+            0.3714782667076553,
+            0.3756389351163896
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r08:s1_0": {
+          "count": 94548,
+          "empirical": 0.094548,
+          "posterior": 0.0942117364522386,
+          "ci": [
+            0.0932946648503057,
+            0.09581160445296441
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r08:s1_1": {
+          "count": 255719,
+          "empirical": 0.255719,
+          "posterior": 0.25550093265482554,
+          "ci": [
+            0.2538459088638391,
+            0.25759827712105504
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r08:s1_2": {
+          "count": 342783,
+          "empirical": 0.342783,
+          "posterior": 0.3427701353442045,
+          "ci": [
+            0.34074381685021055,
+            0.34482616426810236
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r08:s2_0": {
+          "count": 77605,
+          "empirical": 0.077605,
+          "posterior": 0.07741546373977053,
+          "ci": [
+            0.07645953866345571,
+            0.07876116034818145
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r08:s2_1": {
+          "count": 202010,
+          "empirical": 0.20201,
+          "posterior": 0.20157091576764508,
+          "ci": [
+            0.2002870571844987,
+            0.20374048913865345
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r08:s2_2": {
+          "count": 279300,
+          "empirical": 0.2793,
+          "posterior": 0.2793505026359042,
+          "ci": [
+            0.27737333805395764,
+            0.2812322507240464
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r09:s0_0": {
+          "count": 1988,
+          "empirical": 0.001988,
+          "posterior": 0.00203804013885779,
+          "ci": [
+            0.0018022646535345726,
+            0.002186388372688109
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r09:s0_1": {
+          "count": 1172,
+          "empirical": 0.001172,
+          "posterior": 0.0011163255651407136,
+          "ci": [
+            0.0010306704734057333,
+            0.0013260168211756392
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r09:s0_2": {
+          "count": 189,
+          "empirical": 0.000189,
+          "posterior": 0.00019327196569419826,
+          "ci": [
+            0.00013561693089103285,
+            0.00025517600348673626
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r09:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r09:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r09:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r09:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r09:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r09:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r10:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r10:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r10:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r10:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r10:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r10:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r10:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r10:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r10:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r11:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r11:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r11:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r11:s1_0": {
+          "count": 3887,
+          "empirical": 0.003887,
+          "posterior": 0.003962205053275203,
+          "ci": [
+            0.0036252281440781993,
+            0.0041613637205081275
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r11:s1_1": {
+          "count": 22466,
+          "empirical": 0.022466,
+          "posterior": 0.02231817955269653,
+          "ci": [
+            0.021834390872905875,
+            0.02310971087193457
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r11:s1_2": {
+          "count": 39790,
+          "empirical": 0.03979,
+          "posterior": 0.039753619511207684,
+          "ci": [
+            0.03895493181143128,
+            0.04063672772703424
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r11:s2_0": {
+          "count": 142685,
+          "empirical": 0.142685,
+          "posterior": 0.1426001829901587,
+          "ci": [
+            0.14118529473282562,
+            0.1441937545036411
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r11:s2_1": {
+          "count": 414814,
+          "empirical": 0.414814,
+          "posterior": 0.41487112129616316,
+          "ci": [
+            0.4126962997197089,
+            0.41693385736969113
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r11:s2_2": {
+          "count": 504537,
+          "empirical": 0.504537,
+          "posterior": 0.5045102071318002,
+          "ci": [
+            0.5023868232544737,
+            0.5066870618596802
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r12:s0_0": {
+          "count": 373777,
+          "empirical": 0.373777,
+          "posterior": 0.37375555809407707,
+          "ci": [
+            0.37169801691934395,
+            0.37585917933366875
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r12:s0_1": {
+          "count": 287891,
+          "empirical": 0.287891,
+          "posterior": 0.2883122050583004,
+          "ci": [
+            0.28594649502595704,
+            0.2898408761840596
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r12:s0_2": {
+          "count": 108260,
+          "empirical": 0.10826,
+          "posterior": 0.10800213219423449,
+          "ci": [
+            0.10692859102736575,
+            0.10960133064506922
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r12:s1_0": {
+          "count": 343238,
+          "empirical": 0.343238,
+          "posterior": 0.3427701353442045,
+          "ci": [
+            0.34119816416033705,
+            0.3452818054358173
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r12:s1_1": {
+          "count": 255057,
+          "empirical": 0.255057,
+          "posterior": 0.25550093265482543,
+          "ci": [
+            0.2531855137794686,
+            0.25693468897145055
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r12:s1_2": {
+          "count": 94530,
+          "empirical": 0.09453,
+          "posterior": 0.09421173645223849,
+          "ci": [
+            0.09327677232590703,
+            0.09579349743376882
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r12:s2_0": {
+          "count": 278878,
+          "empirical": 0.278878,
+          "posterior": 0.2793505026359043,
+          "ci": [
+            0.27695223695997834,
+            0.28080936250529265
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r12:s2_1": {
+          "count": 201301,
+          "empirical": 0.201301,
+          "posterior": 0.201570915767645,
+          "ci": [
+            0.1995803327449355,
+            0.20302923153716862
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r12:s2_2": {
+          "count": 77470,
+          "empirical": 0.07747,
+          "posterior": 0.07741546373977044,
+          "ci": [
+            0.07632545722254439,
+            0.07862524521392973
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r13:s0_0": {
+          "count": 193,
+          "empirical": 0.000193,
+          "posterior": 0.0001932719656941986,
+          "ci": [
+            0.00013899606464812616,
+            0.0002597954606312162
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r13:s0_1": {
+          "count": 1167,
+          "empirical": 0.001167,
+          "posterior": 0.0011163255651407147,
+          "ci": [
+            0.0010259841972949655,
+            0.0013207033479994076
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r13:s0_2": {
+          "count": 1990,
+          "empirical": 0.00199,
+          "posterior": 0.0020380401388577904,
+          "ci": [
+            0.001804168529087944,
+            0.0021884844236427126
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r13:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r13:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r13:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r13:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r13:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r13:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r14:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r14:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r14:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r14:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r14:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r14:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r14:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r14:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r14:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r15:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r15:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r15:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            1.1668150275981306e-05
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r15:s1_0": {
+          "count": 39718,
+          "empirical": 0.039718,
+          "posterior": 0.03975361951120768,
+          "ci": [
+            0.0388836619214662,
+            0.04056399944981235
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r15:s1_1": {
+          "count": 22570,
+          "empirical": 0.02257,
+          "posterior": 0.022318179552696507,
+          "ci": [
+            0.0219369505140245,
+            0.023215148564572363
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r15:s1_2": {
+          "count": 4010,
+          "empirical": 0.00401,
+          "posterior": 0.003962205053275192,
+          "ci": [
+            0.003744043851395237,
+            0.004288544385948117
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r15:s2_0": {
+          "count": 504171,
+          "empirical": 0.504171,
+          "posterior": 0.5045102071318002,
+          "ci": [
+            0.502020814185151,
+            0.5063210801968495
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r15:s2_1": {
+          "count": 414770,
+          "empirical": 0.41477,
+          "posterior": 0.41487112129616305,
+          "ci": [
+            0.4126523329935513,
+            0.416889825210033
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r15:s2_2": {
+          "count": 142160,
+          "empirical": 0.14216,
+          "posterior": 0.14260018299015842,
+          "ci": [
+            0.1406626108426799,
+            0.14366645169647205
+          ],
+          "in_interval": true
+        }
+      }
+    },
+    "bottom_seen_top_not_seen": {
+      "accepted_worlds": 100452,
+      "outside": [],
+      "metrics": {
+        "any": {
+          "count": 62862,
+          "empirical": 0.6257914227690837,
+          "posterior": 0.6268621035397601,
+          "ci": [
+            0.6192063537674227,
+            0.6323447596241945
+          ],
+          "in_interval": true
+        },
+        "direction/T": {
+          "count": 41497,
+          "empirical": 0.41310277545494367,
+          "posterior": 0.41250444171475276,
+          "ci": [
+            0.40642960279586704,
+            0.4197978683992549
+          ],
+          "in_interval": true
+        },
+        "direction/B": {
+          "count": 41671,
+          "empirical": 0.41483494604388166,
+          "posterior": 0.41544956211748457,
+          "ci": [
+            0.4081574510288336,
+            0.4215339243808559
+          ],
+          "in_interval": true
+        },
+        "direction/L": {
+          "count": 17284,
+          "empirical": 0.1720622785011747,
+          "posterior": 0.1720459961677627,
+          "ci": [
+            0.16697879107991986,
+            0.17722851680992388
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r00:s0_0": {
+          "count": 3968,
+          "empirical": 0.03950145343049417,
+          "posterior": 0.04051681049000512,
+          "ci": [
+            0.036912114710847155,
+            0.04220714255144549
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r00:s0_1": {
+          "count": 17363,
+          "empirical": 0.17284872376856608,
+          "posterior": 0.1748650093545175,
+          "ci": [
+            0.16775588813965725,
+            0.1780241116291341
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r00:s0_2": {
+          "count": 32626,
+          "empirical": 0.32479194042925974,
+          "posterior": 0.32850159577648824,
+          "ci": [
+            0.31845671947749454,
+            0.3311713609716869
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r00:s1_0": {
+          "count": 2128,
+          "empirical": 0.021184247202644047,
+          "posterior": 0.02101738368305903,
+          "ci": [
+            0.019286029198034425,
+            0.023203554832240722
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r00:s1_1": {
+          "count": 10287,
+          "empirical": 0.10240711981842074,
+          "posterior": 0.10313370525257194,
+          "ci": [
+            0.09833956818263836,
+            0.1065750329065146
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r00:s1_2": {
+          "count": 16264,
+          "empirical": 0.16190817504877952,
+          "posterior": 0.16402841643327656,
+          "ci": [
+            0.1569489675479855,
+            0.16695269860652728
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r00:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 1.6495679188430656e-08,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r00:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 9.028866667023202e-09,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r00:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 1.5620540476134177e-09,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r01:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r01:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r01:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r01:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r01:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r01:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r01:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r01:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r01:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r02:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r02:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r02:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r02:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r02:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r02:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r02:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r02:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r02:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r03:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r03:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r03:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r03:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r03:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r03:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r03:s2_0": {
+          "count": 5861,
+          "empirical": 0.05834627483773344,
+          "posterior": 0.058664232344969126,
+          "ci": [
+            0.055217278576850104,
+            0.06158681041640379
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r03:s2_1": {
+          "count": 22732,
+          "empirical": 0.22629713694102657,
+          "posterior": 0.22812615005063386,
+          "ci": [
+            0.22065069269127338,
+            0.2320126372116661
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r03:s2_2": {
+          "count": 26779,
+          "empirical": 0.2665850356389121,
+          "posterior": 0.26778696224196197,
+          "ci": [
+            0.2606114991083817,
+            0.2726174594712214
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r04:s0_0": {
+          "count": 25716,
+          "empirical": 0.2560028670409748,
+          "posterior": 0.25628033185382637,
+          "ci": [
+            0.2501086608996205,
+            0.2619586311791506
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r04:s0_1": {
+          "count": 17491,
+          "empirical": 0.17412296420180784,
+          "posterior": 0.17486500935451746,
+          "ci": [
+            0.16901506437197186,
+            0.17931309439603743
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r04:s0_2": {
+          "count": 3987,
+          "empirical": 0.03969059849480349,
+          "posterior": 0.04051681049000507,
+          "ci": [
+            0.03709517907886848,
+            0.04240231982360247
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r04:s1_0": {
+          "count": 16521,
+          "empirical": 0.1644666109186477,
+          "posterior": 0.16402841643327656,
+          "ci": [
+            0.1594754506443559,
+            0.16954244088291345
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r04:s1_1": {
+          "count": 10206,
+          "empirical": 0.10160076454425994,
+          "posterior": 0.1031337052525719,
+          "ci": [
+            0.097547697504594,
+            0.10575439718426459
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r04:s1_2": {
+          "count": 2130,
+          "empirical": 0.02120415720941345,
+          "posterior": 0.021017383683059002,
+          "ci": [
+            0.01930503904403942,
+            0.023224359770357923
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r04:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 1.5620540476134198e-09,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r04:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 9.028866667023209e-09,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r04:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 1.649567918843066e-08,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r05:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r05:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r05:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r05:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r05:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r05:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r05:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r05:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r05:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r06:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r06:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r06:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r06:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r06:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r06:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r06:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r06:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r06:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r07:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r07:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r07:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r07:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r07:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r07:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r07:s2_0": {
+          "count": 31660,
+          "empirical": 0.31517540715963843,
+          "posterior": 0.3167583195057586,
+          "ci": [
+            0.30889174057599605,
+            0.32150569970692733
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r07:s2_1": {
+          "count": 22799,
+          "empirical": 0.22696412216780154,
+          "posterior": 0.22812615005063377,
+          "ci": [
+            0.2213116862719835,
+            0.2326854457124103
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r07:s2_2": {
+          "count": 5881,
+          "empirical": 0.058545374905427466,
+          "posterior": 0.05866423234496904,
+          "ci": [
+            0.055411270392828435,
+            0.06179096806168103
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r08:s0_0": {
+          "count": 3988,
+          "empirical": 0.03970055349818819,
+          "posterior": 0.04051681049000512,
+          "ci": [
+            0.03710481449810522,
+            0.042412591859266484
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r08:s0_1": {
+          "count": 17479,
+          "empirical": 0.17400350416119142,
+          "posterior": 0.17486500935451751,
+          "ci": [
+            0.1688970122975585,
+            0.17919225656399235
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r08:s0_2": {
+          "count": 25609,
+          "empirical": 0.25493768167881176,
+          "posterior": 0.25628033185382637,
+          "ci": [
+            0.24905171087876013,
+            0.2608854793130576
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r08:s1_0": {
+          "count": 2070,
+          "empirical": 0.020606857006331383,
+          "posterior": 0.02101738368305903,
+          "ci": [
+            0.018734941977786825,
+            0.022600013440467675
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r08:s1_1": {
+          "count": 10434,
+          "empirical": 0.1038705053159718,
+          "posterior": 0.10313370525257196,
+          "ci": [
+            0.09977686832324811,
+            0.10806413329525101
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r08:s1_2": {
+          "count": 16283,
+          "empirical": 0.16209732011308883,
+          "posterior": 0.1640284164332766,
+          "ci": [
+            0.1571357352472692,
+            0.16714417324888559
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r08:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 1.6495679188430656e-08,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r08:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 9.028866667023199e-09,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r08:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 1.5620540476134159e-09,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r09:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r09:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r09:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r09:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r09:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r09:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r09:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r09:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r09:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r10:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r10:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r10:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r10:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r10:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r10:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r10:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r10:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r10:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r11:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r11:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r11:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r11:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r11:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r11:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r11:s2_0": {
+          "count": 5732,
+          "empirical": 0.057062079401106997,
+          "posterior": 0.058664232344969126,
+          "ci": [
+            0.053966284336392174,
+            0.06026974069016435
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r11:s2_1": {
+          "count": 22739,
+          "empirical": 0.22636682196471947,
+          "posterior": 0.22812615005063389,
+          "ci": [
+            0.22071975075992434,
+            0.2320829315992426
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r11:s2_2": {
+          "count": 31812,
+          "empirical": 0.316688567674113,
+          "posterior": 0.3167583195057587,
+          "ci": [
+            0.3103965836188243,
+            0.3230267958984893
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r12:s0_0": {
+          "count": 25429,
+          "empirical": 0.2531457810695656,
+          "posterior": 0.25628033185382637,
+          "ci": [
+            0.2472737690709336,
+            0.259080072156145
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r12:s0_1": {
+          "count": 17411,
+          "empirical": 0.17332656393103174,
+          "posterior": 0.1748650093545174,
+          "ci": [
+            0.16822806733918638,
+            0.17850749205357125
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r12:s0_2": {
+          "count": 4025,
+          "empirical": 0.04006888862342213,
+          "posterior": 0.04051681049000502,
+          "ci": [
+            0.0374613566037199,
+            0.042792625595717865
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r12:s1_0": {
+          "count": 16272,
+          "empirical": 0.16198781507585713,
+          "posterior": 0.16402841643327656,
+          "ci": [
+            0.15702760628364765,
+            0.16703331980416658
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r12:s1_1": {
+          "count": 10427,
+          "empirical": 0.1038008202922789,
+          "posterior": 0.10313370525257189,
+          "ci": [
+            0.09970841962305449,
+            0.10799322958856389
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r12:s1_2": {
+          "count": 2137,
+          "empirical": 0.02127384223310636,
+          "posterior": 0.021017383683058978,
+          "ci": [
+            0.019371577039895036,
+            0.023297173521179444
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r12:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 1.5620540476134192e-09,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r12:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 9.028866667023209e-09,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r12:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 1.649567918843066e-08,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r13:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r13:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r13:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r13:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r13:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r13:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r13:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r13:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r13:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r14:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r14:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r14:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r14:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r14:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r14:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r14:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r14:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r14:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r15:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r15:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r15:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r15:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r15:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r15:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r15:s2_0": {
+          "count": 31860,
+          "empirical": 0.3171664078365787,
+          "posterior": 0.3167583195057586,
+          "ci": [
+            0.31087181324973523,
+            0.323507126026206
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r15:s2_1": {
+          "count": 22713,
+          "empirical": 0.22610799187671723,
+          "posterior": 0.22812615005063377,
+          "ci": [
+            0.22046325049528645,
+            0.23182183702651588
+          ],
+          "in_interval": true
+        },
+        "patch/P2_C1:shell:r15:s2_2": {
+          "count": 5847,
+          "empirical": 0.05820690479034763,
+          "posterior": 0.05866423234496899,
+          "ci": [
+            0.05508149051253077,
+            0.06144389385926723
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r00:s0_0": {
+          "count": 12053,
+          "empirical": 0.11998765579580296,
+          "posterior": 0.11954426332165728,
+          "ci": [
+            0.11562267860103126,
+            0.12444854568125634
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r00:s0_1": {
+          "count": 34718,
+          "empirical": 0.34561780751005455,
+          "posterior": 0.3482074803513235,
+          "ci": [
+            0.33918131840949,
+            0.35209324180843937
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r00:s0_2": {
+          "count": 77779,
+          "empirical": 0.7742902082586708,
+          "posterior": 0.7735371459695934,
+          "ci": [
+            0.7685798529928316,
+            0.7799313592348806
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r00:s1_0": {
+          "count": 10384,
+          "empirical": 0.10337275514673674,
+          "posterior": 0.10270774475008657,
+          "ci": [
+            0.09928796178748948,
+            0.10755766549771771
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r00:s1_1": {
+          "count": 30892,
+          "empirical": 0.30752996456018794,
+          "posterior": 0.30829264913862187,
+          "ci": [
+            0.3012895133950469,
+            0.31381897078653365
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r00:s1_2": {
+          "count": 42643,
+          "empirical": 0.42451120933381115,
+          "posterior": 0.42350920111318713,
+          "ci": [
+            0.41781112949880944,
+            0.4312303315388427
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r00:s2_0": {
+          "count": 8335,
+          "empirical": 0.0829749532114841,
+          "posterior": 0.08203506207275957,
+          "ci": [
+            0.07928067020123129,
+            0.08677452067191797
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r00:s2_1": {
+          "count": 24140,
+          "empirical": 0.24031378170668577,
+          "posterior": 0.24144201667544524,
+          "ci": [
+            0.2345456583585589,
+            0.24614742293593758
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r00:s2_2": {
+          "count": 34358,
+          "empirical": 0.34203400629156216,
+          "posterior": 0.34423523349062163,
+          "ci": [
+            0.33561395263393107,
+            0.34849390932349356
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r01:s0_0": {
+          "count": 172,
+          "empirical": 0.001712260582168598,
+          "posterior": 0.001818423390692059,
+          "ci": [
+            0.0012081262163713565,
+            0.002343415204515971
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r01:s0_1": {
+          "count": 102,
+          "empirical": 0.0010154103452395173,
+          "posterior": 0.0009960317487227048,
+          "ci": [
+            0.0006397838802159179,
+            0.0015186034186624765
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r01:s0_2": {
+          "count": 21,
+          "empirical": 0.00020905507107872416,
+          "posterior": 0.00017244523958899203,
+          "ci": [
+            6.721392813080971e-05,
+            0.0004800704772117661
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r01:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r01:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r01:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r01:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r01:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r01:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r02:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r02:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r02:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r02:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r02:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r02:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r02:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r02:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r02:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r03:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r03:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r03:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r03:s1_0": {
+          "count": 486,
+          "empirical": 0.004838131644964759,
+          "posterior": 0.004863907466789378,
+          "ci": [
+            0.00395367490892373,
+            0.005848266164857841
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r03:s1_1": {
+          "count": 2826,
+          "empirical": 0.028132839565165452,
+          "posterior": 0.02739743095368053,
+          "ci": [
+            0.02594412846190778,
+            0.030440828994644713
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r03:s1_2": {
+          "count": 4882,
+          "empirical": 0.04860032652411102,
+          "posterior": 0.048801543398257444,
+          "ci": [
+            0.04573523215741303,
+            0.05157944409140065
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r03:s2_0": {
+          "count": 17550,
+          "empirical": 0.1747103094015052,
+          "posterior": 0.175889393253562,
+          "ci": [
+            0.16959549996466566,
+            0.17990720084428866
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r03:s2_1": {
+          "count": 51785,
+          "empirical": 0.5155198502767491,
+          "posterior": 0.5152981312940567,
+          "ci": [
+            0.5087338182784871,
+            0.5223019673722635
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r03:s2_2": {
+          "count": 43293,
+          "empirical": 0.4309819615338669,
+          "posterior": 0.431363276347648,
+          "ci": [
+            0.42426824736106705,
+            0.43771308576642354
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r04:s0_0": {
+          "count": 46173,
+          "empirical": 0.45965237128180625,
+          "posterior": 0.46128242059681385,
+          "ci": [
+            0.45289223521335803,
+            0.4664226851228274
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r04:s0_1": {
+          "count": 34964,
+          "empirical": 0.34806673834269103,
+          "posterior": 0.3482074803513234,
+          "ci": [
+            0.34161925143109184,
+            0.35455255260286267
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r04:s0_2": {
+          "count": 11799,
+          "empirical": 0.11745908493608888,
+          "posterior": 0.1195442633216572,
+          "ci": [
+            0.11313485505161457,
+            0.12187986714024414
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r04:s1_0": {
+          "count": 42403,
+          "empirical": 0.4221220085214829,
+          "posterior": 0.42350920111318713,
+          "ci": [
+            0.41542725977304,
+            0.4288364023417764
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r04:s1_1": {
+          "count": 30896,
+          "empirical": 0.30756978457372675,
+          "posterior": 0.30829264913862175,
+          "ci": [
+            0.30132910313867783,
+            0.31385901102246205
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r04:s1_2": {
+          "count": 10227,
+          "empirical": 0.10180981961533866,
+          "posterior": 0.10270774475008647,
+          "ci": [
+            0.09775298966703835,
+            0.10596716223575184
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r04:s2_0": {
+          "count": 34391,
+          "empirical": 0.3423625214032573,
+          "posterior": 0.34423523349062163,
+          "ci": [
+            0.3359409442256576,
+            0.3488238650719681
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r04:s2_1": {
+          "count": 24390,
+          "empirical": 0.24280253255286108,
+          "posterior": 0.24144201667544518,
+          "ci": [
+            0.23701371236830324,
+            0.24865624243647502
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r04:s2_2": {
+          "count": 8188,
+          "empirical": 0.08151156771393302,
+          "posterior": 0.08203506207275951,
+          "ci": [
+            0.0778476518286647,
+            0.08528113911939925
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r05:s0_0": {
+          "count": 16,
+          "empirical": 0.0001592800541552184,
+          "posterior": 0.00017244523958899225,
+          "ci": [
+            4.168946467736562e-05,
+            0.00040627663600676
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r05:s0_1": {
+          "count": 114,
+          "empirical": 0.0011348703858559313,
+          "posterior": 0.0009960317487227052,
+          "ci": [
+            0.000734638458872527,
+            0.001662554494870042
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r05:s0_2": {
+          "count": 197,
+          "empirical": 0.001961135666786127,
+          "posterior": 0.0018184233906920592,
+          "ci": [
+            0.0014177496307382466,
+            0.002631393458370816
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r05:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r05:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r05:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r05:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r05:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r05:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r06:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r06:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r06:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r06:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r06:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r06:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r06:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r06:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r06:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r07:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r07:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r07:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r07:s1_0": {
+          "count": 4921,
+          "empirical": 0.048988571656114366,
+          "posterior": 0.04880154339825743,
+          "ci": [
+            0.04611239947256517,
+            0.05197866794413442
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r07:s1_1": {
+          "count": 2765,
+          "empirical": 0.02752558435869868,
+          "posterior": 0.027397430953680524,
+          "ci": [
+            0.025360592957998862,
+            0.02981001148959007
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r07:s1_2": {
+          "count": 509,
+          "empirical": 0.005067096722812886,
+          "posterior": 0.004863907466789372,
+          "ci": [
+            0.004160723301989976,
+            0.006099070555702342
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r07:s2_0": {
+          "count": 63121,
+          "empirical": 0.6283697686457214,
+          "posterior": 0.6300848754652157,
+          "ci": [
+            0.621793565009648,
+            0.6349135896723028
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r07:s2_1": {
+          "count": 51692,
+          "empirical": 0.5145940349619719,
+          "posterior": 0.5152981312940565,
+          "ci": [
+            0.507807741394988,
+            0.5213766471645616
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r07:s2_2": {
+          "count": 17666,
+          "empirical": 0.17586508979413054,
+          "posterior": 0.17588939325356184,
+          "ci": [
+            0.17073675758765466,
+            0.18107521232284196
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r08:s0_0": {
+          "count": 11777,
+          "empirical": 0.11724007486162545,
+          "posterior": 0.11954426332165728,
+          "ci": [
+            0.11291940458255849,
+            0.12165735286451462
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r08:s0_1": {
+          "count": 34759,
+          "empirical": 0.3460259626488273,
+          "posterior": 0.3482074803513235,
+          "ci": [
+            0.33958762747468657,
+            0.35250314004565325
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r08:s0_2": {
+          "count": 46114,
+          "empirical": 0.45906502608210886,
+          "posterior": 0.46128242059681385,
+          "ci": [
+            0.45230561380731776,
+            0.4658347642895595
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r08:s1_0": {
+          "count": 10220,
+          "empirical": 0.10174013459164576,
+          "posterior": 0.10270774475008657,
+          "ci": [
+            0.09768455835004401,
+            0.1058962411480273
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r08:s1_1": {
+          "count": 30871,
+          "empirical": 0.30732090948910923,
+          "posterior": 0.3082926491386219,
+          "ci": [
+            0.30108166813878107,
+            0.31360875865013593
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r08:s1_2": {
+          "count": 42466,
+          "empirical": 0.4227491737347191,
+          "posterior": 0.42350920111318713,
+          "ci": [
+            0.4160530100388241,
+            0.42946482429309296
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r08:s2_0": {
+          "count": 8257,
+          "empirical": 0.0821984629474774,
+          "posterior": 0.08203506207275957,
+          "ci": [
+            0.07852024948716295,
+            0.0859821577453148
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r08:s2_1": {
+          "count": 24335,
+          "empirical": 0.2422550073667025,
+          "posterior": 0.24144201667544526,
+          "ci": [
+            0.23647071752783785,
+            0.24810432510373304
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r08:s2_2": {
+          "count": 34404,
+          "empirical": 0.3424919364472584,
+          "posterior": 0.34423523349062163,
+          "ci": [
+            0.3360697600357976,
+            0.3489538466988964
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r09:s0_0": {
+          "count": 177,
+          "empirical": 0.0017620355990921037,
+          "posterior": 0.001818423390692059,
+          "ci": [
+            0.0012498334679878823,
+            0.002401226974077334
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r09:s0_1": {
+          "count": 103,
+          "empirical": 0.0010253653486242186,
+          "posterior": 0.0009960317487227046,
+          "ci": [
+            0.0006476352358333398,
+            0.001530652049097809
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r09:s0_2": {
+          "count": 12,
+          "empirical": 0.00011946004061641381,
+          "posterior": 0.00017244523958899184,
+          "ci": [
+            2.3923985318765172e-05,
+            0.0003445903117491302
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r09:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r09:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r09:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r09:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r09:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r09:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r10:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r10:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r10:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r10:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r10:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r10:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r10:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r10:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r10:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r11:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r11:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r11:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r11:s1_0": {
+          "count": 433,
+          "empirical": 0.004310516465575598,
+          "posterior": 0.004863907466789378,
+          "ci": [
+            0.003478652894124157,
+            0.005268241610279345
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r11:s1_1": {
+          "count": 2695,
+          "empirical": 0.0268287341217696,
+          "posterior": 0.027397430953680548,
+          "ci": [
+            0.02469131438471847,
+            0.02908577039019513
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r11:s1_2": {
+          "count": 4903,
+          "empirical": 0.048809381595189744,
+          "posterior": 0.04880154339825745,
+          "ci": [
+            0.04593831590011936,
+            0.05179441712964917
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r11:s2_0": {
+          "count": 17568,
+          "empirical": 0.17488949946242982,
+          "posterior": 0.175889393253562,
+          "ci": [
+            0.16977258626738315,
+            0.18008844940180158
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r11:s2_1": {
+          "count": 51651,
+          "empirical": 0.5141858798231992,
+          "posterior": 0.5152981312940567,
+          "ci": [
+            0.507399478335854,
+            0.5209687029039058
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r11:s2_2": {
+          "count": 63305,
+          "empirical": 0.6302014892685064,
+          "posterior": 0.6300848754652157,
+          "ci": [
+            0.6236317051281853,
+            0.636738428692436
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r12:s0_0": {
+          "count": 46165,
+          "empirical": 0.45957273125472864,
+          "posterior": 0.46128242059681385,
+          "ci": [
+            0.45281269277388425,
+            0.46634296759764665
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r12:s0_1": {
+          "count": 34884,
+          "empirical": 0.34727033807191493,
+          "posterior": 0.3482074803513234,
+          "ci": [
+            0.34082640699548894,
+            0.35375279742308824
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r12:s0_2": {
+          "count": 11928,
+          "empirical": 0.11874328037271532,
+          "posterior": 0.11954426332165707,
+          "ci": [
+            0.1143982759356244,
+            0.12318451227009308
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r12:s1_0": {
+          "count": 42574,
+          "empirical": 0.4238243141002668,
+          "posterior": 0.42350920111318713,
+          "ci": [
+            0.41712575051808315,
+            0.43054209332910254
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r12:s1_1": {
+          "count": 30809,
+          "empirical": 0.3067036992792578,
+          "posterior": 0.30829264913862175,
+          "ci": [
+            0.3004680385701625,
+            0.31298812353588656
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r12:s1_2": {
+          "count": 10428,
+          "empirical": 0.1038107752956636,
+          "posterior": 0.10270774475008641,
+          "ci": [
+            0.09971819797327772,
+            0.10800335872503351
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r12:s2_0": {
+          "count": 34568,
+          "empirical": 0.3441245570023494,
+          "posterior": 0.34423523349062163,
+          "ci": [
+            0.33769486662060005,
+            0.3505935693211173
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r12:s2_1": {
+          "count": 24088,
+          "empirical": 0.23979612153068133,
+          "posterior": 0.24144201667544515,
+          "ci": [
+            0.23403233685813712,
+            0.2456255547476174
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r12:s2_2": {
+          "count": 8165,
+          "empirical": 0.0812826026360849,
+          "posterior": 0.08203506207275946,
+          "ci": [
+            0.07762346992008608,
+            0.08504744893594934
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r13:s0_0": {
+          "count": 12,
+          "empirical": 0.00011946004061641381,
+          "posterior": 0.00017244523958899214,
+          "ci": [
+            2.3923985318765172e-05,
+            0.0003445903117491302
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r13:s0_1": {
+          "count": 105,
+          "empirical": 0.0010452753553936208,
+          "posterior": 0.0009960317487227054,
+          "ci": [
+            0.0006633681870525229,
+            0.0015547193512356048
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r13:s0_2": {
+          "count": 152,
+          "empirical": 0.0015131605144745749,
+          "posterior": 0.0018184233906920594,
+          "ci": [
+            0.00104253346711837,
+            0.0021109398707646033
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r13:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r13:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r13:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r13:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r13:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r13:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r14:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r14:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r14:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r14:s1_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r14:s1_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r14:s1_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r14:s2_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r14:s2_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r14:s2_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r15:s0_0": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r15:s0_1": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r15:s0_2": {
+          "count": 0,
+          "empirical": 0.0,
+          "posterior": 0.0,
+          "ci": [
+            0.0,
+            0.000116150407180558
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r15:s1_0": {
+          "count": 4872,
+          "empirical": 0.048500776490264005,
+          "posterior": 0.04880154339825743,
+          "ci": [
+            0.04563853084577835,
+            0.05147707074688751
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r15:s1_1": {
+          "count": 2824,
+          "empirical": 0.02811292955839605,
+          "posterior": 0.027397430953680517,
+          "ci": [
+            0.02592499171791968,
+            0.03042015088372874
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r15:s1_2": {
+          "count": 511,
+          "empirical": 0.005087006729582288,
+          "posterior": 0.004863907466789366,
+          "ci": [
+            0.004178751426096541,
+            0.006120855776986714
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r15:s2_0": {
+          "count": 63148,
+          "empirical": 0.6286385537371083,
+          "posterior": 0.6300848754652157,
+          "ci": [
+            0.6220632857731438,
+            0.6351813712825188
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r15:s2_1": {
+          "count": 51614,
+          "empirical": 0.5138175446979651,
+          "posterior": 0.5152981312940565,
+          "ci": [
+            0.5070310497032238,
+            0.5206005541991583
+          ],
+          "in_interval": true
+        },
+        "spall/P2_C1:shell:r15:s2_2": {
+          "count": 17503,
+          "empirical": 0.17424242424242425,
+          "posterior": 0.17588939325356165,
+          "ci": [
+            0.16913311733377126,
+            0.1794339313407558
+          ],
+          "in_interval": true
+        }
+      }
+    }
+  },
+  "scientific_pass": true
+}

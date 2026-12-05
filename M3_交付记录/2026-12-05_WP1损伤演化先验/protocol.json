@@ -1,0 +1,19 @@
+{
+  "schema": "h5.progression.search-development.v1",
+  "first_seed": 202612050100,
+  "worlds_per_setting": 192,
+  "world_settings": ["capped", "junction", "uncapped"],
+  "near_budget_sites": 12,
+  "far_quality": 0.75,
+  "far_seconds_per_zone": 1.0,
+  "near_cost": "registered fixed_s per acquired panel action, excluding platform travel",
+  "local_exposure": "All inference arms use the same phase A P(E|B)=P(E|not B)=0.55. The independent world generates P(E|B)=0.85, P(E|S,not B)=0.35 and zero otherwise.",
+  "diagnostic_cutoff": 0.40,
+  "bootstrap_seed": 2026120502,
+  "bootstrap_draws": 2000,
+  "far_survey": "one distinct target per capture. In each public height ring take the sector nearest each of +x,+y,-x,-y by angular midpoint; ties by patch ID. The union covers both loading axes at every height",
+  "same_history": "every arm replays 12 registered near actions after the common survey: two distinct registered views per public location nearest each of the six predeclared height/azimuth anchors (0 m,0 deg), (0,90), (7,90), (7,270), (2.8,90), (4.2,270). All generator settings use identical action IDs",
+  "ranked_search": "Freeze each arm's ordering after the common far survey. Inspect each of its first 12 accessible sites once using the registered action of greatest nominal quality; ties by action ID. Same action gets same observation across policies. Score rank over all accessible sites and separately count truth outside this panel.",
+  "positive": "First observed near shape cue whose site posterior exceeds the development cutoff. Correct support requires true buckling, exposed steel, complete contour and no persistent global mimic. Report incorrect locations and true locations without qualified support separately. Never declare from far evidence alone.",
+  "analysis": "Paired development simulation, bootstrap independent worlds within each generator setting. Primary comparisons use the capped setting. Report first true-site rank on reachable positive worlds and all-positive budget hits; active visit and common-history endpoints are distinct. CPU and travel excluded from synthetic acquisition clock. No threshold selection or real specimen fitting."
+}

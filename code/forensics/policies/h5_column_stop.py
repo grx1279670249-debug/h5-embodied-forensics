@@ -50,7 +50,7 @@ class IndependentColumn(ColumnPriorTrust):
 
 
 class ColumnStopper:
-    def __init__(self, method, structural, areas, channel):
+    def __init__(self, method, structural, areas, channel, *, belief=None):
         if method not in METHODS:
             raise ValueError("unregistered stopping method")
         self.method = method
@@ -62,10 +62,49 @@ class ColumnStopper:
         self.local_negative = set()
         self.integrity_error = None
         self.last = None
-        self.belief = None
-        if method in PROBABILITY_METHODS:
+        self.belief = belief
+        if belief is not None and (method not in PROBABILITY_METHODS or set(belief.ids) != self.scope):
+            raise ValueError("an injected belief must match the registered probability method and column")
+        if method in PROBABILITY_METHODS and self.belief is None:
             model = IndependentColumn if method == "independent" else ColumnPriorTrust
             self.belief = model(structural, areas, channel)
+
+    @classmethod
+    def from_progression(cls, method, geometry, agent_cfg, channel, *, table=None):
+        from forensics.inference.h5_progression_prior import create_progression_belief
+        geometry = tuple(geometry)
+        if len({z.column_id for z in geometry}) != 1:
+            raise ValueError("a stopping proposal applies to one registered column")
+        areas = {z.patch_id: z.area for z in geometry}
+        belief = (create_progression_belief(geometry, agent_cfg, channel,
+                  ordinary=method == "independent", table=table) if method in PROBABILITY_METHODS else None)
+        return cls(method, None, areas, channel, belief=belief)
+
+    def observe_far(self, record):
+        """A far report may reweight an existing proposal; only a near cue can create one."""
+        from forensics.inference.h5_progression_prior import FAR_FIELDS, FAR_SCHEMA, far_likelihood
+        if self.integrity_error:
+            return self.last
+        try:
+            if set(record) != FAR_FIELDS or record["schema"] != FAR_SCHEMA:
+                raise ValueError("unsupported far report")
+            capture, patch = record["capture_id"], record["patch_id"]
+            if not isinstance(capture, str) or not capture or patch not in self.scope:
+                return self._invalid("unbound_source_or_position")
+            quality, report = record["quality"], record["report"]
+            far_likelihood(quality, report)
+            signature = (FAR_SCHEMA, patch, quality, report)
+            if capture in self.captures:
+                if self.captures[capture] != signature:
+                    return self._invalid("inconsistent_capture_identity")
+                return self.last
+            if self.belief is not None and hasattr(self.belief, "apply_far_record"):
+                self.belief.apply_far_record(record)
+            self.captures[capture] = signature
+        except (TypeError, KeyError, ValueError):
+            return self._invalid("unverifiable_far_report")
+        self.last = self._best()
+        return self.last
 
     def observe(self, capture, patch, pose, recipe, report):
         """Return the best admissible claim at this prefix, independent of the eventual threshold."""
@@ -108,7 +147,10 @@ class ColumnStopper:
             return None
         if self.belief is not None:
             key = "fixed" if self.method == "fixed" else "adaptive"
-            values = self.belief.snapshot()[key]["patch"]
+            branch = self.belief.snapshot()[key]
+            if branch is None:
+                return self._invalid("positive_fixed_trust_in_zero_likelihood_branch")
+            values = branch["patch"]
             patch = min(self.cues, key=lambda p:(-values[self.belief.positions[p]],p))
             value = float(values[self.belief.positions[patch]])
             roots = [c for c,_ in self.cues[patch]]

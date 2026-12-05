@@ -1,0 +1,113 @@
+{
+  "schema": "h5.progression.sign_counterexamples.v1",
+  "t5_two_seen": {
+    "0.2": {
+      "worlds": 1000000,
+      "seed": 612052026,
+      "accepted": 23687,
+      "patches": [
+        "P2_C1:shell:r00:s0_0",
+        "P2_C1:shell:r04:s0_2"
+      ],
+      "quality": 0.8,
+      "world_config_sha256": "ea36df85feadef81c2287f0470424e3b7e27268f7043d8af9211e5da42e93837",
+      "by_direction": {
+        "T": {
+          "generated": 333176,
+          "accepted": 8174,
+          "prior": 0.333176,
+          "two_seen_likelihood": 0.02453357984968905,
+          "posterior": 0.34508380124118715,
+          "ci99_family": [
+            0.3353978110174583,
+            0.3548606146299719
+          ]
+        },
+        "B": {
+          "generated": 332846,
+          "accepted": 12292,
+          "prior": 0.332846,
+          "two_seen_likelihood": 0.03692999164778907,
+          "posterior": 0.5189344366107992,
+          "ci99_family": [
+            0.5087023075621606,
+            0.5291554665549372
+          ]
+        },
+        "L": {
+          "generated": 333978,
+          "accepted": 3221,
+          "prior": 0.333978,
+          "two_seen_likelihood": 0.009644347831294278,
+          "posterior": 0.1359817621480137,
+          "ci99_family": [
+            0.1290657842599036,
+            0.14311140492166452
+          ]
+        }
+      }
+    },
+    "0.25": {
+      "worlds": 1000000,
+      "seed": 612052027,
+      "accepted": 103668,
+      "patches": [
+        "P2_C1:shell:r00:s0_0",
+        "P2_C1:shell:r04:s0_2"
+      ],
+      "quality": 0.8,
+      "world_config_sha256": "4f30ce38e5c1e1f7d4e20464bf1439d34c7dba09621f1f4b4d5155ab0b70f80a",
+      "by_direction": {
+        "T": {
+          "generated": 333744,
+          "accepted": 4050,
+          "prior": 0.333744,
+          "two_seen_likelihood": 0.012135049618869553,
+          "posterior": 0.039067021646023846,
+          "ci99_family": [
+            0.03720105615629187,
+            0.040994770785408634
+          ]
+        },
+        "B": {
+          "generated": 333072,
+          "accepted": 52233,
+          "prior": 0.333072,
+          "two_seen_likelihood": 0.1568219484075515,
+          "posterior": 0.5038488250954971,
+          "ci99_family": [
+            0.498961684049924,
+            0.5087354513748736
+          ]
+        },
+        "L": {
+          "generated": 333184,
+          "accepted": 47385,
+          "prior": 0.333184,
+          "two_seen_likelihood": 0.14221871398386476,
+          "posterior": 0.457084153258479,
+          "ci99_family": [
+            0.45221801146911317,
+            0.4619560349139607
+          ]
+        }
+      }
+    }
+  },
+  "t3_same_azimuth": {
+    "observed": "P2_C1:shell:r00:s0_1",
+    "neighbor": "P2_C1:shell:r00:s2_1",
+    "report": "seen",
+    "quality": 0.8,
+    "trust_prior": 0.5,
+    "trust_after": 0.7125587060281469,
+    "structural_prior": 1.0120750829997526e-08,
+    "structural_after": 8.68703171778044e-09,
+    "fallback_prior": 0.003952569169960474,
+    "fallback_after": 0.004053842479894962,
+    "adaptive_prior": 0.001976289645355652,
+    "adaptive_after": 0.0011652479179991538,
+    "change": -0.0008110417273564984,
+    "integration_error_norm": 2.629626243295229e-13
+  }
+}

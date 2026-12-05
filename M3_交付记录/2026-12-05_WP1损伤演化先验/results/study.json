@@ -1,0 +1,4273 @@
+{
+  "schema": "h5.progression.search-development.v1",
+  "smoke": false,
+  "protocol_sha256": "5e2217f56b81bbb1757826669fcbdada426ea8636ecab141bc85bca8b75620ca",
+  "panel_sha256": "be1e6389932b499b4b85568dfad4db0c50143c44dfb5f891ba7273a1a1760806",
+  "settings": {
+    "capped": {
+      "manifest": {
+        "world_config_sha256": "ea36df85feadef81c2287f0470424e3b7e27268f7043d8af9211e5da42e93837",
+        "world_mu": 0.31839340462081733,
+        "world_derived": {
+          "height": 7.0,
+          "diameter": 1.2,
+          "tie_bounds": [
+            2.9,
+            4.1
+          ],
+          "spall_max_length": 1.45,
+          "theta_reference": {
+            "T": 0.046739681815122947,
+            "L": 0.06257086436540651
+          },
+          "theta_bb": {
+            "T": 0.04673968181512295,
+            "L": 0.06257086436540653
+          },
+          "theta_sp": {
+            "T": 0.01929551282051282,
+            "L": 0.025831089743589743
+          },
+          "lp": {
+            "T": 0.5,
+            "L": 0.92
+          },
+          "kappa": 2.422308349609375,
+          "theta_cap": 0.030333333333333327,
+          "beta_bb": {
+            "T": 0.22360679774997894,
+            "L": 0.14999999999999997
+          },
+          "beta_sp": 0.28722813232690136,
+          "beta_cap": 0.2,
+          "beta_demand": 0.6,
+          "log_offset": {
+            "T": -1.1102230246251565e-16,
+            "L": -2.2204460492503136e-16
+          },
+          "axial_ratio": 0.06634615384615385,
+          "rho_eff": 0.06160673076923077,
+          "ke": 150,
+          "spans_m": {
+            "T": 3.5,
+            "L": 8.75
+          },
+          "p2_column_engineering_sha256": "e038eb8be19064755c6abb81319b309ac8306f0e2a268a11f37085f3b4a426ea",
+          "cantilever_only": false
+        },
+        "far_targets": [
+          "P2_C1:shell:r00:s0_0",
+          "P2_C1:shell:r00:s0_2",
+          "P2_C1:shell:r04:s0_2",
+          "P2_C1:shell:r08:s0_2",
+          "P2_C1:shell:r00:s1_0",
+          "P2_C1:shell:r00:s1_2",
+          "P2_C1:shell:r04:s1_2",
+          "P2_C1:shell:r08:s1_2",
+          "P2_C1:shell:r00:s2_0",
+          "P2_C1:shell:r00:s2_2",
+          "P2_C1:shell:r04:s2_2",
+          "P2_C1:shell:r08:s2_2",
+          "P2_C1:shell:r01:s0_0",
+          "P2_C1:shell:r01:s0_2",
+          "P2_C1:shell:r05:s0_2",
+          "P2_C1:shell:r09:s0_2",
+          "P2_C1:shell:r01:s1_0",
+          "P2_C1:shell:r01:s1_2",
+          "P2_C1:shell:r05:s1_2",
+          "P2_C1:shell:r09:s1_2",
+          "P2_C1:shell:r01:s2_0",
+          "P2_C1:shell:r01:s2_2",
+          "P2_C1:shell:r05:s2_2",
+          "P2_C1:shell:r09:s2_2",
+          "P2_C1:shell:r02:s0_0",
+          "P2_C1:shell:r02:s0_2",
+          "P2_C1:shell:r06:s0_2",
+          "P2_C1:shell:r10:s0_2",
+          "P2_C1:shell:r02:s1_0",
+          "P2_C1:shell:r02:s1_2",
+          "P2_C1:shell:r06:s1_2",
+          "P2_C1:shell:r10:s1_2",
+          "P2_C1:shell:r02:s2_0",
+          "P2_C1:shell:r02:s2_2",
+          "P2_C1:shell:r06:s2_2",
+          "P2_C1:shell:r10:s2_2",
+          "P2_C1:shell:r03:s0_0",
+          "P2_C1:shell:r03:s0_2",
+          "P2_C1:shell:r07:s0_2",
+          "P2_C1:shell:r11:s0_2",
+          "P2_C1:shell:r03:s1_0",
+          "P2_C1:shell:r03:s1_2",
+          "P2_C1:shell:r07:s1_2",
+          "P2_C1:shell:r11:s1_2",
+          "P2_C1:shell:r03:s2_0",
+          "P2_C1:shell:r03:s2_2",
+          "P2_C1:shell:r07:s2_2",
+          "P2_C1:shell:r11:s2_2"
+        ],
+        "accessible": 120,
+        "fixed_route": [
+          "P2_C1::column_view_0003_00",
+          "P2_C1:shell:r00:s1_0@near",
+          "P2_C1::column_view_0005_00",
+          "P2_C1:shell:r00:s1_2@left",
+          "P2_C1::column_view_0035_01",
+          "P2_C1:shell:r03:s2_2@right",
+          "P2_C1::column_view_0107_00",
+          "P2_C1::column_view_0107_01",
+          "P2_C1::column_view_0017_01",
+          "P2_C1:shell:r01:s2_2@left",
+          "P2_C1::column_view_0101_00",
+          "P2_C1::column_view_0101_01"
+        ],
+        "arms": {
+          "matched": {
+            "config": {
+              "schema_version": "h5.progression.v1",
+              "role": "agent",
+              "p2_column_engineering": "../buckling/p2_column_engineering.json",
+              "propagation": true,
+              "longitudinal_cap": true,
+              "bearing_mu_d": 0.2,
+              "bearing_reaction_kn": 2350,
+              "column_nominal_force_kn": 430,
+              "column_overstrength_force_kn": 520,
+              "yield_drift": 0.013,
+              "overstrength_ductility": 4.0,
+              "expected_concrete_strength_mpa": 41.6,
+              "expected_steel_yield_mpa": 452.0,
+              "nominal_longitudinal_yield_mpa": 400.0,
+              "transverse_span_m": 3.5,
+              "longitudinal_span_m": 8.75,
+              "beta_demand": 0.6,
+              "beta_cap": 0.2,
+              "beta_total_bb": {
+                "T": 0.3,
+                "L": 0.25
+              },
+              "beta_total_sp": 0.35,
+              "capacity_median_scale": 1.0,
+              "capacity_dispersion_scale": 1.0,
+              "hinge_length_scale": 1.0,
+              "junction_hazard_share": 0.0,
+              "direction_prior": {
+                "T": 0.3333333333333333,
+                "B": 0.3333333333333333,
+                "L": 0.3333333333333333
+              },
+              "mu_z": null,
+              "target_column_any": 0.5,
+              "quad_order": 40,
+              "quad_rule": "geometry_aware",
+              "gamma_order": 32,
+              "mixture_weight": 0.5,
+              "exposure_coupling": "A",
+              "stage_a_exposure": 0.55,
+              "exposure_probabilities": {
+                "buckled": 0.85,
+                "spall_only": 0.35,
+                "intact": 0.0
+              },
+              "bearing_evidence": false,
+              "residual_drift_evidence": false,
+              "tie_beam_evidence": false
+            },
+            "config_sha256": "309869f683fadc52ac7ae04a4f605e44ce3f2d4c5738a890f79b8687520beb7f",
+            "nodes": "c4ebeb42a2b0e5c56dd5e06cf53c9474dd2d7941b9940f66b06a33a63c57c7f9",
+            "mu": 0.3183934046235027
+          },
+          "mechanics_only": {
+            "config": {
+              "schema_version": "h5.progression.v1",
+              "role": "agent",
+              "p2_column_engineering": "../buckling/p2_column_engineering.json",
+              "propagation": true,
+              "longitudinal_cap": true,
+              "bearing_mu_d": 0.2,
+              "bearing_reaction_kn": 2350,
+              "column_nominal_force_kn": 430,
+              "column_overstrength_force_kn": 520,
+              "yield_drift": 0.013,
+              "overstrength_ductility": 4.0,
+              "expected_concrete_strength_mpa": 41.6,
+              "expected_steel_yield_mpa": 452.0,
+              "nominal_longitudinal_yield_mpa": 400.0,
+              "transverse_span_m": 3.5,
+              "longitudinal_span_m": 8.75,
+              "beta_demand": 0.6,
+              "beta_cap": 0.2,
+              "beta_total_bb": {
+                "T": 0.3,
+                "L": 0.25
+              },
+              "beta_total_sp": 0.35,
+              "capacity_median_scale": 1.0,
+              "capacity_dispersion_scale": 1.0,
+              "hinge_length_scale": 1.0,
+              "junction_hazard_share": 0.0,
+              "direction_prior": {
+                "T": 0.3333333333333333,
+                "B": 0.3333333333333333,
+                "L": 0.3333333333333333
+              },
+              "mu_z": null,
+              "target_column_any": 0.5,
+              "quad_order": 40,
+              "quad_rule": "geometry_aware",
+              "gamma_order": 32,
+              "mixture_weight": 0.5,
+              "exposure_coupling": "A",
+              "stage_a_exposure": 0.55,
+              "exposure_probabilities": {
+                "buckled": 0.85,
+                "spall_only": 0.35,
+                "intact": 0.0
+              },
+              "bearing_evidence": false,
+              "residual_drift_evidence": false,
+              "tie_beam_evidence": false
+            },
+            "config_sha256": "309869f683fadc52ac7ae04a4f605e44ce3f2d4c5738a890f79b8687520beb7f",
+            "nodes": "c4ebeb42a2b0e5c56dd5e06cf53c9474dd2d7941b9940f66b06a33a63c57c7f9",
+            "mu": 0.3183934046235027
+          },
+          "legacy": {
+            "config": {
+              "schema_version": "h5.progression.v1",
+              "role": "agent",
+              "p2_column_engineering": "../buckling/p2_column_engineering.json",
+              "propagation": false,
+              "longitudinal_cap": true,
+              "bearing_mu_d": 0.2,
+              "bearing_reaction_kn": 2350,
+              "column_nominal_force_kn": 430,
+              "column_overstrength_force_kn": 520,
+              "yield_drift": 0.013,
+              "overstrength_ductility": 4.0,
+              "expected_concrete_strength_mpa": 41.6,
+              "expected_steel_yield_mpa": 452.0,
+              "nominal_longitudinal_yield_mpa": 400.0,
+              "transverse_span_m": 3.5,
+              "longitudinal_span_m": 8.75,
+              "beta_demand": 0.6,
+              "beta_cap": 0.2,
+              "beta_total_bb": {
+                "T": 0.3,
+                "L": 0.25
+              },
+              "beta_total_sp": 0.35,
+              "capacity_median_scale": 1.0,
+              "capacity_dispersion_scale": 1.0,
+              "hinge_length_scale": 1.0,
+              "junction_hazard_share": 0.0,
+              "direction_prior": {
+                "T": 0.3333333333333333,
+                "B": 0.3333333333333333,
+                "L": 0.3333333333333333
+              },
+              "mu_z": null,
+              "target_column_any": 0.5,
+              "quad_order": 40,
+              "quad_rule": "geometry_aware",
+              "gamma_order": 32,
+              "mixture_weight": 0.5,
+              "exposure_coupling": "A",
+              "stage_a_exposure": 0.55,
+              "exposure_probabilities": {
+                "buckled": 0.85,
+                "spall_only": 0.35,
+                "intact": 0.0
+              },
+              "bearing_evidence": false,
+              "residual_drift_evidence": false,
+              "tie_beam_evidence": false
+            },
+            "config_sha256": "1056effe0997e15d05ebb51d51c12f5372281b5e6c94c6cfc1435ea76831f808",
+            "nodes": null,
+            "mu": null
+          },
+          "fixed": {
+            "config": {
+              "schema_version": "h5.progression.v1",
+              "role": "agent",
+              "p2_column_engineering": "../buckling/p2_column_engineering.json",
+              "propagation": true,
+              "longitudinal_cap": true,
+              "bearing_mu_d": 0.2,
+              "bearing_reaction_kn": 2350,
+              "column_nominal_force_kn": 430,
+              "column_overstrength_force_kn": 520,
+              "yield_drift": 0.013,
+              "overstrength_ductility": 4.0,
+              "expected_concrete_strength_mpa": 41.6,
+              "expected_steel_yield_mpa": 452.0,
+              "nominal_longitudinal_yield_mpa": 400.0,
+              "transverse_span_m": 3.5,
+              "longitudinal_span_m": 8.75,
+              "beta_demand": 0.6,
+              "beta_cap": 0.2,
+              "beta_total_bb": {
+                "T": 0.3,
+                "L": 0.25
+              },
+              "beta_total_sp": 0.35,
+              "capacity_median_scale": 1.0,
+              "capacity_dispersion_scale": 1.0,
+              "hinge_length_scale": 1.0,
+              "junction_hazard_share": 0.0,
+              "direction_prior": {
+                "T": 0.3333333333333333,
+                "B": 0.3333333333333333,
+                "L": 0.3333333333333333
+              },
+              "mu_z": null,
+              "target_column_any": 0.5,
+              "quad_order": 40,
+              "quad_rule": "geometry_aware",
+              "gamma_order": 32,
+              "mixture_weight": 0.5,
+              "exposure_coupling": "A",
+              "stage_a_exposure": 0.55,
+              "exposure_probabilities": {
+                "buckled": 0.85,
+                "spall_only": 0.35,
+                "intact": 0.0
+              },
+              "bearing_evidence": false,
+              "residual_drift_evidence": false,
+              "tie_beam_evidence": false
+            },
+            "config_sha256": "309869f683fadc52ac7ae04a4f605e44ce3f2d4c5738a890f79b8687520beb7f",
+            "nodes": "c4ebeb42a2b0e5c56dd5e06cf53c9474dd2d7941b9940f66b06a33a63c57c7f9",
+            "mu": 0.3183934046235027
+          },
+          "ordinary": {
+            "config": {
+              "schema_version": "h5.progression.v1",
+              "role": "agent",
+              "p2_column_engineering": "../buckling/p2_column_engineering.json",
+              "propagation": true,
+              "longitudinal_cap": true,
+              "bearing_mu_d": 0.2,
+              "bearing_reaction_kn": 2350,
+              "column_nominal_force_kn": 430,
+              "column_overstrength_force_kn": 520,
+              "yield_drift": 0.013,
+              "overstrength_ductility": 4.0,
+              "expected_concrete_strength_mpa": 41.6,
+              "expected_steel_yield_mpa": 452.0,
+              "nominal_longitudinal_yield_mpa": 400.0,
+              "transverse_span_m": 3.5,
+              "longitudinal_span_m": 8.75,
+              "beta_demand": 0.6,
+              "beta_cap": 0.2,
+              "beta_total_bb": {
+                "T": 0.3,
+                "L": 0.25
+              },
+              "beta_total_sp": 0.35,
+              "capacity_median_scale": 1.0,
+              "capacity_dispersion_scale": 1.0,
+              "hinge_length_scale": 1.0,
+              "junction_hazard_share": 0.0,
+              "direction_prior": {
+                "T": 0.3333333333333333,
+                "B": 0.3333333333333333,
+                "L": 0.3333333333333333
+              },
+              "mu_z": null,
+              "target_column_any": 0.5,
+              "quad_order": 40,
+              "quad_rule": "geometry_aware",
+              "gamma_order": 32,
+              "mixture_weight": 0.5,
+              "exposure_coupling": "A",
+              "stage_a_exposure": 0.55,
+              "exposure_probabilities": {
+                "buckled": 0.85,
+                "spall_only": 0.35,
+                "intact": 0.0
+              },
+              "bearing_evidence": false,
+              "residual_drift_evidence": false,
+              "tie_beam_evidence": false
+            },
+            "config_sha256": "309869f683fadc52ac7ae04a4f605e44ce3f2d4c5738a890f79b8687520beb7f",
+            "nodes": "c4ebeb42a2b0e5c56dd5e06cf53c9474dd2d7941b9940f66b06a33a63c57c7f9",
+            "mu": 0.3183934046235027
+          },
+          "M1_0.7": {
+            "config": {
+              "schema_version": "h5.progression.v1",
+              "role": "agent",
+              "p2_column_engineering": "../buckling/p2_column_engineering.json",
+              "propagation": true,
+              "longitudinal_cap": true,
+              "bearing_mu_d": 0.2,
+              "bearing_reaction_kn": 2350,
+              "column_nominal_force_kn": 430,
+              "column_overstrength_force_kn": 520,
+              "yield_drift": 0.013,
+              "overstrength_ductility": 4.0,
+              "expected_concrete_strength_mpa": 41.6,
+              "expected_steel_yield_mpa": 452.0,
+              "nominal_longitudinal_yield_mpa": 400.0,
+              "transverse_span_m": 3.5,
+              "longitudinal_span_m": 8.75,
+              "beta_demand": 0.6,
+              "beta_cap": 0.2,
+              "beta_total_bb": {
+                "T": 0.3,
+                "L": 0.25
+              },
+              "beta_total_sp": 0.35,
+              "capacity_median_scale": 0.7,
+              "capacity_dispersion_scale": 1.0,
+              "hinge_length_scale": 1.0,
+              "junction_hazard_share": 0.0,
+              "direction_prior": {
+                "T": 0.3333333333333333,
+                "B": 0.3333333333333333,
+                "L": 0.3333333333333333
+              },
+              "mu_z": 0.3183934046235027,
+              "target_column_any": 0.5,
+              "quad_order": 40,
+              "quad_rule": "geometry_aware",
+              "gamma_order": 32,
+              "mixture_weight": 0.5,
+              "exposure_coupling": "A",
+              "stage_a_exposure": 0.55,
+              "exposure_probabilities": {
+                "buckled": 0.85,
+                "spall_only": 0.35,
+                "intact": 0.0
+              },
+              "bearing_evidence": false,
+              "residual_drift_evidence": false,
+              "tie_beam_evidence": false
+            },
+            "config_sha256": "05b0880b0be0c522e1f23152aeab6b3b29abd0142548c5c5990424f411f9b275",
+            "nodes": "13fcd7793632a294cecbfdc55d67b1be2e6f759ba6a837b33731d3039b702c94",
+            "mu": 0.3183934046235027
+          },
+          "M1_0.85": {
+            "config": {
+              "schema_version": "h5.progression.v1",
+              "role": "agent",
+              "p2_column_engineering": "../buckling/p2_column_engineering.json",
+              "propagation": true,
+              "longitudinal_cap": true,
+              "bearing_mu_d": 0.2,
+              "bearing_reaction_kn": 2350,
+              "column_nominal_force_kn": 430,
+              "column_overstrength_force_kn": 520,
+              "yield_drift": 0.013,
+              "overstrength_ductility": 4.0,
+              "expected_concrete_strength_mpa": 41.6,
+              "expected_steel_yield_mpa": 452.0,
+              "nominal_longitudinal_yield_mpa": 400.0,
+              "transverse_span_m": 3.5,
+              "longitudinal_span_m": 8.75,
+              "beta_demand": 0.6,
+              "beta_cap": 0.2,
+              "beta_total_bb": {
+                "T": 0.3,
+                "L": 0.25
+              },
+              "beta_total_sp": 0.35,
+              "capacity_median_scale": 0.85,
+              "capacity_dispersion_scale": 1.0,
+              "hinge_length_scale": 1.0,
+              "junction_hazard_share": 0.0,
+              "direction_prior": {
+                "T": 0.3333333333333333,
+                "B": 0.3333333333333333,
+                "L": 0.3333333333333333
+              },
+              "mu_z": 0.3183934046235027,
+              "target_column_any": 0.5,
+              "quad_order": 40,
+              "quad_rule": "geometry_aware",
+              "gamma_order": 32,
+              "mixture_weight": 0.5,
+              "exposure_coupling": "A",
+              "stage_a_exposure": 0.55,
+              "exposure_probabilities": {
+                "buckled": 0.85,
+                "spall_only": 0.35,
+                "intact": 0.0
+              },
+              "bearing_evidence": false,
+              "residual_drift_evidence": false,
+              "tie_beam_evidence": false
+            },
+            "config_sha256": "0be93cbb01b6403dd21a2d9c04e7a8ea7737f837249fde893480bc0bdcba305a",
+            "nodes": "c3b44b0ffcfafd7083571faaccde0fd6472bff0ba8a59ad1e1cbe9d3193d7149",
+            "mu": 0.3183934046235027
+          },
+          "M1_1.15": {
+            "config": {
+              "schema_version": "h5.progression.v1",
+              "role": "agent",
+              "p2_column_engineering": "../buckling/p2_column_engineering.json",
+              "propagation": true,
+              "longitudinal_cap": true,
+              "bearing_mu_d": 0.2,
+              "bearing_reaction_kn": 2350,
+              "column_nominal_force_kn": 430,
+              "column_overstrength_force_kn": 520,
+              "yield_drift": 0.013,
+              "overstrength_ductility": 4.0,
+              "expected_concrete_strength_mpa": 41.6,
+              "expected_steel_yield_mpa": 452.0,
+              "nominal_longitudinal_yield_mpa": 400.0,
+              "transverse_span_m": 3.5,
+              "longitudinal_span_m": 8.75,
+              "beta_demand": 0.6,
+              "beta_cap": 0.2,
+              "beta_total_bb": {
+                "T": 0.3,
+                "L": 0.25
+              },
+              "beta_total_sp": 0.35,
+              "capacity_median_scale": 1.15,
+              "capacity_dispersion_scale": 1.0,
+              "hinge_length_scale": 1.0,
+              "junction_hazard_share": 0.0,
+              "direction_prior": {
+                "T": 0.3333333333333333,
+                "B": 0.3333333333333333,
+                "L": 0.3333333333333333
+              },
+              "mu_z": 0.3183934046235027,
+              "target_column_any": 0.5,
+              "quad_order": 40,
+              "quad_rule": "geometry_aware",
+              "gamma_order": 32,
+              "mixture_weight": 0.5,
+              "exposure_coupling": "A",
+              "stage_a_exposure": 0.55,
+              "exposure_probabilities": {
+                "buckled": 0.85,
+                "spall_only": 0.35,
+                "intact": 0.0
+              },
+              "bearing_evidence": false,
+              "residual_drift_evidence": false,
+              "tie_beam_evidence": false
+            },
+            "config_sha256": "f79256ad255ed8f5cacfc53bc7680ebd5d10a7661b017e7f55b2d70a87759821",
+            "nodes": "5658805d93e938ff3245bd049f909d464c59cba650e0753a7241f4d572783eb8",
+            "mu": 0.3183934046235027
+          },
+          "M1_1.3": {
+            "config": {
+              "schema_version": "h5.progression.v1",
+              "role": "agent",
+              "p2_column_engineering": "../buckling/p2_column_engineering.json",
+              "propagation": true,
+              "longitudinal_cap": true,
+              "bearing_mu_d": 0.2,
+              "bearing_reaction_kn": 2350,
+              "column_nominal_force_kn": 430,
+              "column_overstrength_force_kn": 520,
+              "yield_drift": 0.013,
+              "overstrength_ductility": 4.0,
+              "expected_concrete_strength_mpa": 41.6,
+              "expected_steel_yield_mpa": 452.0,
+              "nominal_longitudinal_yield_mpa": 400.0,
+              "transverse_span_m": 3.5,
+              "longitudinal_span_m": 8.75,
+              "beta_demand": 0.6,
+              "beta_cap": 0.2,
+              "beta_total_bb": {
+                "T": 0.3,
+                "L": 0.25
+              },
+              "beta_total_sp": 0.35,
+              "capacity_median_scale": 1.3,
+              "capacity_dispersion_scale": 1.0,
+              "hinge_length_scale": 1.0,
+              "junction_hazard_share": 0.0,
+              "direction_prior": {
+                "T": 0.3333333333333333,
+                "B": 0.3333333333333333,
+                "L": 0.3333333333333333
+              },
+              "mu_z": 0.3183934046235027,
+              "target_column_any": 0.5,
+              "quad_order": 40,
+              "quad_rule": "geometry_aware",
+              "gamma_order": 32,
+              "mixture_weight": 0.5,
+              "exposure_coupling": "A",
+              "stage_a_exposure": 0.55,
+              "exposure_probabilities": {
+                "buckled": 0.85,
+                "spall_only": 0.35,
+                "intact": 0.0
+              },
+              "bearing_evidence": false,
+              "residual_drift_evidence": false,
+              "tie_beam_evidence": false
+            },
+            "config_sha256": "c2aaefdb115ab66e55f261693306eec5f7492a7bfaf8a40dd945d455d83fae59",
+            "nodes": "f461ab9d793cf674ac37c442da86eaa4038a86c14182508ee2d2e6e17df4f79a",
+            "mu": 0.3183934046235027
+          },
+          "M2_0.7": {
+            "config": {
+              "schema_version": "h5.progression.v1",
+              "role": "agent",
+              "p2_column_engineering": "../buckling/p2_column_engineering.json",
+              "propagation": true,
+              "longitudinal_cap": true,
+              "bearing_mu_d": 0.2,
+              "bearing_reaction_kn": 2350,
+              "column_nominal_force_kn": 430,
+              "column_overstrength_force_kn": 520,
+              "yield_drift": 0.013,
+              "overstrength_ductility": 4.0,
+              "expected_concrete_strength_mpa": 41.6,
+              "expected_steel_yield_mpa": 452.0,
+              "nominal_longitudinal_yield_mpa": 400.0,
+              "transverse_span_m": 3.5,
+              "longitudinal_span_m": 8.75,
+              "beta_demand": 0.6,
+              "beta_cap": 0.2,
+              "beta_total_bb": {
+                "T": 0.3,
+                "L": 0.25
+              },
+              "beta_total_sp": 0.35,
+              "capacity_median_scale": 1.0,
+              "capacity_dispersion_scale": 0.7,
+              "hinge_length_scale": 1.0,
+              "junction_hazard_share": 0.0,
+              "direction_prior": {
+                "T": 0.3333333333333333,
+                "B": 0.3333333333333333,
+                "L": 0.3333333333333333
+              },
+              "mu_z": 0.3183934046235027,
+              "target_column_any": 0.5,
+              "quad_order": 40,
+              "quad_rule": "geometry_aware",
+              "gamma_order": 32,
+              "mixture_weight": 0.5,
+              "exposure_coupling": "A",
+              "stage_a_exposure": 0.55,
+              "exposure_probabilities": {
+                "buckled": 0.85,
+                "spall_only": 0.35,
+                "intact": 0.0
+              },
+              "bearing_evidence": false,
+              "residual_drift_evidence": false,
+              "tie_beam_evidence": false
+            },
+            "config_sha256": "39efbdb8c72370c9e0951c9838e642d320895aea16734fb333e367e1038ce273",
+            "nodes": "18a2215c488a7b93c5afe07b94cb3e0ed669da67295e386edd809e08578772d0",
+            "mu": 0.3183934046235027
+          },
+          "M2_1.4": {
+            "config": {
+              "schema_version": "h5.progression.v1",
+              "role": "agent",
+              "p2_column_engineering": "../buckling/p2_column_engineering.json",
+              "propagation": true,
+              "longitudinal_cap": true,
+              "bearing_mu_d": 0.2,
+              "bearing_reaction_kn": 2350,
+              "column_nominal_force_kn": 430,
+              "column_overstrength_force_kn": 520,
+              "yield_drift": 0.013,
+              "overstrength_ductility": 4.0,
+              "expected_concrete_strength_mpa": 41.6,
+              "expected_steel_yield_mpa": 452.0,
+              "nominal_longitudinal_yield_mpa": 400.0,
+              "transverse_span_m": 3.5,
+              "longitudinal_span_m": 8.75,
+              "beta_demand": 0.6,
+              "beta_cap": 0.2,
+              "beta_total_bb": {
+                "T": 0.3,
+                "L": 0.25
+              },
+              "beta_total_sp": 0.35,
+              "capacity_median_scale": 1.0,
+              "capacity_dispersion_scale": 1.4,
+              "hinge_length_scale": 1.0,
+              "junction_hazard_share": 0.0,
+              "direction_prior": {
+                "T": 0.3333333333333333,
+                "B": 0.3333333333333333,
+                "L": 0.3333333333333333
+              },
+              "mu_z": 0.3183934046235027,
+              "target_column_any": 0.5,
+              "quad_order": 40,
+              "quad_rule": "geometry_aware",
+              "gamma_order": 32,
+              "mixture_weight": 0.5,
+              "exposure_coupling": "A",
+              "stage_a_exposure": 0.55,
+              "exposure_probabilities": {
+                "buckled": 0.85,
+                "spall_only": 0.35,
+                "intact": 0.0
+              },
+              "bearing_evidence": false,
+              "residual_drift_evidence": false,
+              "tie_beam_evidence": false
+            },
+            "config_sha256": "774c975d20868f62568779df6c6d84fde51fb8ae3ac9fa7186c51f9611496295",
+            "nodes": "2bcfb46907cf2630c45db3a841062b4ad1a24920765c76ca95bf464f6513e785",
+            "mu": 0.3183934046235027
+          },
+          "M3_0.7": {
+            "config": {
+              "schema_version": "h5.progression.v1",
+              "role": "agent",
+              "p2_column_engineering": "../buckling/p2_column_engineering.json",
+              "propagation": true,
+              "longitudinal_cap": true,
+              "bearing_mu_d": 0.2,
+              "bearing_reaction_kn": 2350,
+              "column_nominal_force_kn": 430,
+              "column_overstrength_force_kn": 520,
+              "yield_drift": 0.013,
+              "overstrength_ductility": 4.0,
+              "expected_concrete_strength_mpa": 41.6,
+              "expected_steel_yield_mpa": 452.0,
+              "nominal_longitudinal_yield_mpa": 400.0,
+              "transverse_span_m": 3.5,
+              "longitudinal_span_m": 8.75,
+              "beta_demand": 0.6,
+              "beta_cap": 0.2,
+              "beta_total_bb": {
+                "T": 0.3,
+                "L": 0.25
+              },
+              "beta_total_sp": 0.35,
+              "capacity_median_scale": 1.0,
+              "capacity_dispersion_scale": 1.0,
+              "hinge_length_scale": 0.7,
+              "junction_hazard_share": 0.0,
+              "direction_prior": {
+                "T": 0.3333333333333333,
+                "B": 0.3333333333333333,
+                "L": 0.3333333333333333
+              },
+              "mu_z": 0.3183934046235027,
+              "target_column_any": 0.5,
+              "quad_order": 40,
+              "quad_rule": "geometry_aware",
+              "gamma_order": 32,
+              "mixture_weight": 0.5,
+              "exposure_coupling": "A",
+              "stage_a_exposure": 0.55,
+              "exposure_probabilities": {
+                "buckled": 0.85,
+                "spall_only": 0.35,
+                "intact": 0.0
+              },
+              "bearing_evidence": false,
+              "residual_drift_evidence": false,
+              "tie_beam_evidence": false
+            },
+            "config_sha256": "2ad2eb4116a2c3b0dc23000490989c2479a0476fc57cd2f313ab89594e507c3a",
+            "nodes": "5e553af97afcd39626aec700129503c56f2b6265aaf62233edbf6015c65fbd85",
+            "mu": 0.3183934046235027
+          },
+          "M3_1.3": {
+            "config": {
+              "schema_version": "h5.progression.v1",
+              "role": "agent",
+              "p2_column_engineering": "../buckling/p2_column_engineering.json",
+              "propagation": true,
+              "longitudinal_cap": true,
+              "bearing_mu_d": 0.2,
+              "bearing_reaction_kn": 2350,
+              "column_nominal_force_kn": 430,
+              "column_overstrength_force_kn": 520,
+              "yield_drift": 0.013,
+              "overstrength_ductility": 4.0,
+              "expected_concrete_strength_mpa": 41.6,
+              "expected_steel_yield_mpa": 452.0,
+              "nominal_longitudinal_yield_mpa": 400.0,
+              "transverse_span_m": 3.5,
+              "longitudinal_span_m": 8.75,
+              "beta_demand": 0.6,
+              "beta_cap": 0.2,
+              "beta_total_bb": {
+                "T": 0.3,
+                "L": 0.25
+              },
+              "beta_total_sp": 0.35,
+              "capacity_median_scale": 1.0,
+              "capacity_dispersion_scale": 1.0,
+              "hinge_length_scale": 1.3,
+              "junction_hazard_share": 0.0,
+              "direction_prior": {
+                "T": 0.3333333333333333,
+                "B": 0.3333333333333333,
+                "L": 0.3333333333333333
+              },
+              "mu_z": 0.3183934046235027,
+              "target_column_any": 0.5,
+              "quad_order": 40,
+              "quad_rule": "geometry_aware",
+              "gamma_order": 32,
+              "mixture_weight": 0.5,
+              "exposure_coupling": "A",
+              "stage_a_exposure": 0.55,
+              "exposure_probabilities": {
+                "buckled": 0.85,
+                "spall_only": 0.35,
+                "intact": 0.0
+              },
+              "bearing_evidence": false,
+              "residual_drift_evidence": false,
+              "tie_beam_evidence": false
+            },
+            "config_sha256": "37d4c644b45eca3410d27db7ca09988bfa83cea4e666960f1af9ddbee0ead0e8",
+            "nodes": "f220a5907398125820c2ad71b1810897185209b72ddaf751fdb21a390c3d5321",
+            "mu": 0.3183934046235027
+          },
+          "M4_2.9": {
+            "config": {
+              "schema_version": "h5.progression.v1",
+              "role": "agent",
+              "p2_column_engineering": "../buckling/p2_column_engineering.json",
+              "propagation": true,
+              "longitudinal_cap": true,
+              "bearing_mu_d": 0.2,
+              "bearing_reaction_kn": 2350,
+              "column_nominal_force_kn": 430,
+              "column_overstrength_force_kn": 520,
+              "yield_drift": 0.013,
+              "overstrength_ductility": 4.0,
+              "expected_concrete_strength_mpa": 41.6,
+              "expected_steel_yield_mpa": 452.0,
+              "nominal_longitudinal_yield_mpa": 400.0,
+              "transverse_span_m": 2.9,
+              "longitudinal_span_m": 8.75,
+              "beta_demand": 0.6,
+              "beta_cap": 0.2,
+              "beta_total_bb": {
+                "T": 0.3,
+                "L": 0.25
+              },
+              "beta_total_sp": 0.35,
+              "capacity_median_scale": 1.0,
+              "capacity_dispersion_scale": 1.0,
+              "hinge_length_scale": 1.0,
+              "junction_hazard_share": 0.0,
+              "direction_prior": {
+                "T": 0.3333333333333333,
+                "B": 0.3333333333333333,
+                "L": 0.3333333333333333
+              },
+              "mu_z": 0.3183934046235027,
+              "target_column_any": 0.5,
+              "quad_order": 40,
+              "quad_rule": "geometry_aware",
+              "gamma_order": 32,
+              "mixture_weight": 0.5,
+              "exposure_coupling": "A",
+              "stage_a_exposure": 0.55,
+              "exposure_probabilities": {
+                "buckled": 0.85,
+                "spall_only": 0.35,
+                "intact": 0.0
+              },
+              "bearing_evidence": false,
+              "residual_drift_evidence": false,
+              "tie_beam_evidence": false
+            },
+            "config_sha256": "1d06b916f1c1a2b32f08c343b31d9ddc7da58d776526cee9a316bbfd6fa97c96",
+            "nodes": "e53b604da701b74dad5280cf4a7b2e1cd0f2923deaa4931a082a83c10bb0dd0a",
+            "mu": 0.3183934046235027
+          },
+          "M4_4.5": {
+            "config": {
+              "schema_version": "h5.progression.v1",
+              "role": "agent",
+              "p2_column_engineering": "../buckling/p2_column_engineering.json",
+              "propagation": true,
+              "longitudinal_cap": true,
+              "bearing_mu_d": 0.2,
+              "bearing_reaction_kn": 2350,
+              "column_nominal_force_kn": 430,
+              "column_overstrength_force_kn": 520,
+              "yield_drift": 0.013,
+              "overstrength_ductility": 4.0,
+              "expected_concrete_strength_mpa": 41.6,
+              "expected_steel_yield_mpa": 452.0,
+              "nominal_longitudinal_yield_mpa": 400.0,
+              "transverse_span_m": 4.5,
+              "longitudinal_span_m": 8.75,
+              "beta_demand": 0.6,
+              "beta_cap": 0.2,
+              "beta_total_bb": {
+                "T": 0.3,
+                "L": 0.25
+              },
+              "beta_total_sp": 0.35,
+              "capacity_median_scale": 1.0,
+              "capacity_dispersion_scale": 1.0,
+              "hinge_length_scale": 1.0,
+              "junction_hazard_share": 0.0,
+              "direction_prior": {
+                "T": 0.3333333333333333,
+                "B": 0.3333333333333333,
+                "L": 0.3333333333333333
+              },
+              "mu_z": 0.3183934046235027,
+              "target_column_any": 0.5,
+              "quad_order": 40,
+              "quad_rule": "geometry_aware",
+              "gamma_order": 32,
+              "mixture_weight": 0.5,
+              "exposure_coupling": "A",
+              "stage_a_exposure": 0.55,
+              "exposure_probabilities": {
+                "buckled": 0.85,
+                "spall_only": 0.35,
+                "intact": 0.0
+              },
+              "bearing_evidence": false,
+              "residual_drift_evidence": false,
+              "tie_beam_evidence": false
+            },
+            "config_sha256": "206d4b1de03b1191803d967ea430bd76b25a5e035a8140f2449fe739d0957b8b",
+            "nodes": "532b8738c66a3738a9bebfc9c790ea333870916c7a6cc19ae83029538cba6585",
+            "mu": 0.3183934046235027
+          },
+          "M6_0.25": {
+            "config": {
+              "schema_version": "h5.progression.v1",
+              "role": "agent",
+              "p2_column_engineering": "../buckling/p2_column_engineering.json",
+              "propagation": true,
+              "longitudinal_cap": true,
+              "bearing_mu_d": 0.25,
+              "bearing_reaction_kn": 2350,
+              "column_nominal_force_kn": 430,
+              "column_overstrength_force_kn": 520,
+              "yield_drift": 0.013,
+              "overstrength_ductility": 4.0,
+              "expected_concrete_strength_mpa": 41.6,
+              "expected_steel_yield_mpa": 452.0,
+              "nominal_longitudinal_yield_mpa": 400.0,
+              "transverse_span_m": 3.5,
+              "longitudinal_span_m": 8.75,
+              "beta_demand": 0.6,
+              "beta_cap": 0.2,
+              "beta_total_bb": {
+                "T": 0.3,
+                "L": 0.25
+              },
+              "beta_total_sp": 0.35,
+              "capacity_median_scale": 1.0,
+              "capacity_dispersion_scale": 1.0,
+              "hinge_length_scale": 1.0,
+              "junction_hazard_share": 0.0,
+              "direction_prior": {
+                "T": 0.3333333333333333,
+                "B": 0.3333333333333333,
+                "L": 0.3333333333333333
+              },
+              "mu_z": 0.3183934046235027,
+              "target_column_any": 0.5,
+              "quad_order": 40,
+              "quad_rule": "geometry_aware",
+              "gamma_order": 32,
+              "mixture_weight": 0.5,
+              "exposure_coupling": "A",
+              "stage_a_exposure": 0.55,
+              "exposure_probabilities": {
+                "buckled": 0.85,
+                "spall_only": 0.35,
+                "intact": 0.0
+              },
+              "bearing_evidence": false,
+              "residual_drift_evidence": false,
+              "tie_beam_evidence": false
+            },
+            "config_sha256": "050a181637a5d450bd50c97681fe0a730bfd34560c7fd956937a7366f538204d",
+            "nodes": "34b1789719c1c4db935b535b4b40d99720b99363a6954ef3d08c5fbc9cd37982",
+            "mu": 0.3183934046235027
+          },
+          "M7_transverse": {
+            "config": {
+              "schema_version": "h5.progression.v1",
+              "role": "agent",
+              "p2_column_engineering": "../buckling/p2_column_engineering.json",
+              "propagation": true,
+              "longitudinal_cap": true,
+              "bearing_mu_d": 0.2,
+              "bearing_reaction_kn": 2350,
+              "column_nominal_force_kn": 430,
+              "column_overstrength_force_kn": 520,
+              "yield_drift": 0.013,
+              "overstrength_ductility": 4.0,
+              "expected_concrete_strength_mpa": 41.6,
+              "expected_steel_yield_mpa": 452.0,
+              "nominal_longitudinal_yield_mpa": 400.0,
+              "transverse_span_m": 3.5,
+              "longitudinal_span_m": 8.75,
+              "beta_demand": 0.6,
+              "beta_cap": 0.2,
+              "beta_total_bb": {
+                "T": 0.3,
+                "L": 0.25
+              },
+              "beta_total_sp": 0.35,
+              "capacity_median_scale": 1.0,
+              "capacity_dispersion_scale": 1.0,
+              "hinge_length_scale": 1.0,
+              "junction_hazard_share": 0.0,
+              "direction_prior": {
+                "T": 0.6,
+                "B": 0.25,
+                "L": 0.15
+              },
+              "mu_z": 0.3183934046235027,
+              "target_column_any": 0.5,
+              "quad_order": 40,
+              "quad_rule": "geometry_aware",
+              "gamma_order": 32,
+              "mixture_weight": 0.5,
+              "exposure_coupling": "A",
+              "stage_a_exposure": 0.55,
+              "exposure_probabilities": {
+                "buckled": 0.85,
+                "spall_only": 0.35,
+                "intact": 0.0
+              },
+              "bearing_evidence": false,
+              "residual_drift_evidence": false,
+              "tie_beam_evidence": false
+            },
+            "config_sha256": "6712bfb547ff08830a4e1df12264789993f06728fb7b9b22969ec196aeb3bd34",
+            "nodes": "b2cad1d274f300e2ce498d9df439ebbf7fa469ad5960a63cf2f6a73c6c2f47b8",
+            "mu": 0.3183934046235027
+          }
+        }
+      },
+      "metrics": {
+        "worlds": 192,
+        "positive": 86,
+        "reachable_positive": 82,
+        "arms": {
+          "matched": {
+            "first_mean": 2.207317073170732,
+            "first_sum": 181,
+            "hit1": 49,
+            "hit2": 59,
+            "hit_budget": 82,
+            "common": {
+              "wrong": 3,
+              "wrong_location": 3,
+              "unsupported_true_location": 0,
+              "correct": 40,
+              "claims": 43,
+              "seconds": 81.70000000000005,
+              "trust_far": 0.7443587516935558,
+              "trust_end": 0.7452026787939648
+            },
+            "ranked": {
+              "wrong": 2,
+              "wrong_location": 2,
+              "unsupported_true_location": 0,
+              "correct": 61,
+              "claims": 63,
+              "seconds": 77.95000000000003,
+              "trust_far": 0.7443587516935558,
+              "trust_end": 0.7509179179332595
+            }
+          },
+          "mechanics_only": {
+            "first_mean": 2.2804878048780486,
+            "first_sum": 187,
+            "hit1": 46,
+            "hit2": 63,
+            "hit_budget": 82,
+            "common": {
+              "wrong": 4,
+              "wrong_location": 4,
+              "unsupported_true_location": 0,
+              "correct": 40,
+              "claims": 44,
+              "seconds": 81.70000000000005,
+              "trust_far": 0.5000000000000001,
+              "trust_end": 0.5715246701201002
+            },
+            "ranked": {
+              "wrong": 2,
+              "wrong_location": 2,
+              "unsupported_true_location": 0,
+              "correct": 61,
+              "claims": 63,
+              "seconds": 77.85000000000004,
+              "trust_far": 0.5000000000000001,
+              "trust_end": 0.6030064756747738
+            }
+          },
+          "legacy": {
+            "first_mean": 5.841463414634147,
+            "first_sum": 479,
+            "hit1": 6,
+            "hit2": 42,
+            "hit_budget": 80,
+            "common": {
+              "wrong": 0,
+              "wrong_location": 0,
+              "unsupported_true_location": 0,
+              "correct": 0,
+              "claims": 0,
+              "seconds": 86.40000000000005,
+              "trust_far": 0.5000000000000001,
+              "trust_end": 0.49884851946578057
+            },
+            "ranked": {
+              "wrong": 0,
+              "wrong_location": 0,
+              "unsupported_true_location": 0,
+              "correct": 0,
+              "claims": 0,
+              "seconds": 86.40000000000005,
+              "trust_far": 0.5000000000000001,
+              "trust_end": 0.4958475772518344
+            }
+          },
+          "fixed": {
+            "first_mean": 2.1707317073170733,
+            "first_sum": 178,
+            "hit1": 50,
+            "hit2": 61,
+            "hit_budget": 82,
+            "common": {
+              "wrong": 3,
+              "wrong_location": 3,
+              "unsupported_true_location": 0,
+              "correct": 39,
+              "claims": 42,
+              "seconds": 81.85000000000004,
+              "trust_far": 0.5,
+              "trust_end": 0.5
+            }
+          },
+          "ordinary": {
+            "first_mean": 2.207317073170732,
+            "first_sum": 181,
+            "hit1": 49,
+            "hit2": 59,
+            "hit_budget": 82,
+            "common": {
+              "wrong": 3,
+              "wrong_location": 3,
+              "unsupported_true_location": 0,
+              "correct": 40,
+              "claims": 43,
+              "seconds": 81.70000000000005,
+              "trust_far": 0.7443587516935558,
+              "trust_end": 0.7460112607001589
+            }
+          },
+          "M1_0.7": {
+            "first_mean": 2.182926829268293,
+            "first_sum": 179,
+            "hit1": 49,
+            "hit2": 59,
+            "hit_budget": 82,
+            "common": {
+              "wrong": 3,
+              "wrong_location": 3,
+              "unsupported_true_location": 0,
+              "correct": 40,
+              "claims": 43,
+              "seconds": 81.68333333333338,
+              "trust_far": 0.7627021814037978,
+              "trust_end": 0.76403918147269
+            }
+          },
+          "M1_0.85": {
+            "first_mean": 2.1951219512195124,
+            "first_sum": 180,
+            "hit1": 49,
+            "hit2": 59,
+            "hit_budget": 82,
+            "common": {
+              "wrong": 3,
+              "wrong_location": 3,
+              "unsupported_true_location": 0,
+              "correct": 40,
+              "claims": 43,
+              "seconds": 81.68333333333338,
+              "trust_far": 0.7541154435200695,
+              "trust_end": 0.7551875476520093
+            }
+          },
+          "M1_1.15": {
+            "first_mean": 2.2195121951219514,
+            "first_sum": 182,
+            "hit1": 49,
+            "hit2": 59,
+            "hit_budget": 82,
+            "common": {
+              "wrong": 3,
+              "wrong_location": 3,
+              "unsupported_true_location": 0,
+              "correct": 40,
+              "claims": 43,
+              "seconds": 81.70000000000005,
+              "trust_far": 0.7355905802002521,
+              "trust_end": 0.7362494073127778
+            }
+          },
+          "M1_1.3": {
+            "first_mean": 2.268292682926829,
+            "first_sum": 186,
+            "hit1": 49,
+            "hit2": 59,
+            "hit_budget": 82,
+            "common": {
+              "wrong": 3,
+              "wrong_location": 3,
+              "unsupported_true_location": 0,
+              "correct": 40,
+              "claims": 43,
+              "seconds": 81.70000000000005,
+              "trust_far": 0.7285097512979002,
+              "trust_end": 0.7290265171386535
+            }
+          },
+          "M2_0.7": {
+            "first_mean": 2.3658536585365852,
+            "first_sum": 194,
+            "hit1": 49,
+            "hit2": 59,
+            "hit_budget": 82,
+            "common": {
+              "wrong": 3,
+              "wrong_location": 3,
+              "unsupported_true_location": 0,
+              "correct": 40,
+              "claims": 43,
+              "seconds": 81.70000000000005,
+              "trust_far": 0.7729167338106521,
+              "trust_end": 0.7730409672126258
+            }
+          },
+          "M2_1.4": {
+            "first_mean": 2.158536585365854,
+            "first_sum": 177,
+            "hit1": 49,
+            "hit2": 60,
+            "hit_budget": 82,
+            "common": {
+              "wrong": 3,
+              "wrong_location": 3,
+              "unsupported_true_location": 0,
+              "correct": 40,
+              "claims": 43,
+              "seconds": 81.68333333333338,
+              "trust_far": 0.7267427460626873,
+              "trust_end": 0.7275508669575542
+            }
+          },
+          "M3_0.7": {
+            "first_mean": 2.4146341463414633,
+            "first_sum": 198,
+            "hit1": 49,
+            "hit2": 59,
+            "hit_budget": 81,
+            "common": {
+              "wrong": 2,
+              "wrong_location": 2,
+              "unsupported_true_location": 0,
+              "correct": 38,
+              "claims": 40,
+              "seconds": 82.10000000000004,
+              "trust_far": 0.7082812535956107,
+              "trust_end": 0.7099281488262473
+            }
+          },
+          "M3_1.3": {
+            "first_mean": 2.2439024390243905,
+            "first_sum": 184,
+            "hit1": 48,
+            "hit2": 61,
+            "hit_budget": 82,
+            "common": {
+              "wrong": 3,
+              "wrong_location": 3,
+              "unsupported_true_location": 0,
+              "correct": 40,
+              "claims": 43,
+              "seconds": 81.68333333333338,
+              "trust_far": 0.7707330987063994,
+              "trust_end": 0.7719279249396606
+            }
+          },
+          "M4_2.9": {
+            "first_mean": 2.3536585365853657,
+            "first_sum": 193,
+            "hit1": 46,
+            "hit2": 59,
+            "hit_budget": 82,
+            "common": {
+              "wrong": 3,
+              "wrong_location": 3,
+              "unsupported_true_location": 0,
+              "correct": 40,
+              "claims": 43,
+              "seconds": 81.70000000000005,
+              "trust_far": 0.7372480400002024,
+              "trust_end": 0.7382966808297314
+            }
+          },
+          "M4_4.5": {
+            "first_mean": 2.231707317073171,
+            "first_sum": 183,
+            "hit1": 50,
+            "hit2": 60,
+            "hit_budget": 82,
+            "common": {
+              "wrong": 3,
+              "wrong_location": 3,
+              "unsupported_true_location": 0,
+              "correct": 40,
+              "claims": 43,
+              "seconds": 81.68333333333338,
+              "trust_far": 0.7610147671535357,
+              "trust_end": 0.7620017486111594
+            }
+          },
+          "M6_0.25": {
+            "first_mean": 2.573170731707317,
+            "first_sum": 211,
+            "hit1": 49,
+            "hit2": 59,
+            "hit_budget": 80,
+            "common": {
+              "wrong": 3,
+              "wrong_location": 3,
+              "unsupported_true_location": 0,
+              "correct": 40,
+              "claims": 43,
+              "seconds": 81.70000000000005,
+              "trust_far": 0.7366486504386183,
+              "trust_end": 0.7383960515010354
+            }
+          },
+          "M7_transverse": {
+            "first_mean": 2.182926829268293,
+            "first_sum": 179,
+            "hit1": 49,
+            "hit2": 59,
+            "hit_budget": 82,
+            "common": {
+              "wrong": 3,
+              "wrong_location": 3,
+              "unsupported_true_location": 0,
+              "correct": 40,
+              "claims": 43,
+              "seconds": 81.68333333333338,
+              "trust_far": 0.7482362624958215,
+              "trust_end": 0.7489391199058734
+            }
+          }
+        },
+        "matched_minus_comparator": {
+          "mechanics_only": {
+            "first": {
+              "n": 82,
+              "mean": -0.07317073170731707,
+              "ci95": [
+                -0.2926829268292683,
+                0.10975609756097561
+              ]
+            },
+            "hit_budget": {
+              "n": 86,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_correct": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_wrong": {
+              "n": 192,
+              "mean": -0.005208333333333333,
+              "ci95": [
+                -0.026041666666666668,
+                0.010416666666666666
+              ]
+            },
+            "common_wrong_location": {
+              "n": 192,
+              "mean": -0.005208333333333333,
+              "ci95": [
+                -0.020833333333333332,
+                0.010416666666666666
+              ]
+            },
+            "common_unsupported_true_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_seconds": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                -0.4500000000000004,
+                0.4833333333333338
+              ]
+            },
+            "ranked_correct": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                -0.020833333333333332,
+                0.020833333333333332
+              ]
+            },
+            "ranked_wrong_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "ranked_unsupported_true_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "ranked_seconds": {
+              "n": 192,
+              "mean": 0.10000000000000009,
+              "ci95": [
+                -0.33333333333333365,
+                0.6166666666666673
+              ]
+            }
+          },
+          "legacy": {
+            "first": {
+              "n": 82,
+              "mean": -3.6341463414634148,
+              "ci95": [
+                -7.658536585365853,
+                -0.8902439024390244
+              ]
+            },
+            "hit_budget": {
+              "n": 86,
+              "mean": 0.023255813953488372,
+              "ci95": [
+                0.0,
+                0.05813953488372093
+              ]
+            },
+            "common_correct": {
+              "n": 192,
+              "mean": 0.20833333333333334,
+              "ci95": [
+                0.15104166666666666,
+                0.265625
+              ]
+            },
+            "common_wrong": {
+              "n": 192,
+              "mean": 0.015625,
+              "ci95": [
+                0.0,
+                0.036458333333333336
+              ]
+            },
+            "common_wrong_location": {
+              "n": 192,
+              "mean": 0.015625,
+              "ci95": [
+                0.0,
+                0.036458333333333336
+              ]
+            },
+            "common_unsupported_true_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_seconds": {
+              "n": 192,
+              "mean": -4.700000000000004,
+              "ci95": [
+                -5.967083333333338,
+                -3.482916666666672
+              ]
+            },
+            "ranked_correct": {
+              "n": 192,
+              "mean": 0.3177083333333333,
+              "ci95": [
+                0.25,
+                0.3802083333333333
+              ]
+            },
+            "ranked_wrong_location": {
+              "n": 192,
+              "mean": 0.010416666666666666,
+              "ci95": [
+                0.0,
+                0.026041666666666668
+              ]
+            },
+            "ranked_unsupported_true_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "ranked_seconds": {
+              "n": 192,
+              "mean": -8.450000000000008,
+              "ci95": [
+                -10.366666666666676,
+                -6.5325000000000095
+              ]
+            }
+          },
+          "fixed": {
+            "first": {
+              "n": 82,
+              "mean": 0.036585365853658534,
+              "ci95": [
+                -0.036585365853658534,
+                0.12195121951219512
+              ]
+            },
+            "hit_budget": {
+              "n": 86,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_correct": {
+              "n": 192,
+              "mean": 0.005208333333333333,
+              "ci95": [
+                0.0,
+                0.015625
+              ]
+            },
+            "common_wrong": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_wrong_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_unsupported_true_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_seconds": {
+              "n": 192,
+              "mean": -0.15000000000000013,
+              "ci95": [
+                -0.4500000000000004,
+                0.0
+              ]
+            }
+          },
+          "ordinary": {
+            "first": {
+              "n": 82,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "hit_budget": {
+              "n": 86,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_correct": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_wrong": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_wrong_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_unsupported_true_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_seconds": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "M1_0.7": {
+            "first": {
+              "n": 82,
+              "mean": 0.024390243902439025,
+              "ci95": [
+                -0.04878048780487805,
+                0.08536585365853659
+              ]
+            },
+            "hit_budget": {
+              "n": 86,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_correct": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_wrong": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_wrong_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_unsupported_true_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_seconds": {
+              "n": 192,
+              "mean": 0.01666666666666668,
+              "ci95": [
+                0.0,
+                0.050000000000000044
+              ]
+            }
+          },
+          "M1_0.85": {
+            "first": {
+              "n": 82,
+              "mean": 0.012195121951219513,
+              "ci95": [
+                -0.06097560975609756,
+                0.08536585365853659
+              ]
+            },
+            "hit_budget": {
+              "n": 86,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_correct": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_wrong": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_wrong_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_unsupported_true_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_seconds": {
+              "n": 192,
+              "mean": 0.01666666666666668,
+              "ci95": [
+                0.0,
+                0.050000000000000044
+              ]
+            }
+          },
+          "M1_1.15": {
+            "first": {
+              "n": 82,
+              "mean": -0.012195121951219513,
+              "ci95": [
+                -0.036585365853658534,
+                0.0
+              ]
+            },
+            "hit_budget": {
+              "n": 86,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_correct": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_wrong": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_wrong_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_unsupported_true_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_seconds": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "M1_1.3": {
+            "first": {
+              "n": 82,
+              "mean": -0.06097560975609756,
+              "ci95": [
+                -0.15853658536585366,
+                0.012195121951219513
+              ]
+            },
+            "hit_budget": {
+              "n": 86,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_correct": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_wrong": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_wrong_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_unsupported_true_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_seconds": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "M2_0.7": {
+            "first": {
+              "n": 82,
+              "mean": -0.15853658536585366,
+              "ci95": [
+                -0.4024390243902439,
+                0.024390243902439025
+              ]
+            },
+            "hit_budget": {
+              "n": 86,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_correct": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_wrong": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_wrong_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_unsupported_true_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_seconds": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "M2_1.4": {
+            "first": {
+              "n": 82,
+              "mean": 0.04878048780487805,
+              "ci95": [
+                -0.012195121951219513,
+                0.10975609756097561
+              ]
+            },
+            "hit_budget": {
+              "n": 86,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_correct": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_wrong": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_wrong_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_unsupported_true_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_seconds": {
+              "n": 192,
+              "mean": 0.01666666666666668,
+              "ci95": [
+                0.0,
+                0.050000000000000044
+              ]
+            }
+          },
+          "M3_0.7": {
+            "first": {
+              "n": 82,
+              "mean": -0.2073170731707317,
+              "ci95": [
+                -0.5125,
+                0.036585365853658534
+              ]
+            },
+            "hit_budget": {
+              "n": 86,
+              "mean": 0.011627906976744186,
+              "ci95": [
+                0.0,
+                0.03488372093023256
+              ]
+            },
+            "common_correct": {
+              "n": 192,
+              "mean": 0.010416666666666666,
+              "ci95": [
+                0.0,
+                0.026041666666666668
+              ]
+            },
+            "common_wrong": {
+              "n": 192,
+              "mean": 0.005208333333333333,
+              "ci95": [
+                0.0,
+                0.015625
+              ]
+            },
+            "common_wrong_location": {
+              "n": 192,
+              "mean": 0.005208333333333333,
+              "ci95": [
+                0.0,
+                0.015625
+              ]
+            },
+            "common_unsupported_true_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_seconds": {
+              "n": 192,
+              "mean": -0.40000000000000036,
+              "ci95": [
+                -0.9000000000000008,
+                -0.01666666666666668
+              ]
+            }
+          },
+          "M3_1.3": {
+            "first": {
+              "n": 82,
+              "mean": -0.036585365853658534,
+              "ci95": [
+                -0.17073170731707318,
+                0.08536585365853659
+              ]
+            },
+            "hit_budget": {
+              "n": 86,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_correct": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_wrong": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_wrong_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_unsupported_true_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_seconds": {
+              "n": 192,
+              "mean": 0.01666666666666668,
+              "ci95": [
+                0.0,
+                0.050000000000000044
+              ]
+            }
+          },
+          "M4_2.9": {
+            "first": {
+              "n": 82,
+              "mean": -0.14634146341463414,
+              "ci95": [
+                -0.36585365853658536,
+                0.012195121951219513
+              ]
+            },
+            "hit_budget": {
+              "n": 86,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_correct": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_wrong": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_wrong_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_unsupported_true_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_seconds": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "M4_4.5": {
+            "first": {
+              "n": 82,
+              "mean": -0.024390243902439025,
+              "ci95": [
+                -0.13414634146341464,
+                0.08536585365853659
+              ]
+            },
+            "hit_budget": {
+              "n": 86,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_correct": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_wrong": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_wrong_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_unsupported_true_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_seconds": {
+              "n": 192,
+              "mean": 0.01666666666666668,
+              "ci95": [
+                0.0,
+                0.050000000000000044
+              ]
+            }
+          },
+          "M6_0.25": {
+            "first": {
+              "n": 82,
+              "mean": -0.36585365853658536,
+              "ci95": [
+                -0.7804878048780488,
+                -0.024390243902439025
+              ]
+            },
+            "hit_budget": {
+              "n": 86,
+              "mean": 0.023255813953488372,
+              "ci95": [
+                0.0,
+                0.05813953488372093
+              ]
+            },
+            "common_correct": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_wrong": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_wrong_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_unsupported_true_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_seconds": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "M7_transverse": {
+            "first": {
+              "n": 82,
+              "mean": 0.024390243902439025,
+              "ci95": [
+                -0.04878048780487805,
+                0.0975609756097561
+              ]
+            },
+            "hit_budget": {
+              "n": 86,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_correct": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_wrong": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_wrong_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_unsupported_true_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_seconds": {
+              "n": 192,
+              "mean": 0.01666666666666668,
+              "ci95": [
+                0.0,
+                0.050000000000000044
+              ]
+            }
+          }
+        }
+      }
+    },
+    "junction": {
+      "manifest": {
+        "world_config_sha256": "4bb5be5303da07bed6afb81a8ba19bced7c885dc7593c4a268ca8c17bc301bf0",
+        "world_mu": 0.31839340462081733,
+        "world_derived": {
+          "height": 7.0,
+          "diameter": 1.2,
+          "tie_bounds": [
+            2.9,
+            4.1
+          ],
+          "spall_max_length": 1.45,
+          "theta_reference": {
+            "T": 0.046739681815122947,
+            "L": 0.06257086436540651
+          },
+          "theta_bb": {
+            "T": 0.04673968181512295,
+            "L": 0.06257086436540653
+          },
+          "theta_sp": {
+            "T": 0.01929551282051282,
+            "L": 0.025831089743589743
+          },
+          "lp": {
+            "T": 0.5,
+            "L": 0.92
+          },
+          "kappa": 2.422308349609375,
+          "theta_cap": 0.030333333333333327,
+          "beta_bb": {
+            "T": 0.22360679774997894,
+            "L": 0.14999999999999997
+          },
+          "beta_sp": 0.28722813232690136,
+          "beta_cap": 0.2,
+          "beta_demand": 0.6,
+          "log_offset": {
+            "T": -1.1102230246251565e-16,
+            "L": -2.2204460492503136e-16
+          },
+          "axial_ratio": 0.06634615384615385,
+          "rho_eff": 0.06160673076923077,
+          "ke": 150,
+          "spans_m": {
+            "T": 3.5,
+            "L": 8.75
+          },
+          "p2_column_engineering_sha256": "e038eb8be19064755c6abb81319b309ac8306f0e2a268a11f37085f3b4a426ea",
+          "cantilever_only": false
+        },
+        "far_targets": [
+          "P2_C1:shell:r00:s0_0",
+          "P2_C1:shell:r00:s0_2",
+          "P2_C1:shell:r04:s0_2",
+          "P2_C1:shell:r08:s0_2",
+          "P2_C1:shell:r00:s1_0",
+          "P2_C1:shell:r00:s1_2",
+          "P2_C1:shell:r04:s1_2",
+          "P2_C1:shell:r08:s1_2",
+          "P2_C1:shell:r00:s2_0",
+          "P2_C1:shell:r00:s2_2",
+          "P2_C1:shell:r04:s2_2",
+          "P2_C1:shell:r08:s2_2",
+          "P2_C1:shell:r01:s0_0",
+          "P2_C1:shell:r01:s0_2",
+          "P2_C1:shell:r05:s0_2",
+          "P2_C1:shell:r09:s0_2",
+          "P2_C1:shell:r01:s1_0",
+          "P2_C1:shell:r01:s1_2",
+          "P2_C1:shell:r05:s1_2",
+          "P2_C1:shell:r09:s1_2",
+          "P2_C1:shell:r01:s2_0",
+          "P2_C1:shell:r01:s2_2",
+          "P2_C1:shell:r05:s2_2",
+          "P2_C1:shell:r09:s2_2",
+          "P2_C1:shell:r02:s0_0",
+          "P2_C1:shell:r02:s0_2",
+          "P2_C1:shell:r06:s0_2",
+          "P2_C1:shell:r10:s0_2",
+          "P2_C1:shell:r02:s1_0",
+          "P2_C1:shell:r02:s1_2",
+          "P2_C1:shell:r06:s1_2",
+          "P2_C1:shell:r10:s1_2",
+          "P2_C1:shell:r02:s2_0",
+          "P2_C1:shell:r02:s2_2",
+          "P2_C1:shell:r06:s2_2",
+          "P2_C1:shell:r10:s2_2",
+          "P2_C1:shell:r03:s0_0",
+          "P2_C1:shell:r03:s0_2",
+          "P2_C1:shell:r07:s0_2",
+          "P2_C1:shell:r11:s0_2",
+          "P2_C1:shell:r03:s1_0",
+          "P2_C1:shell:r03:s1_2",
+          "P2_C1:shell:r07:s1_2",
+          "P2_C1:shell:r11:s1_2",
+          "P2_C1:shell:r03:s2_0",
+          "P2_C1:shell:r03:s2_2",
+          "P2_C1:shell:r07:s2_2",
+          "P2_C1:shell:r11:s2_2"
+        ],
+        "accessible": 120,
+        "fixed_route": [
+          "P2_C1::column_view_0003_00",
+          "P2_C1:shell:r00:s1_0@near",
+          "P2_C1::column_view_0005_00",
+          "P2_C1:shell:r00:s1_2@left",
+          "P2_C1::column_view_0035_01",
+          "P2_C1:shell:r03:s2_2@right",
+          "P2_C1::column_view_0107_00",
+          "P2_C1::column_view_0107_01",
+          "P2_C1::column_view_0017_01",
+          "P2_C1:shell:r01:s2_2@left",
+          "P2_C1::column_view_0101_00",
+          "P2_C1::column_view_0101_01"
+        ],
+        "arms": {
+          "matched": {
+            "config": {
+              "schema_version": "h5.progression.v1",
+              "role": "agent",
+              "p2_column_engineering": "../buckling/p2_column_engineering.json",
+              "propagation": true,
+              "longitudinal_cap": true,
+              "bearing_mu_d": 0.2,
+              "bearing_reaction_kn": 2350,
+              "column_nominal_force_kn": 430,
+              "column_overstrength_force_kn": 520,
+              "yield_drift": 0.013,
+              "overstrength_ductility": 4.0,
+              "expected_concrete_strength_mpa": 41.6,
+              "expected_steel_yield_mpa": 452.0,
+              "nominal_longitudinal_yield_mpa": 400.0,
+              "transverse_span_m": 3.5,
+              "longitudinal_span_m": 8.75,
+              "beta_demand": 0.6,
+              "beta_cap": 0.2,
+              "beta_total_bb": {
+                "T": 0.3,
+                "L": 0.25
+              },
+              "beta_total_sp": 0.35,
+              "capacity_median_scale": 1.0,
+              "capacity_dispersion_scale": 1.0,
+              "hinge_length_scale": 1.0,
+              "junction_hazard_share": 0.2,
+              "direction_prior": {
+                "T": 0.3333333333333333,
+                "B": 0.3333333333333333,
+                "L": 0.3333333333333333
+              },
+              "mu_z": null,
+              "target_column_any": 0.5,
+              "quad_order": 40,
+              "quad_rule": "geometry_aware",
+              "gamma_order": 32,
+              "mixture_weight": 0.5,
+              "exposure_coupling": "A",
+              "stage_a_exposure": 0.55,
+              "exposure_probabilities": {
+                "buckled": 0.85,
+                "spall_only": 0.35,
+                "intact": 0.0
+              },
+              "bearing_evidence": false,
+              "residual_drift_evidence": false,
+              "tie_beam_evidence": false
+            },
+            "config_sha256": "0c477729f371411c1c044d8d0bc316e8b45c92b0d09a76d334eb9adcab361281",
+            "nodes": "3a7957fab2dc961c6a695a782e74feae4d1478a0fe484c6416433ddf946d7ead",
+            "mu": 0.3183934046235027
+          },
+          "mechanics_only": {
+            "config": {
+              "schema_version": "h5.progression.v1",
+              "role": "agent",
+              "p2_column_engineering": "../buckling/p2_column_engineering.json",
+              "propagation": true,
+              "longitudinal_cap": true,
+              "bearing_mu_d": 0.2,
+              "bearing_reaction_kn": 2350,
+              "column_nominal_force_kn": 430,
+              "column_overstrength_force_kn": 520,
+              "yield_drift": 0.013,
+              "overstrength_ductility": 4.0,
+              "expected_concrete_strength_mpa": 41.6,
+              "expected_steel_yield_mpa": 452.0,
+              "nominal_longitudinal_yield_mpa": 400.0,
+              "transverse_span_m": 3.5,
+              "longitudinal_span_m": 8.75,
+              "beta_demand": 0.6,
+              "beta_cap": 0.2,
+              "beta_total_bb": {
+                "T": 0.3,
+                "L": 0.25
+              },
+              "beta_total_sp": 0.35,
+              "capacity_median_scale": 1.0,
+              "capacity_dispersion_scale": 1.0,
+              "hinge_length_scale": 1.0,
+              "junction_hazard_share": 0.2,
+              "direction_prior": {
+                "T": 0.3333333333333333,
+                "B": 0.3333333333333333,
+                "L": 0.3333333333333333
+              },
+              "mu_z": null,
+              "target_column_any": 0.5,
+              "quad_order": 40,
+              "quad_rule": "geometry_aware",
+              "gamma_order": 32,
+              "mixture_weight": 0.5,
+              "exposure_coupling": "A",
+              "stage_a_exposure": 0.55,
+              "exposure_probabilities": {
+                "buckled": 0.85,
+                "spall_only": 0.35,
+                "intact": 0.0
+              },
+              "bearing_evidence": false,
+              "residual_drift_evidence": false,
+              "tie_beam_evidence": false
+            },
+            "config_sha256": "0c477729f371411c1c044d8d0bc316e8b45c92b0d09a76d334eb9adcab361281",
+            "nodes": "3a7957fab2dc961c6a695a782e74feae4d1478a0fe484c6416433ddf946d7ead",
+            "mu": 0.3183934046235027
+          },
+          "legacy": {
+            "config": {
+              "schema_version": "h5.progression.v1",
+              "role": "agent",
+              "p2_column_engineering": "../buckling/p2_column_engineering.json",
+              "propagation": false,
+              "longitudinal_cap": true,
+              "bearing_mu_d": 0.2,
+              "bearing_reaction_kn": 2350,
+              "column_nominal_force_kn": 430,
+              "column_overstrength_force_kn": 520,
+              "yield_drift": 0.013,
+              "overstrength_ductility": 4.0,
+              "expected_concrete_strength_mpa": 41.6,
+              "expected_steel_yield_mpa": 452.0,
+              "nominal_longitudinal_yield_mpa": 400.0,
+              "transverse_span_m": 3.5,
+              "longitudinal_span_m": 8.75,
+              "beta_demand": 0.6,
+              "beta_cap": 0.2,
+              "beta_total_bb": {
+                "T": 0.3,
+                "L": 0.25
+              },
+              "beta_total_sp": 0.35,
+              "capacity_median_scale": 1.0,
+              "capacity_dispersion_scale": 1.0,
+              "hinge_length_scale": 1.0,
+              "junction_hazard_share": 0.2,
+              "direction_prior": {
+                "T": 0.3333333333333333,
+                "B": 0.3333333333333333,
+                "L": 0.3333333333333333
+              },
+              "mu_z": null,
+              "target_column_any": 0.5,
+              "quad_order": 40,
+              "quad_rule": "geometry_aware",
+              "gamma_order": 32,
+              "mixture_weight": 0.5,
+              "exposure_coupling": "A",
+              "stage_a_exposure": 0.55,
+              "exposure_probabilities": {
+                "buckled": 0.85,
+                "spall_only": 0.35,
+                "intact": 0.0
+              },
+              "bearing_evidence": false,
+              "residual_drift_evidence": false,
+              "tie_beam_evidence": false
+            },
+            "config_sha256": "a27e6ac946188a52c8bd8d7ec63e7bca3268980897764816ae9e9ecc9db3e96c",
+            "nodes": null,
+            "mu": null
+          },
+          "fixed": {
+            "config": {
+              "schema_version": "h5.progression.v1",
+              "role": "agent",
+              "p2_column_engineering": "../buckling/p2_column_engineering.json",
+              "propagation": true,
+              "longitudinal_cap": true,
+              "bearing_mu_d": 0.2,
+              "bearing_reaction_kn": 2350,
+              "column_nominal_force_kn": 430,
+              "column_overstrength_force_kn": 520,
+              "yield_drift": 0.013,
+              "overstrength_ductility": 4.0,
+              "expected_concrete_strength_mpa": 41.6,
+              "expected_steel_yield_mpa": 452.0,
+              "nominal_longitudinal_yield_mpa": 400.0,
+              "transverse_span_m": 3.5,
+              "longitudinal_span_m": 8.75,
+              "beta_demand": 0.6,
+              "beta_cap": 0.2,
+              "beta_total_bb": {
+                "T": 0.3,
+                "L": 0.25
+              },
+              "beta_total_sp": 0.35,
+              "capacity_median_scale": 1.0,
+              "capacity_dispersion_scale": 1.0,
+              "hinge_length_scale": 1.0,
+              "junction_hazard_share": 0.2,
+              "direction_prior": {
+                "T": 0.3333333333333333,
+                "B": 0.3333333333333333,
+                "L": 0.3333333333333333
+              },
+              "mu_z": null,
+              "target_column_any": 0.5,
+              "quad_order": 40,
+              "quad_rule": "geometry_aware",
+              "gamma_order": 32,
+              "mixture_weight": 0.5,
+              "exposure_coupling": "A",
+              "stage_a_exposure": 0.55,
+              "exposure_probabilities": {
+                "buckled": 0.85,
+                "spall_only": 0.35,
+                "intact": 0.0
+              },
+              "bearing_evidence": false,
+              "residual_drift_evidence": false,
+              "tie_beam_evidence": false
+            },
+            "config_sha256": "0c477729f371411c1c044d8d0bc316e8b45c92b0d09a76d334eb9adcab361281",
+            "nodes": "3a7957fab2dc961c6a695a782e74feae4d1478a0fe484c6416433ddf946d7ead",
+            "mu": 0.3183934046235027
+          },
+          "ordinary": {
+            "config": {
+              "schema_version": "h5.progression.v1",
+              "role": "agent",
+              "p2_column_engineering": "../buckling/p2_column_engineering.json",
+              "propagation": true,
+              "longitudinal_cap": true,
+              "bearing_mu_d": 0.2,
+              "bearing_reaction_kn": 2350,
+              "column_nominal_force_kn": 430,
+              "column_overstrength_force_kn": 520,
+              "yield_drift": 0.013,
+              "overstrength_ductility": 4.0,
+              "expected_concrete_strength_mpa": 41.6,
+              "expected_steel_yield_mpa": 452.0,
+              "nominal_longitudinal_yield_mpa": 400.0,
+              "transverse_span_m": 3.5,
+              "longitudinal_span_m": 8.75,
+              "beta_demand": 0.6,
+              "beta_cap": 0.2,
+              "beta_total_bb": {
+                "T": 0.3,
+                "L": 0.25
+              },
+              "beta_total_sp": 0.35,
+              "capacity_median_scale": 1.0,
+              "capacity_dispersion_scale": 1.0,
+              "hinge_length_scale": 1.0,
+              "junction_hazard_share": 0.2,
+              "direction_prior": {
+                "T": 0.3333333333333333,
+                "B": 0.3333333333333333,
+                "L": 0.3333333333333333
+              },
+              "mu_z": null,
+              "target_column_any": 0.5,
+              "quad_order": 40,
+              "quad_rule": "geometry_aware",
+              "gamma_order": 32,
+              "mixture_weight": 0.5,
+              "exposure_coupling": "A",
+              "stage_a_exposure": 0.55,
+              "exposure_probabilities": {
+                "buckled": 0.85,
+                "spall_only": 0.35,
+                "intact": 0.0
+              },
+              "bearing_evidence": false,
+              "residual_drift_evidence": false,
+              "tie_beam_evidence": false
+            },
+            "config_sha256": "0c477729f371411c1c044d8d0bc316e8b45c92b0d09a76d334eb9adcab361281",
+            "nodes": "3a7957fab2dc961c6a695a782e74feae4d1478a0fe484c6416433ddf946d7ead",
+            "mu": 0.3183934046235027
+          },
+          "M5_0.0": {
+            "config": {
+              "schema_version": "h5.progression.v1",
+              "role": "agent",
+              "p2_column_engineering": "../buckling/p2_column_engineering.json",
+              "propagation": true,
+              "longitudinal_cap": true,
+              "bearing_mu_d": 0.2,
+              "bearing_reaction_kn": 2350,
+              "column_nominal_force_kn": 430,
+              "column_overstrength_force_kn": 520,
+              "yield_drift": 0.013,
+              "overstrength_ductility": 4.0,
+              "expected_concrete_strength_mpa": 41.6,
+              "expected_steel_yield_mpa": 452.0,
+              "nominal_longitudinal_yield_mpa": 400.0,
+              "transverse_span_m": 3.5,
+              "longitudinal_span_m": 8.75,
+              "beta_demand": 0.6,
+              "beta_cap": 0.2,
+              "beta_total_bb": {
+                "T": 0.3,
+                "L": 0.25
+              },
+              "beta_total_sp": 0.35,
+              "capacity_median_scale": 1.0,
+              "capacity_dispersion_scale": 1.0,
+              "hinge_length_scale": 1.0,
+              "junction_hazard_share": 0.0,
+              "direction_prior": {
+                "T": 0.3333333333333333,
+                "B": 0.3333333333333333,
+                "L": 0.3333333333333333
+              },
+              "mu_z": 0.3183934046235027,
+              "target_column_any": 0.5,
+              "quad_order": 40,
+              "quad_rule": "geometry_aware",
+              "gamma_order": 32,
+              "mixture_weight": 0.5,
+              "exposure_coupling": "A",
+              "stage_a_exposure": 0.55,
+              "exposure_probabilities": {
+                "buckled": 0.85,
+                "spall_only": 0.35,
+                "intact": 0.0
+              },
+              "bearing_evidence": false,
+              "residual_drift_evidence": false,
+              "tie_beam_evidence": false
+            },
+            "config_sha256": "aebe81c8b8c20231322a7bfde11cb738ea30016bd12d840a6f20c8ace5f2a26d",
+            "nodes": "c4ebeb42a2b0e5c56dd5e06cf53c9474dd2d7941b9940f66b06a33a63c57c7f9",
+            "mu": 0.3183934046235027
+          }
+        }
+      },
+      "metrics": {
+        "worlds": 192,
+        "positive": 96,
+        "reachable_positive": 95,
+        "arms": {
+          "matched": {
+            "first_mean": 2.336842105263158,
+            "first_sum": 222,
+            "hit1": 64,
+            "hit2": 70,
+            "hit_budget": 94,
+            "common": {
+              "wrong": 2,
+              "wrong_location": 2,
+              "unsupported_true_location": 0,
+              "correct": 48,
+              "claims": 50,
+              "seconds": 81.43333333333338,
+              "trust_far": 0.7673789434726818,
+              "trust_end": 0.7698622058477754
+            },
+            "ranked": {
+              "wrong": 3,
+              "wrong_location": 3,
+              "unsupported_true_location": 0,
+              "correct": 67,
+              "claims": 70,
+              "seconds": 76.4166666666667,
+              "trust_far": 0.7673789434726818,
+              "trust_end": 0.775136713172941
+            }
+          },
+          "mechanics_only": {
+            "first_mean": 2.6526315789473682,
+            "first_sum": 252,
+            "hit1": 53,
+            "hit2": 68,
+            "hit_budget": 92,
+            "common": {
+              "wrong": 2,
+              "wrong_location": 2,
+              "unsupported_true_location": 0,
+              "correct": 47,
+              "claims": 49,
+              "seconds": 81.65000000000005,
+              "trust_far": 0.5000000000000001,
+              "trust_end": 0.5846116860963578
+            },
+            "ranked": {
+              "wrong": 4,
+              "wrong_location": 4,
+              "unsupported_true_location": 0,
+              "correct": 66,
+              "claims": 70,
+              "seconds": 76.90000000000003,
+              "trust_far": 0.5000000000000001,
+              "trust_end": 0.6195972751298648
+            }
+          },
+          "legacy": {
+            "first_mean": 5.315789473684211,
+            "first_sum": 505,
+            "hit1": 12,
+            "hit2": 41,
+            "hit_budget": 91,
+            "common": {
+              "wrong": 0,
+              "wrong_location": 0,
+              "unsupported_true_location": 0,
+              "correct": 0,
+              "claims": 0,
+              "seconds": 86.40000000000005,
+              "trust_far": 0.5000000000000001,
+              "trust_end": 0.494485226202895
+            },
+            "ranked": {
+              "wrong": 0,
+              "wrong_location": 0,
+              "unsupported_true_location": 0,
+              "correct": 0,
+              "claims": 0,
+              "seconds": 86.40000000000005,
+              "trust_far": 0.5000000000000001,
+              "trust_end": 0.49414699630567466
+            }
+          },
+          "fixed": {
+            "first_mean": 2.305263157894737,
+            "first_sum": 219,
+            "hit1": 65,
+            "hit2": 70,
+            "hit_budget": 93,
+            "common": {
+              "wrong": 2,
+              "wrong_location": 2,
+              "unsupported_true_location": 0,
+              "correct": 47,
+              "claims": 49,
+              "seconds": 81.50000000000004,
+              "trust_far": 0.5,
+              "trust_end": 0.5
+            }
+          },
+          "ordinary": {
+            "first_mean": 2.336842105263158,
+            "first_sum": 222,
+            "hit1": 64,
+            "hit2": 70,
+            "hit_budget": 94,
+            "common": {
+              "wrong": 2,
+              "wrong_location": 2,
+              "unsupported_true_location": 0,
+              "correct": 48,
+              "claims": 50,
+              "seconds": 81.43333333333338,
+              "trust_far": 0.7673789434726818,
+              "trust_end": 0.7699006768361546
+            }
+          },
+          "M5_0.0": {
+            "first_mean": 2.9263157894736844,
+            "first_sum": 278,
+            "hit1": 57,
+            "hit2": 69,
+            "hit_budget": 92,
+            "common": {
+              "wrong": 2,
+              "wrong_location": 2,
+              "unsupported_true_location": 0,
+              "correct": 43,
+              "claims": 45,
+              "seconds": 81.60000000000004,
+              "trust_far": 0.7597800805719261,
+              "trust_end": 0.7592489489117792
+            }
+          }
+        },
+        "matched_minus_comparator": {
+          "mechanics_only": {
+            "first": {
+              "n": 95,
+              "mean": -0.3157894736842105,
+              "ci95": [
+                -0.7894736842105263,
+                0.021052631578947368
+              ]
+            },
+            "hit_budget": {
+              "n": 96,
+              "mean": 0.020833333333333332,
+              "ci95": [
+                0.0,
+                0.052083333333333336
+              ]
+            },
+            "common_correct": {
+              "n": 192,
+              "mean": 0.005208333333333333,
+              "ci95": [
+                0.0,
+                0.015625
+              ]
+            },
+            "common_wrong": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_wrong_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_unsupported_true_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_seconds": {
+              "n": 192,
+              "mean": -0.21666666666666687,
+              "ci95": [
+                -0.4670833333333337,
+                -0.01666666666666668
+              ]
+            },
+            "ranked_correct": {
+              "n": 192,
+              "mean": 0.005208333333333333,
+              "ci95": [
+                -0.026041666666666668,
+                0.036458333333333336
+              ]
+            },
+            "ranked_wrong_location": {
+              "n": 192,
+              "mean": -0.005208333333333333,
+              "ci95": [
+                -0.015625,
+                0.0
+              ]
+            },
+            "ranked_unsupported_true_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "ranked_seconds": {
+              "n": 192,
+              "mean": -0.4833333333333338,
+              "ci95": [
+                -1.300000000000001,
+                0.23333333333333353
+              ]
+            }
+          },
+          "legacy": {
+            "first": {
+              "n": 95,
+              "mean": -2.9789473684210526,
+              "ci95": [
+                -5.653157894736842,
+                -1.1892105263157908
+              ]
+            },
+            "hit_budget": {
+              "n": 96,
+              "mean": 0.03125,
+              "ci95": [
+                0.0,
+                0.07291666666666667
+              ]
+            },
+            "common_correct": {
+              "n": 192,
+              "mean": 0.25,
+              "ci95": [
+                0.1875,
+                0.3125
+              ]
+            },
+            "common_wrong": {
+              "n": 192,
+              "mean": 0.010416666666666666,
+              "ci95": [
+                0.0,
+                0.026041666666666668
+              ]
+            },
+            "common_wrong_location": {
+              "n": 192,
+              "mean": 0.010416666666666666,
+              "ci95": [
+                0.0,
+                0.026041666666666668
+              ]
+            },
+            "common_unsupported_true_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_seconds": {
+              "n": 192,
+              "mean": -4.966666666666671,
+              "ci95": [
+                -6.316666666666673,
+                -3.71666666666667
+              ]
+            },
+            "ranked_correct": {
+              "n": 192,
+              "mean": 0.3489583333333333,
+              "ci95": [
+                0.28125,
+                0.421875
+              ]
+            },
+            "ranked_wrong_location": {
+              "n": 192,
+              "mean": 0.015625,
+              "ci95": [
+                0.0,
+                0.036458333333333336
+              ]
+            },
+            "ranked_unsupported_true_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "ranked_seconds": {
+              "n": 192,
+              "mean": -9.983333333333341,
+              "ci95": [
+                -11.950416666666676,
+                -8.06625000000001
+              ]
+            }
+          },
+          "fixed": {
+            "first": {
+              "n": 95,
+              "mean": 0.031578947368421054,
+              "ci95": [
+                -0.042105263157894736,
+                0.1368421052631579
+              ]
+            },
+            "hit_budget": {
+              "n": 96,
+              "mean": 0.010416666666666666,
+              "ci95": [
+                0.0,
+                0.03125
+              ]
+            },
+            "common_correct": {
+              "n": 192,
+              "mean": 0.005208333333333333,
+              "ci95": [
+                0.0,
+                0.015625
+              ]
+            },
+            "common_wrong": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_wrong_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_unsupported_true_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_seconds": {
+              "n": 192,
+              "mean": -0.06666666666666672,
+              "ci95": [
+                -0.20000000000000018,
+                0.0
+              ]
+            }
+          },
+          "ordinary": {
+            "first": {
+              "n": 95,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "hit_budget": {
+              "n": 96,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_correct": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_wrong": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_wrong_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_unsupported_true_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_seconds": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "M5_0.0": {
+            "first": {
+              "n": 95,
+              "mean": -0.5894736842105263,
+              "ci95": [
+                -1.4423684210526315,
+                0.010526315789473684
+              ]
+            },
+            "hit_budget": {
+              "n": 96,
+              "mean": 0.020833333333333332,
+              "ci95": [
+                0.0,
+                0.052083333333333336
+              ]
+            },
+            "common_correct": {
+              "n": 192,
+              "mean": 0.026041666666666668,
+              "ci95": [
+                0.005208333333333333,
+                0.052083333333333336
+              ]
+            },
+            "common_wrong": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_wrong_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_unsupported_true_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_seconds": {
+              "n": 192,
+              "mean": -0.16666666666666682,
+              "ci95": [
+                -0.3500000000000003,
+                -0.03333333333333336
+              ]
+            }
+          }
+        }
+      }
+    },
+    "uncapped": {
+      "manifest": {
+        "world_config_sha256": "4f30ce38e5c1e1f7d4e20464bf1439d34c7dba09621f1f4b4d5155ab0b70f80a",
+        "world_mu": -0.0985163888398481,
+        "world_derived": {
+          "height": 7.0,
+          "diameter": 1.2,
+          "tie_bounds": [
+            2.9,
+            4.1
+          ],
+          "spall_max_length": 1.45,
+          "theta_reference": {
+            "T": 0.046739681815122947,
+            "L": 0.06257086436540651
+          },
+          "theta_bb": {
+            "T": 0.04673968181512295,
+            "L": 0.06257086436540653
+          },
+          "theta_sp": {
+            "T": 0.01929551282051282,
+            "L": 0.025831089743589743
+          },
+          "lp": {
+            "T": 0.5,
+            "L": 0.92
+          },
+          "kappa": 2.422308349609375,
+          "theta_cap": null,
+          "beta_bb": {
+            "T": 0.22360679774997894,
+            "L": 0.14999999999999997
+          },
+          "beta_sp": 0.28722813232690136,
+          "beta_cap": 0.2,
+          "beta_demand": 0.6,
+          "log_offset": {
+            "T": -1.1102230246251565e-16,
+            "L": -2.2204460492503136e-16
+          },
+          "axial_ratio": 0.06634615384615385,
+          "rho_eff": 0.06160673076923077,
+          "ke": 150,
+          "spans_m": {
+            "T": 3.5,
+            "L": 8.75
+          },
+          "p2_column_engineering_sha256": "e038eb8be19064755c6abb81319b309ac8306f0e2a268a11f37085f3b4a426ea",
+          "cantilever_only": false
+        },
+        "far_targets": [
+          "P2_C1:shell:r00:s0_0",
+          "P2_C1:shell:r00:s0_2",
+          "P2_C1:shell:r04:s0_2",
+          "P2_C1:shell:r08:s0_2",
+          "P2_C1:shell:r00:s1_0",
+          "P2_C1:shell:r00:s1_2",
+          "P2_C1:shell:r04:s1_2",
+          "P2_C1:shell:r08:s1_2",
+          "P2_C1:shell:r00:s2_0",
+          "P2_C1:shell:r00:s2_2",
+          "P2_C1:shell:r04:s2_2",
+          "P2_C1:shell:r08:s2_2",
+          "P2_C1:shell:r01:s0_0",
+          "P2_C1:shell:r01:s0_2",
+          "P2_C1:shell:r05:s0_2",
+          "P2_C1:shell:r09:s0_2",
+          "P2_C1:shell:r01:s1_0",
+          "P2_C1:shell:r01:s1_2",
+          "P2_C1:shell:r05:s1_2",
+          "P2_C1:shell:r09:s1_2",
+          "P2_C1:shell:r01:s2_0",
+          "P2_C1:shell:r01:s2_2",
+          "P2_C1:shell:r05:s2_2",
+          "P2_C1:shell:r09:s2_2",
+          "P2_C1:shell:r02:s0_0",
+          "P2_C1:shell:r02:s0_2",
+          "P2_C1:shell:r06:s0_2",
+          "P2_C1:shell:r10:s0_2",
+          "P2_C1:shell:r02:s1_0",
+          "P2_C1:shell:r02:s1_2",
+          "P2_C1:shell:r06:s1_2",
+          "P2_C1:shell:r10:s1_2",
+          "P2_C1:shell:r02:s2_0",
+          "P2_C1:shell:r02:s2_2",
+          "P2_C1:shell:r06:s2_2",
+          "P2_C1:shell:r10:s2_2",
+          "P2_C1:shell:r03:s0_0",
+          "P2_C1:shell:r03:s0_2",
+          "P2_C1:shell:r07:s0_2",
+          "P2_C1:shell:r11:s0_2",
+          "P2_C1:shell:r03:s1_0",
+          "P2_C1:shell:r03:s1_2",
+          "P2_C1:shell:r07:s1_2",
+          "P2_C1:shell:r11:s1_2",
+          "P2_C1:shell:r03:s2_0",
+          "P2_C1:shell:r03:s2_2",
+          "P2_C1:shell:r07:s2_2",
+          "P2_C1:shell:r11:s2_2"
+        ],
+        "accessible": 120,
+        "fixed_route": [
+          "P2_C1::column_view_0003_00",
+          "P2_C1:shell:r00:s1_0@near",
+          "P2_C1::column_view_0005_00",
+          "P2_C1:shell:r00:s1_2@left",
+          "P2_C1::column_view_0035_01",
+          "P2_C1:shell:r03:s2_2@right",
+          "P2_C1::column_view_0107_00",
+          "P2_C1::column_view_0107_01",
+          "P2_C1::column_view_0017_01",
+          "P2_C1:shell:r01:s2_2@left",
+          "P2_C1::column_view_0101_00",
+          "P2_C1::column_view_0101_01"
+        ],
+        "arms": {
+          "matched": {
+            "config": {
+              "schema_version": "h5.progression.v1",
+              "role": "agent",
+              "p2_column_engineering": "../buckling/p2_column_engineering.json",
+              "propagation": true,
+              "longitudinal_cap": true,
+              "bearing_mu_d": 0.25,
+              "bearing_reaction_kn": 2350,
+              "column_nominal_force_kn": 430,
+              "column_overstrength_force_kn": 520,
+              "yield_drift": 0.013,
+              "overstrength_ductility": 4.0,
+              "expected_concrete_strength_mpa": 41.6,
+              "expected_steel_yield_mpa": 452.0,
+              "nominal_longitudinal_yield_mpa": 400.0,
+              "transverse_span_m": 3.5,
+              "longitudinal_span_m": 8.75,
+              "beta_demand": 0.6,
+              "beta_cap": 0.2,
+              "beta_total_bb": {
+                "T": 0.3,
+                "L": 0.25
+              },
+              "beta_total_sp": 0.35,
+              "capacity_median_scale": 1.0,
+              "capacity_dispersion_scale": 1.0,
+              "hinge_length_scale": 1.0,
+              "junction_hazard_share": 0.0,
+              "direction_prior": {
+                "T": 0.3333333333333333,
+                "B": 0.3333333333333333,
+                "L": 0.3333333333333333
+              },
+              "mu_z": null,
+              "target_column_any": 0.5,
+              "quad_order": 40,
+              "quad_rule": "geometry_aware",
+              "gamma_order": 32,
+              "mixture_weight": 0.5,
+              "exposure_coupling": "A",
+              "stage_a_exposure": 0.55,
+              "exposure_probabilities": {
+                "buckled": 0.85,
+                "spall_only": 0.35,
+                "intact": 0.0
+              },
+              "bearing_evidence": false,
+              "residual_drift_evidence": false,
+              "tie_beam_evidence": false
+            },
+            "config_sha256": "e3dcdbab04b5f1dc0099985a20ee60fc301e45f07208f4313bb76419826ef78a",
+            "nodes": "8d229c03e16b41bcfb17f9cca0ef0f1d80b7c1fb1c89d184de3a260616473b5d",
+            "mu": -0.09851638878044787
+          },
+          "mechanics_only": {
+            "config": {
+              "schema_version": "h5.progression.v1",
+              "role": "agent",
+              "p2_column_engineering": "../buckling/p2_column_engineering.json",
+              "propagation": true,
+              "longitudinal_cap": true,
+              "bearing_mu_d": 0.25,
+              "bearing_reaction_kn": 2350,
+              "column_nominal_force_kn": 430,
+              "column_overstrength_force_kn": 520,
+              "yield_drift": 0.013,
+              "overstrength_ductility": 4.0,
+              "expected_concrete_strength_mpa": 41.6,
+              "expected_steel_yield_mpa": 452.0,
+              "nominal_longitudinal_yield_mpa": 400.0,
+              "transverse_span_m": 3.5,
+              "longitudinal_span_m": 8.75,
+              "beta_demand": 0.6,
+              "beta_cap": 0.2,
+              "beta_total_bb": {
+                "T": 0.3,
+                "L": 0.25
+              },
+              "beta_total_sp": 0.35,
+              "capacity_median_scale": 1.0,
+              "capacity_dispersion_scale": 1.0,
+              "hinge_length_scale": 1.0,
+              "junction_hazard_share": 0.0,
+              "direction_prior": {
+                "T": 0.3333333333333333,
+                "B": 0.3333333333333333,
+                "L": 0.3333333333333333
+              },
+              "mu_z": null,
+              "target_column_any": 0.5,
+              "quad_order": 40,
+              "quad_rule": "geometry_aware",
+              "gamma_order": 32,
+              "mixture_weight": 0.5,
+              "exposure_coupling": "A",
+              "stage_a_exposure": 0.55,
+              "exposure_probabilities": {
+                "buckled": 0.85,
+                "spall_only": 0.35,
+                "intact": 0.0
+              },
+              "bearing_evidence": false,
+              "residual_drift_evidence": false,
+              "tie_beam_evidence": false
+            },
+            "config_sha256": "e3dcdbab04b5f1dc0099985a20ee60fc301e45f07208f4313bb76419826ef78a",
+            "nodes": "8d229c03e16b41bcfb17f9cca0ef0f1d80b7c1fb1c89d184de3a260616473b5d",
+            "mu": -0.09851638878044787
+          },
+          "legacy": {
+            "config": {
+              "schema_version": "h5.progression.v1",
+              "role": "agent",
+              "p2_column_engineering": "../buckling/p2_column_engineering.json",
+              "propagation": false,
+              "longitudinal_cap": true,
+              "bearing_mu_d": 0.25,
+              "bearing_reaction_kn": 2350,
+              "column_nominal_force_kn": 430,
+              "column_overstrength_force_kn": 520,
+              "yield_drift": 0.013,
+              "overstrength_ductility": 4.0,
+              "expected_concrete_strength_mpa": 41.6,
+              "expected_steel_yield_mpa": 452.0,
+              "nominal_longitudinal_yield_mpa": 400.0,
+              "transverse_span_m": 3.5,
+              "longitudinal_span_m": 8.75,
+              "beta_demand": 0.6,
+              "beta_cap": 0.2,
+              "beta_total_bb": {
+                "T": 0.3,
+                "L": 0.25
+              },
+              "beta_total_sp": 0.35,
+              "capacity_median_scale": 1.0,
+              "capacity_dispersion_scale": 1.0,
+              "hinge_length_scale": 1.0,
+              "junction_hazard_share": 0.0,
+              "direction_prior": {
+                "T": 0.3333333333333333,
+                "B": 0.3333333333333333,
+                "L": 0.3333333333333333
+              },
+              "mu_z": null,
+              "target_column_any": 0.5,
+              "quad_order": 40,
+              "quad_rule": "geometry_aware",
+              "gamma_order": 32,
+              "mixture_weight": 0.5,
+              "exposure_coupling": "A",
+              "stage_a_exposure": 0.55,
+              "exposure_probabilities": {
+                "buckled": 0.85,
+                "spall_only": 0.35,
+                "intact": 0.0
+              },
+              "bearing_evidence": false,
+              "residual_drift_evidence": false,
+              "tie_beam_evidence": false
+            },
+            "config_sha256": "43fb25e1dc6da0e6191d4941e429c907ff79da7b7df8896c119a88898d48e980",
+            "nodes": null,
+            "mu": null
+          },
+          "fixed": {
+            "config": {
+              "schema_version": "h5.progression.v1",
+              "role": "agent",
+              "p2_column_engineering": "../buckling/p2_column_engineering.json",
+              "propagation": true,
+              "longitudinal_cap": true,
+              "bearing_mu_d": 0.25,
+              "bearing_reaction_kn": 2350,
+              "column_nominal_force_kn": 430,
+              "column_overstrength_force_kn": 520,
+              "yield_drift": 0.013,
+              "overstrength_ductility": 4.0,
+              "expected_concrete_strength_mpa": 41.6,
+              "expected_steel_yield_mpa": 452.0,
+              "nominal_longitudinal_yield_mpa": 400.0,
+              "transverse_span_m": 3.5,
+              "longitudinal_span_m": 8.75,
+              "beta_demand": 0.6,
+              "beta_cap": 0.2,
+              "beta_total_bb": {
+                "T": 0.3,
+                "L": 0.25
+              },
+              "beta_total_sp": 0.35,
+              "capacity_median_scale": 1.0,
+              "capacity_dispersion_scale": 1.0,
+              "hinge_length_scale": 1.0,
+              "junction_hazard_share": 0.0,
+              "direction_prior": {
+                "T": 0.3333333333333333,
+                "B": 0.3333333333333333,
+                "L": 0.3333333333333333
+              },
+              "mu_z": null,
+              "target_column_any": 0.5,
+              "quad_order": 40,
+              "quad_rule": "geometry_aware",
+              "gamma_order": 32,
+              "mixture_weight": 0.5,
+              "exposure_coupling": "A",
+              "stage_a_exposure": 0.55,
+              "exposure_probabilities": {
+                "buckled": 0.85,
+                "spall_only": 0.35,
+                "intact": 0.0
+              },
+              "bearing_evidence": false,
+              "residual_drift_evidence": false,
+              "tie_beam_evidence": false
+            },
+            "config_sha256": "e3dcdbab04b5f1dc0099985a20ee60fc301e45f07208f4313bb76419826ef78a",
+            "nodes": "8d229c03e16b41bcfb17f9cca0ef0f1d80b7c1fb1c89d184de3a260616473b5d",
+            "mu": -0.09851638878044787
+          },
+          "ordinary": {
+            "config": {
+              "schema_version": "h5.progression.v1",
+              "role": "agent",
+              "p2_column_engineering": "../buckling/p2_column_engineering.json",
+              "propagation": true,
+              "longitudinal_cap": true,
+              "bearing_mu_d": 0.25,
+              "bearing_reaction_kn": 2350,
+              "column_nominal_force_kn": 430,
+              "column_overstrength_force_kn": 520,
+              "yield_drift": 0.013,
+              "overstrength_ductility": 4.0,
+              "expected_concrete_strength_mpa": 41.6,
+              "expected_steel_yield_mpa": 452.0,
+              "nominal_longitudinal_yield_mpa": 400.0,
+              "transverse_span_m": 3.5,
+              "longitudinal_span_m": 8.75,
+              "beta_demand": 0.6,
+              "beta_cap": 0.2,
+              "beta_total_bb": {
+                "T": 0.3,
+                "L": 0.25
+              },
+              "beta_total_sp": 0.35,
+              "capacity_median_scale": 1.0,
+              "capacity_dispersion_scale": 1.0,
+              "hinge_length_scale": 1.0,
+              "junction_hazard_share": 0.0,
+              "direction_prior": {
+                "T": 0.3333333333333333,
+                "B": 0.3333333333333333,
+                "L": 0.3333333333333333
+              },
+              "mu_z": null,
+              "target_column_any": 0.5,
+              "quad_order": 40,
+              "quad_rule": "geometry_aware",
+              "gamma_order": 32,
+              "mixture_weight": 0.5,
+              "exposure_coupling": "A",
+              "stage_a_exposure": 0.55,
+              "exposure_probabilities": {
+                "buckled": 0.85,
+                "spall_only": 0.35,
+                "intact": 0.0
+              },
+              "bearing_evidence": false,
+              "residual_drift_evidence": false,
+              "tie_beam_evidence": false
+            },
+            "config_sha256": "e3dcdbab04b5f1dc0099985a20ee60fc301e45f07208f4313bb76419826ef78a",
+            "nodes": "8d229c03e16b41bcfb17f9cca0ef0f1d80b7c1fb1c89d184de3a260616473b5d",
+            "mu": -0.09851638878044787
+          },
+          "M6_0.2": {
+            "config": {
+              "schema_version": "h5.progression.v1",
+              "role": "agent",
+              "p2_column_engineering": "../buckling/p2_column_engineering.json",
+              "propagation": true,
+              "longitudinal_cap": true,
+              "bearing_mu_d": 0.2,
+              "bearing_reaction_kn": 2350,
+              "column_nominal_force_kn": 430,
+              "column_overstrength_force_kn": 520,
+              "yield_drift": 0.013,
+              "overstrength_ductility": 4.0,
+              "expected_concrete_strength_mpa": 41.6,
+              "expected_steel_yield_mpa": 452.0,
+              "nominal_longitudinal_yield_mpa": 400.0,
+              "transverse_span_m": 3.5,
+              "longitudinal_span_m": 8.75,
+              "beta_demand": 0.6,
+              "beta_cap": 0.2,
+              "beta_total_bb": {
+                "T": 0.3,
+                "L": 0.25
+              },
+              "beta_total_sp": 0.35,
+              "capacity_median_scale": 1.0,
+              "capacity_dispersion_scale": 1.0,
+              "hinge_length_scale": 1.0,
+              "junction_hazard_share": 0.0,
+              "direction_prior": {
+                "T": 0.3333333333333333,
+                "B": 0.3333333333333333,
+                "L": 0.3333333333333333
+              },
+              "mu_z": -0.09851638878044787,
+              "target_column_any": 0.5,
+              "quad_order": 40,
+              "quad_rule": "geometry_aware",
+              "gamma_order": 32,
+              "mixture_weight": 0.5,
+              "exposure_coupling": "A",
+              "stage_a_exposure": 0.55,
+              "exposure_probabilities": {
+                "buckled": 0.85,
+                "spall_only": 0.35,
+                "intact": 0.0
+              },
+              "bearing_evidence": false,
+              "residual_drift_evidence": false,
+              "tie_beam_evidence": false
+            },
+            "config_sha256": "391865afed14523ee694deb9fe0cc54e66dad5deb1ae7348bceda88f6bc0c891",
+            "nodes": "8111a007b636ef6e090de094ac75469f2943c1ca1f7ea9e2ed4e4cd9647cf922",
+            "mu": -0.09851638878044787
+          }
+        }
+      },
+      "metrics": {
+        "worlds": 192,
+        "positive": 94,
+        "reachable_positive": 89,
+        "arms": {
+          "matched": {
+            "first_mean": 4.49438202247191,
+            "first_sum": 400,
+            "hit1": 45,
+            "hit2": 57,
+            "hit_budget": 82,
+            "common": {
+              "wrong": 3,
+              "wrong_location": 2,
+              "unsupported_true_location": 1,
+              "correct": 29,
+              "claims": 32,
+              "seconds": 82.15000000000003,
+              "trust_far": 0.7191624682180605,
+              "trust_end": 0.7254316797800969
+            },
+            "ranked": {
+              "wrong": 7,
+              "wrong_location": 6,
+              "unsupported_true_location": 1,
+              "correct": 41,
+              "claims": 48,
+              "seconds": 79.86666666666672,
+              "trust_far": 0.7191624682180605,
+              "trust_end": 0.7294224209398309
+            }
+          },
+          "mechanics_only": {
+            "first_mean": 5.426966292134831,
+            "first_sum": 483,
+            "hit1": 30,
+            "hit2": 39,
+            "hit_budget": 77,
+            "common": {
+              "wrong": 5,
+              "wrong_location": 4,
+              "unsupported_true_location": 1,
+              "correct": 27,
+              "claims": 32,
+              "seconds": 82.10000000000004,
+              "trust_far": 0.5000000000000001,
+              "trust_end": 0.5459760135186021
+            },
+            "ranked": {
+              "wrong": 5,
+              "wrong_location": 4,
+              "unsupported_true_location": 1,
+              "correct": 39,
+              "claims": 44,
+              "seconds": 81.25000000000004,
+              "trust_far": 0.5000000000000001,
+              "trust_end": 0.5557756303715545
+            }
+          },
+          "legacy": {
+            "first_mean": 39.8876404494382,
+            "first_sum": 3550,
+            "hit1": 3,
+            "hit2": 18,
+            "hit_budget": 56,
+            "common": {
+              "wrong": 0,
+              "wrong_location": 0,
+              "unsupported_true_location": 0,
+              "correct": 0,
+              "claims": 0,
+              "seconds": 86.40000000000005,
+              "trust_far": 0.5000000000000001,
+              "trust_end": 0.49922693768443455
+            },
+            "ranked": {
+              "wrong": 0,
+              "wrong_location": 0,
+              "unsupported_true_location": 0,
+              "correct": 0,
+              "claims": 0,
+              "seconds": 86.40000000000005,
+              "trust_far": 0.5000000000000001,
+              "trust_end": 0.4988148179522709
+            }
+          },
+          "fixed": {
+            "first_mean": 3.831460674157303,
+            "first_sum": 341,
+            "hit1": 45,
+            "hit2": 58,
+            "hit_budget": 83,
+            "common": {
+              "wrong": 4,
+              "wrong_location": 3,
+              "unsupported_true_location": 1,
+              "correct": 25,
+              "claims": 29,
+              "seconds": 82.60000000000004,
+              "trust_far": 0.5,
+              "trust_end": 0.5
+            }
+          },
+          "ordinary": {
+            "first_mean": 4.49438202247191,
+            "first_sum": 400,
+            "hit1": 45,
+            "hit2": 57,
+            "hit_budget": 82,
+            "common": {
+              "wrong": 3,
+              "wrong_location": 2,
+              "unsupported_true_location": 1,
+              "correct": 29,
+              "claims": 32,
+              "seconds": 82.15000000000003,
+              "trust_far": 0.7191624682180605,
+              "trust_end": 0.7262969453414932
+            }
+          },
+          "M6_0.2": {
+            "first_mean": 10.235955056179776,
+            "first_sum": 911,
+            "hit1": 30,
+            "hit2": 45,
+            "hit_budget": 75,
+            "common": {
+              "wrong": 4,
+              "wrong_location": 4,
+              "unsupported_true_location": 0,
+              "correct": 26,
+              "claims": 30,
+              "seconds": 82.68333333333338,
+              "trust_far": 0.6473398969487877,
+              "trust_end": 0.6485552726923003
+            }
+          }
+        },
+        "matched_minus_comparator": {
+          "mechanics_only": {
+            "first": {
+              "n": 89,
+              "mean": -0.9325842696629213,
+              "ci95": [
+                -2.314887640449438,
+                0.5955056179775281
+              ]
+            },
+            "hit_budget": {
+              "n": 94,
+              "mean": 0.05319148936170213,
+              "ci95": [
+                -0.010638297872340425,
+                0.11702127659574468
+              ]
+            },
+            "common_correct": {
+              "n": 192,
+              "mean": 0.010416666666666666,
+              "ci95": [
+                -0.010416666666666666,
+                0.03125
+              ]
+            },
+            "common_wrong": {
+              "n": 192,
+              "mean": -0.010416666666666666,
+              "ci95": [
+                -0.026041666666666668,
+                0.0
+              ]
+            },
+            "common_wrong_location": {
+              "n": 192,
+              "mean": -0.010416666666666666,
+              "ci95": [
+                -0.026041666666666668,
+                0.0
+              ]
+            },
+            "common_unsupported_true_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_seconds": {
+              "n": 192,
+              "mean": 0.050000000000000044,
+              "ci95": [
+                -0.5833333333333338,
+                0.7166666666666673
+              ]
+            },
+            "ranked_correct": {
+              "n": 192,
+              "mean": 0.010416666666666666,
+              "ci95": [
+                -0.020833333333333332,
+                0.046875
+              ]
+            },
+            "ranked_wrong_location": {
+              "n": 192,
+              "mean": 0.010416666666666666,
+              "ci95": [
+                -0.010416666666666666,
+                0.036458333333333336
+              ]
+            },
+            "ranked_unsupported_true_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "ranked_seconds": {
+              "n": 192,
+              "mean": -1.3833333333333346,
+              "ci95": [
+                -2.2833333333333354,
+                -0.5166666666666672
+              ]
+            }
+          },
+          "legacy": {
+            "first": {
+              "n": 89,
+              "mean": -35.39325842696629,
+              "ci95": [
+                -44.62921348314607,
+                -26.40449438202247
+              ]
+            },
+            "hit_budget": {
+              "n": 94,
+              "mean": 0.2765957446808511,
+              "ci95": [
+                0.18085106382978725,
+                0.3723404255319149
+              ]
+            },
+            "common_correct": {
+              "n": 192,
+              "mean": 0.15104166666666666,
+              "ci95": [
+                0.10416666666666667,
+                0.203125
+              ]
+            },
+            "common_wrong": {
+              "n": 192,
+              "mean": 0.015625,
+              "ci95": [
+                0.0,
+                0.036458333333333336
+              ]
+            },
+            "common_wrong_location": {
+              "n": 192,
+              "mean": 0.010416666666666666,
+              "ci95": [
+                0.0,
+                0.026041666666666668
+              ]
+            },
+            "common_unsupported_true_location": {
+              "n": 192,
+              "mean": 0.005208333333333333,
+              "ci95": [
+                0.0,
+                0.015625
+              ]
+            },
+            "common_seconds": {
+              "n": 192,
+              "mean": -4.2500000000000036,
+              "ci95": [
+                -5.750416666666671,
+                -2.966666666666669
+              ]
+            },
+            "ranked_correct": {
+              "n": 192,
+              "mean": 0.21354166666666666,
+              "ci95": [
+                0.15625,
+                0.2708333333333333
+              ]
+            },
+            "ranked_wrong_location": {
+              "n": 192,
+              "mean": 0.03125,
+              "ci95": [
+                0.010416666666666666,
+                0.057291666666666664
+              ]
+            },
+            "ranked_unsupported_true_location": {
+              "n": 192,
+              "mean": 0.005208333333333333,
+              "ci95": [
+                0.0,
+                0.020833333333333332
+              ]
+            },
+            "ranked_seconds": {
+              "n": 192,
+              "mean": -6.5333333333333385,
+              "ci95": [
+                -8.250000000000007,
+                -4.866666666666672
+              ]
+            }
+          },
+          "fixed": {
+            "first": {
+              "n": 89,
+              "mean": 0.6629213483146067,
+              "ci95": [
+                -0.06741573033707865,
+                1.9328651685393243
+              ]
+            },
+            "hit_budget": {
+              "n": 94,
+              "mean": -0.010638297872340425,
+              "ci95": [
+                -0.031914893617021274,
+                0.0
+              ]
+            },
+            "common_correct": {
+              "n": 192,
+              "mean": 0.020833333333333332,
+              "ci95": [
+                0.005208333333333333,
+                0.041666666666666664
+              ]
+            },
+            "common_wrong": {
+              "n": 192,
+              "mean": -0.005208333333333333,
+              "ci95": [
+                -0.015625,
+                0.0
+              ]
+            },
+            "common_wrong_location": {
+              "n": 192,
+              "mean": -0.005208333333333333,
+              "ci95": [
+                -0.015625,
+                0.0
+              ]
+            },
+            "common_unsupported_true_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_seconds": {
+              "n": 192,
+              "mean": -0.4500000000000004,
+              "ci95": [
+                -0.9833333333333343,
+                -0.03333333333333336
+              ]
+            }
+          },
+          "ordinary": {
+            "first": {
+              "n": 89,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "hit_budget": {
+              "n": 94,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_correct": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_wrong": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_wrong_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_unsupported_true_location": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "common_seconds": {
+              "n": 192,
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "M6_0.2": {
+            "first": {
+              "n": 89,
+              "mean": -5.741573033707865,
+              "ci95": [
+                -9.348314606741573,
+                -2.9660112359550577
+              ]
+            },
+            "hit_budget": {
+              "n": 94,
+              "mean": 0.07446808510638298,
+              "ci95": [
+                0.02127659574468085,
+                0.13829787234042554
+              ]
+            },
+            "common_correct": {
+              "n": 192,
+              "mean": 0.015625,
+              "ci95": [
+                0.0,
+                0.036458333333333336
+              ]
+            },
+            "common_wrong": {
+              "n": 192,
+              "mean": -0.005208333333333333,
+              "ci95": [
+                -0.020833333333333332,
+                0.010416666666666666
+              ]
+            },
+            "common_wrong_location": {
+              "n": 192,
+              "mean": -0.010416666666666666,
+              "ci95": [
+                -0.026041666666666668,
+                0.0
+              ]
+            },
+            "common_unsupported_true_location": {
+              "n": 192,
+              "mean": 0.005208333333333333,
+              "ci95": [
+                0.0,
+                0.015625
+              ]
+            },
+            "common_seconds": {
+              "n": 192,
+              "mean": -0.5333333333333338,
+              "ci95": [
+                -1.2504166666666678,
+                0.01666666666666668
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

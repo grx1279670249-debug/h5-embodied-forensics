@@ -1,0 +1,15 @@
+......F..........F....................
+=================================== FAILURES ===================================
+_________ test_t5_bottom_x_reports_support_longitudinal_direction[0.2] _________
+code/forensics/tests/test_h5_progression_prior.py:138: in test_t5_bottom_x_reports_support_longitudinal_direction
+    assert state.snapshot()['direction']['L'] > prior['L']
+E   assert 0.13379383324139466 > 0.33333333333333326
+__ test_t3_same_hinge_seen_report_never_lowers_another_compression_face_zone ___
+code/forensics/tests/test_h5_progression_prior.py:260: in test_t3_same_hinge_seen_report_never_lowers_another_compression_face_zone
+    assert diagnostics['by_report']['seen']['wrong_sign'] == 0, (method, diagnostics['largest_violation'])
+E   AssertionError: ('adaptive', {'hinge': 'L', 'origin': 0.0, 'face_rad': 0.0, 'observed': 'P2_C1:shell:r00:s0_1', ...})
+E   assert 76 == 0
+=========================== short test summary info ============================
+FAILED code/forensics/tests/test_h5_progression_prior.py::test_t5_bottom_x_reports_support_longitudinal_direction[0.2]
+FAILED code/forensics/tests/test_h5_progression_prior.py::test_t3_same_hinge_seen_report_never_lowers_another_compression_face_zone
+2 failed, 36 passed in 4.63s
