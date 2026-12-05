@@ -1,0 +1,35 @@
+{
+  "schema": "h5.progression.rerun.sample-replay.v1",
+  "passed": true,
+  "design_only": false,
+  "protocol_sha256": "9754f912f43c90ae8d785fb3df20ca2e61f5e7bb89d86983b8199e117c30845d",
+  "execution_sha256": "c6bf96abc8035991fb4a74c3d4f32e6181323ae5a60ede476c4001859bb1ff06",
+  "auditor_sha256": "abd8c69f40c15e46986987b1e8078fd839f407e5c4722dbeaaf78da12135004b",
+  "reference_auditor_sha256": "9566da237ba53808f35934aa9de287d49a6d797beb0fc4b9cf606f0418483e70",
+  "settings": {
+    "capped": {
+      "worlds": 1000,
+      "checked": 50,
+      "arms": 21,
+      "checked_seed_list_sha256": "b647669ef69d0eeafb430aeb696afdc4f104fa3e7d07cc54048d21549b3eabb4",
+      "ranks_recomputed": 1050,
+      "paired_contrasts_recomputed": 154
+    },
+    "junction": {
+      "worlds": 1000,
+      "checked": 50,
+      "arms": 8,
+      "checked_seed_list_sha256": "d80cd737cbbb91574b1934a3c1aa8edcfcbfabf809e85bd41819160ae3e0aa61",
+      "ranks_recomputed": 400,
+      "paired_contrasts_recomputed": 42
+    },
+    "uncapped": {
+      "worlds": 1000,
+      "checked": 50,
+      "arms": 7,
+      "checked_seed_list_sha256": "0062e28cf386b9cbb2eb9d2fefa0080b1facdcde31cdfedfd008b4ea0ef941ca",
+      "ranks_recomputed": 350,
+      "paired_contrasts_recomputed": 35
+    }
+  }
+}

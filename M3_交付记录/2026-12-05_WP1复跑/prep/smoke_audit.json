@@ -1,0 +1,29 @@
+{
+  "schema": "h5.progression.rerun.sample-replay.v1",
+  "passed": true,
+  "design_only": true,
+  "protocol_sha256": "9754f912f43c90ae8d785fb3df20ca2e61f5e7bb89d86983b8199e117c30845d",
+  "execution_sha256": "feb25f5254235153ab96ad2d3a5bb678e50c4fe96bc9fc3bdd0ae1791b038d0d",
+  "auditor_sha256": "abd8c69f40c15e46986987b1e8078fd839f407e5c4722dbeaaf78da12135004b",
+  "reference_auditor_sha256": "9566da237ba53808f35934aa9de287d49a6d797beb0fc4b9cf606f0418483e70",
+  "settings": {
+    "capped": {
+      "worlds": 2,
+      "checked": 2,
+      "arms": 21,
+      "checked_seed_list_sha256": "635c59433b581278f881142ca75c4f7091950caae697f571cde5d2f04af235ce"
+    },
+    "junction": {
+      "worlds": 2,
+      "checked": 2,
+      "arms": 8,
+      "checked_seed_list_sha256": "fd14e9b71916ddd483328f664af6f36af0c0534d0939c2342722c760137c1f84"
+    },
+    "uncapped": {
+      "worlds": 2,
+      "checked": 2,
+      "arms": 7,
+      "checked_seed_list_sha256": "17fb3e3d1e8e42af6b33297fe6fe3fbd7f33f549ad0d33f5d950f181f1ab351d"
+    }
+  }
+}

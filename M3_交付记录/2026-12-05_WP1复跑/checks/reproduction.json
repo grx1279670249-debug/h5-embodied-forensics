@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "freeze_commit": "d246be31c2e423962f6bb2647005856ed77713ff",
+  "freeze_commit_time": "2026-12-05T22:37:52+08:00",
+  "protocol_sha256": "9754f912f43c90ae8d785fb3df20ca2e61f5e7bb89d86983b8199e117c30845d",
+  "runs": {
+    "run_A": {
+      "start_utc": "2026-12-05T14:39:21+00:00",
+      "end_utc": "2026-12-05T14:44:38+00:00"
+    },
+    "run_B": {
+      "start_utc": "2026-12-05T14:39:21+00:00",
+      "end_utc": "2026-12-05T14:44:34+00:00"
+    }
+  },
+  "identical_files": {
+    "execution.json": "c6bf96abc8035991fb4a74c3d4f32e6181323ae5a60ede476c4001859bb1ff06",
+    "study.json": "2b1aaaf84a19f4303d291ea60b1cb7aac52d7fcac4922ca63b8ef9dafd20867c",
+    "primary.tsv": "c477f29b78d63d57a285c2ba19efeae230f8b0914580d4e58eac31489c5f8865",
+    "secondary.tsv": "db4646d7107ce14661589bc1e06053df00cbde5f51304a6b350124e2ec91c58e"
+  },
+  "identical_private_archives": {
+    "capped": {
+      "worlds": 1000,
+      "paired_archive_hash": "902baaa0ee41344492ebd9505304ccf406c79a9edb2427fbf66edb288b3bf420"
+    },
+    "junction": {
+      "worlds": 1000,
+      "paired_archive_hash": "32d7eb453306a9a3c1da6949bf208e2c0bd33365a45181d1fe8bbcdb4555b20e"
+    },
+    "uncapped": {
+      "worlds": 1000,
+      "paired_archive_hash": "41a0c5cf1df16cf81340654204e0b95507c05893acc176720bf49bf1e135f1e8"
+    }
+  },
+  "environment": {
+    "python": "3.12.3",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+  }
+}

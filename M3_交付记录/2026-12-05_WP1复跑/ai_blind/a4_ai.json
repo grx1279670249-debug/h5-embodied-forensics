@@ -1,0 +1,301 @@
+{
+  "schema": "h5.ai_blind_plate_intake.v1",
+  "analysis": "exploratory; visible image labels",
+  "inputs_sha256": {
+    "P1_AI盲读.tsv": "8233b6e5e397010964918d17d918577dc1f926c3c2424e5e4c1f0f001e78bb15",
+    "原图核对.tsv": "3c23fff0b185410f9e48b2cb7ced2f3ea2056272f6b9b4e7866e89ac245428c6",
+    "P1_AI盲读_签收.json": "978b80662ef867d8557ec35c659de4e28bd978bcc4dcd8a4186e044d5e109961",
+    "splits.tsv": "dd5d03fbc08b8f5e59ade336343af3169a8569d74a353b3c9a45d6a8933455dd"
+  },
+  "tie_seed": 20261205,
+  "all_rows": 1400,
+  "human_verified": 0,
+  "ai_reviewed": 1384,
+  "repaired_reviewed": 584,
+  "flagged_source_reviewed": 20,
+  "eligibility_disjoint": {
+    "prior_demo": 4,
+    "included": 788,
+    "repaired": 572,
+    "flagged_source": 20,
+    "withheld": 16
+  },
+  "included": {
+    "zones": 788,
+    "specimens": 9,
+    "stages": 83,
+    "buckling": {
+      "不可判": 784,
+      "是": 4
+    },
+    "spall": {
+      "是": 105,
+      "否": 399,
+      "不可判": 284
+    }
+  },
+  "included_by_split": {
+    "单阶段参照": {
+      "zones": 52,
+      "specimens": 2,
+      "stages": 2,
+      "buckling": {
+        "不可判": 52
+      },
+      "spall": {
+        "不可判": 52
+      }
+    },
+    "开发": {
+      "zones": 508,
+      "specimens": 5,
+      "stages": 62,
+      "buckling": {
+        "不可判": 507,
+        "是": 1
+      },
+      "spall": {
+        "是": 82,
+        "否": 316,
+        "不可判": 110
+      }
+    },
+    "评测": {
+      "zones": 228,
+      "specimens": 2,
+      "stages": 19,
+      "buckling": {
+        "不可判": 225,
+        "是": 3
+      },
+      "spall": {
+        "否": 83,
+        "不可判": 122,
+        "是": 23
+      }
+    }
+  },
+  "a2_visible_buckling": {
+    "positive_zones": 4,
+    "spall_yes": 4,
+    "spall_determinate": 4,
+    "positive_extent_at_least_25pct": 4,
+    "extent_determinate": 4
+  },
+  "a4": {
+    "stages": 83,
+    "specimens": 9,
+    "positive_stages": 2,
+    "positive_specimens": 2,
+    "mixed_positive_negative_stages": 0
+  },
+  "a4_by_split": {
+    "单阶段参照": {
+      "stages": 2,
+      "specimens": 2,
+      "positive_stages": 0,
+      "positive_specimens": 0,
+      "mixed_positive_negative_stages": 0
+    },
+    "开发": {
+      "stages": 62,
+      "specimens": 5,
+      "positive_stages": 1,
+      "positive_specimens": 1,
+      "mixed_positive_negative_stages": 0
+    },
+    "评测": {
+      "stages": 19,
+      "specimens": 2,
+      "positive_stages": 1,
+      "positive_specimens": 1,
+      "mixed_positive_negative_stages": 0
+    }
+  },
+  "positive_stages": [
+    {
+      "unit": "NIED_C1-1",
+      "state": "第二次激振后",
+      "split": "开发",
+      "total": 16,
+      "n": 1,
+      "m": 1,
+      "unknown": 15,
+      "discriminating": false,
+      "scores": {
+        "fixed": {
+          "first": 1,
+          "top1": 1,
+          "top2": 1
+        },
+        "extent": {
+          "first": 1,
+          "top1": 1,
+          "top2": 1
+        },
+        "random_expected": {
+          "top1": 1.0,
+          "top2": 1.0,
+          "first": 1.0
+        }
+      }
+    },
+    {
+      "unit": "NIED_C1-5",
+      "state": "全部激振结束后",
+      "split": "评测",
+      "total": 32,
+      "n": 3,
+      "m": 3,
+      "unknown": 29,
+      "discriminating": false,
+      "scores": {
+        "fixed": {
+          "first": 1,
+          "top1": 1,
+          "top2": 1
+        },
+        "extent": {
+          "first": 1,
+          "top1": 1,
+          "top2": 1
+        },
+        "random_expected": {
+          "top1": 1.0,
+          "top2": 1.0,
+          "first": 1.0
+        }
+      }
+    }
+  ],
+  "missing_mechanics": [
+    "NIED_C1-1",
+    "NIED_C1-5"
+  ],
+  "paired_model_scored_positive_stages": 0,
+  "paired_model_informative_stages": 0,
+  "included_by_unit": {
+    "NIED_C1-1": {
+      "split": "开发",
+      "zones": 28,
+      "specimens": 1,
+      "stages": 2,
+      "buckling": {
+        "不可判": 27,
+        "是": 1
+      },
+      "spall": {
+        "是": 7,
+        "否": 7,
+        "不可判": 14
+      }
+    },
+    "NIED_C1-2": {
+      "split": "单阶段参照",
+      "zones": 36,
+      "specimens": 1,
+      "stages": 1,
+      "buckling": {
+        "不可判": 36
+      },
+      "spall": {
+        "不可判": 36
+      }
+    },
+    "NIED_C1-5": {
+      "split": "评测",
+      "zones": 124,
+      "specimens": 1,
+      "stages": 6,
+      "buckling": {
+        "不可判": 121,
+        "是": 3
+      },
+      "spall": {
+        "否": 35,
+        "不可判": 66,
+        "是": 23
+      }
+    },
+    "NIED_C1-6": {
+      "split": "开发",
+      "zones": 32,
+      "specimens": 1,
+      "stages": 4,
+      "buckling": {
+        "不可判": 32
+      },
+      "spall": {
+        "否": 12,
+        "不可判": 18,
+        "是": 2
+      }
+    },
+    "SDSU_CIP": {
+      "split": "开发",
+      "zones": 208,
+      "specimens": 1,
+      "stages": 26,
+      "buckling": {
+        "不可判": 208
+      },
+      "spall": {
+        "否": 145,
+        "不可判": 11,
+        "是": 52
+      }
+    },
+    "SDSU_RPH-NP": {
+      "split": "开发",
+      "zones": 112,
+      "specimens": 1,
+      "stages": 14,
+      "buckling": {
+        "不可判": 112
+      },
+      "spall": {
+        "否": 88,
+        "不可判": 24
+      }
+    },
+    "SDSU_RPH-PC": {
+      "split": "开发",
+      "zones": 128,
+      "specimens": 1,
+      "stages": 16,
+      "buckling": {
+        "不可判": 128
+      },
+      "spall": {
+        "否": 64,
+        "不可判": 43,
+        "是": 21
+      }
+    },
+    "SDSU_RPH-PF": {
+      "split": "评测",
+      "zones": 104,
+      "specimens": 1,
+      "stages": 13,
+      "buckling": {
+        "不可判": 104
+      },
+      "spall": {
+        "不可判": 56,
+        "否": 48
+      }
+    },
+    "地震工程_PN3E1": {
+      "split": "单阶段参照",
+      "zones": 16,
+      "specimens": 1,
+      "stages": 1,
+      "buckling": {
+        "不可判": 16
+      },
+      "spall": {
+        "不可判": 16
+      }
+    }
+  }
+}
