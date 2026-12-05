@@ -1,0 +1,136 @@
+{
+  "schema": "h5.progression.confirmatory-rerun.v1",
+  "base_git": "5b125818f2b05abfb781e74f18f809bee21adb4a",
+  "requirements_sha256": "4193a4a8aa3735448bbeb91ef21e7029e3193ce8424d045dca5b1aca036d601a",
+  "specification_sha256": "4ab5f0d9dc0ec706dde8de6f2fab145e8aead7b912b1ba2a548625328df1125a",
+  "world_settings": [
+    "capped",
+    "junction",
+    "uncapped"
+  ],
+  "arms": {
+    "capped": [
+      "matched",
+      "mechanics_only",
+      "fixed",
+      "fixed_nofar",
+      "legacy",
+      "ordinary",
+      "M1_0.7",
+      "M1_0.7_nofar",
+      "M1_1.3",
+      "M1_1.3_nofar",
+      "M7_transverse",
+      "M7_transverse_nofar",
+      "M1_0.85",
+      "M1_1.15",
+      "M2_0.7",
+      "M2_1.4",
+      "M3_0.7",
+      "M3_1.3",
+      "M4_2.9",
+      "M4_4.5",
+      "M6_0.25"
+    ],
+    "junction": [
+      "matched",
+      "mechanics_only",
+      "fixed",
+      "fixed_nofar",
+      "legacy",
+      "ordinary",
+      "M5_0.0",
+      "M5_0.0_nofar"
+    ],
+    "uncapped": [
+      "matched",
+      "mechanics_only",
+      "fixed",
+      "fixed_nofar",
+      "legacy",
+      "M6_0.20",
+      "M6_0.20_nofar"
+    ]
+  },
+  "first_seed": 202612100000,
+  "worlds_per_setting": 1000,
+  "setting_seed_stride": 10000,
+  "smoke_first_seed": 202612200000,
+  "smoke_worlds_per_setting": 2,
+  "development_first_seeds": [
+    202612050100,
+    202612060100,
+    202612070100
+  ],
+  "development_worlds_per_setting": 192,
+  "near_budget_sites": 12,
+  "far_quality": 0.75,
+  "far_seconds_per_zone": 1,
+  "diagnostic_cutoff": 0.4,
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 2026120502,
+  "audit_seed": 2026120517,
+  "audit_fraction": 0.05,
+  "world_and_agent": "沿用基线的 P2_C1 144 区、120 个可近看区、独立世界/机器人配置、阶段 A、光学通道及截断标定。部署摩阻取 0.20。capped 的 M6_0.25、uncapped 的 matched 等 0.25 组仅作要求表指定的对照，uncapped 的 M6_0.20 是实际取值。",
+  "arms_definition": "matched 为自适应力学先验，fixed 固定信任 0.5，ordinary 复用原条件独立更新，legacy 采用原优先带，接收并支付普查但不传播。mechanics_only 对应 matched；*_nofar 与去后缀组共用相同配置和信任，远景输入为空。失配尺度在恰当世界的匹配需求标定值处冻结。",
+  "collection": "沿用原公开 48 个固定远景目标与质量代理；两两共享每一次近景采集的动作 ID 与报告。所有组重放同一 12 步、六位置两视角固定历史。另在配对排序路线上，由读远景组的前12区指定共同近景，两个组逐条重放。各组在近看前独立排序，首达及 top-k 完全依据本组独立排序；配对路线声明不解释为无远景组自主选点表现。沿用原分数和按测区 ID 破同分。",
+  "clock": "远景组和 legacy 各支付 48 秒；mechanics_only 和 *_nofar 支付零。分别记录远景、近景及合计；合计为首次过同一诊断阈值时或预算结束时的采集用时，不计移动及主机计算。",
+  "population": {
+    "first": "reachable_positive",
+    "hit1": "reachable_positive",
+    "hit2": "all_positive",
+    "hit_budget": "all_positive",
+    "common": "all_worlds",
+    "ranked": "all_worlds"
+  },
+  "primary": [
+    [
+      "C1",
+      "capped",
+      "mechanics_only",
+      "legacy",
+      "first"
+    ],
+    [
+      "F1",
+      "capped",
+      "matched",
+      "mechanics_only",
+      "hit1"
+    ],
+    [
+      "F2",
+      "junction",
+      "matched",
+      "mechanics_only",
+      "hit1"
+    ],
+    [
+      "F3",
+      "junction",
+      "M5_0.0",
+      "M5_0.0_nofar",
+      "hit1"
+    ],
+    [
+      "F4",
+      "uncapped",
+      "M6_0.20",
+      "M6_0.20_nofar",
+      "hit1"
+    ]
+  ],
+  "secondary": "F1–F4 逐对报告 first、hit2、hit_budget。各组报告共同历史正确、错误（包括错位和真位支持不足）、声明、分项用时和信任；主对比、fixed−matched、fixed−fixed_nofar、其余带/不带远景失配对一并报告差值。所有失配组另与同设置 matched 比较平均排位。组汇总给出分子、分母，条件分母为零用 null。",
+  "inference": "按世界配对百分位 bootstrap，固定设置和分母，NumPy default_rng(SeedSequence([bootstrap_seed, setting_index, population_index]))，population_index 依次为 reachable_positive=0、all_positive=1、all_worlds=2。排序种子升序。每设置同分母所有对比共用10000组重抽样索引，线性分位数。两侧区间 95% 及 98.75%；C1 以95%、F1–F4 以98.75%判定，边界触零计入含零。各组不合并开发数据。",
+  "interpretation": {
+    "none": "远景剥落未检出额外收益；近看排序的收益来自力学空间分布。远景在第6章作为低成本动作保留，其价值由闭环实验检验。",
+    "conditional": "损伤位置较难预测或机器人先验有误时，远景剥落提高第一眼命中率（给出差值和区间）；默认工况下未检出。",
+    "default": "远景剥落在默认工况下也提高第一眼命中率，按设置分别给出差值和区间。",
+    "opposed": "两者都报告，不下结论，并分析原因。",
+    "c1_includes_zero": "先核查实现，不改写结论；开发结果与新结果并列报告。",
+    "precedence": "先核查 C1。按 F1–F4 检出正向收益的预定分支。每项同时看平均排位：命中率差与平均排位差同号且均非零时，两指标在收益方向上相反，逐项列数、原因分析并执行保留判断；出现冲突时一页结论以原文冲突条款优先，不作总体收益结论。显著负向效应按实报告，不翻写成收益。原句中的括号要求以另表满足。"
+  },
+  "validation": "独立固定随机抽取每设置 50/1000 世界（随机种子 audit_seed+setting_index，无放回），不用主 runner 推断封装复算各组完整排序和逐对差值；全体 3000 世界直接用真区与排序核算端点、检查 nofar 共用近看及空远景。A/B 独立生成两次；正式汇总排除路径、时间、并发及 gzip 元数据，逐字节比较 SHA-256。",
+  "regression": "在开发夹具上 T3 432 个同铰同有符号受压面有序测区对，固定信任当前参数无下降；自适应无方向约束，逐对列信任、结构和备选三项并独立积分误差≤1e-10。T5 按需求文档四个已绑定观测条件复算，使用历史完整精度值，容差1e-6，另按每摩阻至少百万世界与99%区间核对；保留原其余36项。",
+  "ai_blind": "现有 Codex P1 读数作为外部探索性材料，保持 ai_reviewed 与人工 verified 各自定义；无模型拟合、无新种子阈值或观测规则选择，不纳入 C1/F1–F4。"
+}

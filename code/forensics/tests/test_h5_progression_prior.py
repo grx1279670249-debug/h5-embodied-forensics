@@ -129,13 +129,11 @@ def test_t5_top_y_supports_transverse_direction(table, zones, cfg, mu):
 
 
 @pytest.mark.parametrize('mu', [.20, .25])
-def test_t5_bottom_x_reports_support_longitudinal_direction(table, zones, cfg, mu):
+def test_t5_registered_direction_scenarios(table, zones, cfg, mu):
+    from forensics.scripts.check_progression_rerun_regression import analytic_t5, frozen_examples
     table = table if cfg['bearing_mu_d'] == mu else build_node_table(zones, dict(cfg, bearing_mu_d=mu))
-    state = ProgressionPriorTrust(table)
-    prior = state.snapshot()['direction']
-    for i, pid in enumerate(face_pair(zones, 'bottom', 'x')):
-        state.apply_far(f'bottom{i}', pid, .8, 'seen')
-    assert state.snapshot()['direction']['L'] > prior['L']
+    scenarios = analytic_t5(table, mu, frozen_examples())
+    assert all(case['analytic_pass'] for case in scenarios.values()), scenarios
 
 
 def test_t5_any_longitudinal_buckling_bounded_by_sliding_cap(table):
@@ -254,7 +252,8 @@ def test_stage_a_registered_exposure_overrides_archived_damage_relation(table, c
     same(regular.snapshot(), supplied.snapshot())
 
 
-def test_t3_same_hinge_seen_report_never_lowers_another_compression_face_zone(table):
-    from forensics.scripts.progression_examples import _face_monotonicity
-    for method, diagnostics in _face_monotonicity(table).items():
-        assert diagnostics['by_report']['seen']['wrong_sign'] == 0, (method, diagnostics['largest_violation'])
+def test_t3_same_hinge_seen_report_decomposition(table):
+    from forensics.scripts.check_progression_rerun_regression import frozen_examples, t3_check
+    checks, rows = t3_check(table, frozen_examples())
+    assert checks['passed'], checks
+    assert len(rows) == checks['pairs']
