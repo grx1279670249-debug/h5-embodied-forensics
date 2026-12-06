@@ -1,0 +1,17 @@
+{
+  "schema": "h5.wp1b.sensors.v1",
+  "role": "agent",
+  "diameter_m": 1.2,
+  "height_m": 7.0,
+  "band_boundary_m": 2.9,
+  "distance_m": 8.0,
+  "q0": 0.85,
+  "far_detection": 0.85,
+  "far_false_alarm": 0.05,
+  "bearing_detection": 0.80,
+  "bearing_false_alarm": 0.05,
+  "bearing_quality": 0.75,
+  "image_seconds": 3.0,
+  "surprise_threshold": 0.05,
+  "relook_limit": 2
+}

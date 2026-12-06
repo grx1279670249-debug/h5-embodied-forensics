@@ -147,10 +147,13 @@ class ColumnStopper:
             return None
         if self.belief is not None:
             key = "fixed" if self.method == "fixed" else "adaptive"
-            branch = self.belief.snapshot()[key]
-            if branch is None:
-                return self._invalid("positive_fixed_trust_in_zero_likelihood_branch")
-            values = branch["patch"]
+            if hasattr(self.belief, "patch_probabilities"):
+                values = self.belief.patch_probabilities(key)
+            else:
+                branch = self.belief.snapshot()[key]
+                if branch is None:
+                    return self._invalid("positive_fixed_trust_in_zero_likelihood_branch")
+                values = branch["patch"]
             patch = min(self.cues, key=lambda p:(-values[self.belief.positions[p]],p))
             value = float(values[self.belief.positions[patch]])
             roots = [c for c,_ in self.cues[patch]]

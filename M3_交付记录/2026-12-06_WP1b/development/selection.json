@@ -1,0 +1,106 @@
+{
+  "schema": "wp1b.ppo-selection.v1",
+  "feature_schema": "wp1b.belief-policy.7x10.v1",
+  "tuning": "Paired deterministic S1 on held development split, tie -> smaller learning rate",
+  "raw_development_worlds": 2000,
+  "fit_first": 202612300000,
+  "fit_raw": 1000,
+  "validation_first": 202612301000,
+  "validation_raw": 1000,
+  "source": "agent",
+  "eligible": "reachable positive only",
+  "pilot_optimizer_and_model_seed": 82571,
+  "candidates": [
+    {
+      "learning_rate": 0.0003,
+      "fit_eligible": 564,
+      "fit_transitions": 4965,
+      "validation_eligible": 562,
+      "validation_sum_s1": 1477,
+      "validation_mean_s1": 2.6281138790035588,
+      "validation_histogram": [
+        299,
+        87,
+        58,
+        34,
+        18,
+        14,
+        10,
+        10,
+        7,
+        2,
+        3,
+        6,
+        14
+      ]
+    },
+    {
+      "learning_rate": 0.001,
+      "fit_eligible": 564,
+      "fit_transitions": 4182,
+      "validation_eligible": 562,
+      "validation_sum_s1": 1511,
+      "validation_mean_s1": 2.688612099644128,
+      "validation_histogram": [
+        302,
+        87,
+        46,
+        39,
+        19,
+        15,
+        6,
+        11,
+        8,
+        5,
+        2,
+        4,
+        18
+      ]
+    }
+  ],
+  "selected": {
+    "width": 32,
+    "clip_ratio": 0.2,
+    "gamma": 1.0,
+    "gae_lambda": 0.95,
+    "entropy_coef": 0.01,
+    "value_coef": 0.5,
+    "max_grad_norm": 0.5,
+    "epochs": 4,
+    "minibatch": 64,
+    "rollout_steps": 512,
+    "learning_rate": 0.0003
+  },
+  "training_step_budget_each": 5000000,
+  "stream_width": 100000000,
+  "training_first": {
+    "agent": [
+      202612400000,
+      202712400000,
+      202812400000,
+      202912400000,
+      203012400000
+    ],
+    "generator": [
+      203112400000,
+      203212400000,
+      203312400000,
+      203412400000,
+      203512400000
+    ]
+  },
+  "model_seed_rule": "optimizer permutation/RNG and initialization = 91000 + 100*source_index + seed_index",
+  "library": {
+    "implementation": "NumPy masked clipped PPO with Adam",
+    "numpy": "2.5.3",
+    "python": "3.12.3"
+  },
+  "main_configuration_access": {
+    "M3_交付记录/2026-11-21_H5同历史先验纠偏/inputs/public/channel.json": "e168de11b2a189c2ff630d69d8033f7332baadc24189d026b3fc2a571ba864dd",
+    "M3_交付记录/2026-11-21_H5同历史先验纠偏/protocol.json": "c013c9c9eef996b03ad3f1df2483222b03f64f896d2d148bc93fa14f574f131e",
+    "code/forensics/configs/buckling/p2_column_engineering.json": "e038eb8be19064755c6abb81319b309ac8306f0e2a268a11f37085f3b4a426ea",
+    "code/forensics/configs/progression/p2_agent.json": "e1b248426da43bc6549786a1c54c6ba7a3ff1ff045b5eb9359778ac3977442d1",
+    "code/forensics/configs/progression/wp1b_agent_sensors.json": "fa598f0670907a942674c2ff251d14415609ae01dfedd7bc6e7ed06a91aa68cf"
+  },
+  "duration_s": 22.281953264959157
+}

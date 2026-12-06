@@ -1,0 +1,47 @@
+{
+  "schema": "h5.wp1b.independent-audit.v1",
+  "passed": true,
+  "smoke": true,
+  "settings": {
+    "W1": {
+      "worlds": 2,
+      "independently_replayed": 2,
+      "selected_sha256": "265872d0cdc5618fc93e205c17aa6f2ae3eb916973840ec8dcfc8e6d1f3ac938",
+      "policy_trajectories_replayed": 28
+    },
+    "W2": {
+      "worlds": 2,
+      "independently_replayed": 2,
+      "selected_sha256": "24c37d10729463358bddda293589be03e1e83452cfc96b236e2492a024b19aaf",
+      "policy_trajectories_replayed": 28
+    },
+    "W3": {
+      "worlds": 2,
+      "independently_replayed": 2,
+      "selected_sha256": "c9d33f99fa93ebb4ed7443cfd589dd1c03e73b479be974ce7231d1a048c7e726",
+      "policy_trajectories_replayed": 28
+    },
+    "W4": {
+      "worlds": 2,
+      "independently_replayed": 2,
+      "selected_sha256": "628d3031762fb25bd60af47a5da1e18751a98b97bb1311551435a4b0c8713220",
+      "policy_trajectories_replayed": 28
+    },
+    "W5": {
+      "worlds": 2,
+      "independently_replayed": 2,
+      "selected_sha256": "32299099687c8bc90e0004cc98c5b76ee2f1db87e553a2000ecfc42e253d39f6",
+      "policy_trajectories_replayed": 28
+    },
+    "W6": {
+      "worlds": 2,
+      "independently_replayed": 2,
+      "selected_sha256": "e73a622019fcc0c19cbf264798e4d6e94c8981eba28a669c40e9e37d65af9491",
+      "policy_trajectories_replayed": 28
+    }
+  },
+  "auditor_sha256": "dbe0dc4edaf38f3760f333eaeda63f1ea34627ddcb86d48a2045c9b8f1d3e550",
+  "protocol_sha256": "53c305deb9be30e23bd78927642ed73de71964b5149c044de0d7cff87c82a8c9",
+  "panel_sha256": "be1e6389932b499b4b85568dfad4db0c50143c44dfb5f891ba7273a1a1760806",
+  "execution_sha256": "dfdef227720aebfb2f258135d373895aa8e09c3fb99bf05c7685e5d743df4a5f"
+}

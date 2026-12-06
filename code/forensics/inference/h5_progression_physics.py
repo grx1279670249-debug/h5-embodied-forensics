@@ -98,7 +98,13 @@ def derive_parameters(cfg):
     """Public mechanics only. An optional specimen supplies its own cantilever and materials."""
     if cfg['schema_version'] != VERSION or cfg['role'] not in ('agent', 'world'):
         raise ValueError('invalid progression schema or role')
-    if any(cfg[key] for key in ('bearing_evidence', 'residual_drift_evidence', 'tie_beam_evidence')):
+    if cfg['bearing_evidence']:
+        detection = cfg.get('bearing_detection')
+        false_alarm = cfg.get('bearing_false_alarm')
+        if (type(detection) not in (float, int) or type(false_alarm) not in (float, int)
+                or not 0 < false_alarm < .5 <= detection < 1):
+            raise ValueError('bearing evidence requires valid detection and false-alarm rates')
+    if any(cfg[key] for key in ('residual_drift_evidence', 'tie_beam_evidence')):
         raise ValueError('the optional evidence channel requires a calibrated observation model')
     direction_prior = cfg['direction_prior']
     if (set(direction_prior) != set(DIRECTIONS) or any(not 0 <= w <= 1 for w in direction_prior.values())
