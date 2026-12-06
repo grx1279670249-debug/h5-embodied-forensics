@@ -1,0 +1,110 @@
+{
+  "stage": "training",
+  "freeze_commit": "ea584d5fc083495384c4cbd0bfadd1ca207a56df",
+  "protocol_sha256": "5b305257ccdbcbbf957e0dbedb62f97643579adf96496d250dcafe92ffd86c9c",
+  "started_utc": "2026-12-06T15:07:45.659735+00:00",
+  "controller_pid": 58697,
+  "independent_session": true,
+  "checks_utc": [
+    "2026-12-06T15:07:52.886341+00:00",
+    "2026-12-06T15:08:14.564401+00:00"
+  ],
+  "total_steps": [
+    5120,
+    27648
+  ],
+  "total_target": 50000000,
+  "lanes": [
+    {
+      "source": "agent",
+      "seed": 0,
+      "first_steps": 512,
+      "second_steps": 3072,
+      "checkpoint": true,
+      "updates": 6,
+      "observed_steps_per_s": 115.85042386322851
+    },
+    {
+      "source": "agent",
+      "seed": 1,
+      "first_steps": 512,
+      "second_steps": 3072,
+      "checkpoint": true,
+      "updates": 6,
+      "observed_steps_per_s": 118.25675007060538
+    },
+    {
+      "source": "agent",
+      "seed": 2,
+      "first_steps": 512,
+      "second_steps": 3072,
+      "checkpoint": true,
+      "updates": 6,
+      "observed_steps_per_s": 120.83543441388775
+    },
+    {
+      "source": "agent",
+      "seed": 3,
+      "first_steps": 512,
+      "second_steps": 3072,
+      "checkpoint": true,
+      "updates": 6,
+      "observed_steps_per_s": 127.05645940435424
+    },
+    {
+      "source": "agent",
+      "seed": 4,
+      "first_steps": 512,
+      "second_steps": 3072,
+      "checkpoint": true,
+      "updates": 6,
+      "observed_steps_per_s": 116.10321112880195
+    },
+    {
+      "source": "generator",
+      "seed": 0,
+      "first_steps": 512,
+      "second_steps": 2560,
+      "checkpoint": true,
+      "updates": 5,
+      "observed_steps_per_s": 96.0498024041504
+    },
+    {
+      "source": "generator",
+      "seed": 1,
+      "first_steps": 512,
+      "second_steps": 2048,
+      "checkpoint": true,
+      "updates": 4,
+      "observed_steps_per_s": 86.24087342909246
+    },
+    {
+      "source": "generator",
+      "seed": 2,
+      "first_steps": 512,
+      "second_steps": 2560,
+      "checkpoint": true,
+      "updates": 5,
+      "observed_steps_per_s": 97.28350078885734
+    },
+    {
+      "source": "generator",
+      "seed": 3,
+      "first_steps": 512,
+      "second_steps": 2560,
+      "checkpoint": true,
+      "updates": 5,
+      "observed_steps_per_s": 94.10510343482268
+    },
+    {
+      "source": "generator",
+      "seed": 4,
+      "first_steps": 512,
+      "second_steps": 2560,
+      "checkpoint": true,
+      "updates": 5,
+      "observed_steps_per_s": 95.5890521467295
+    }
+  ],
+  "errors": []
+}
