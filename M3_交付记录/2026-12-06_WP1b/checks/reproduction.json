@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "worlds": 6000,
+  "protocol_sha256": "5b305257ccdbcbbf957e0dbedb62f97643579adf96496d250dcafe92ffd86c9c",
+  "registry_sha256": "ab2f70598f2f354615446cd0796c5eb7b426eed7723768a562155c030700b4a1",
+  "study_sha256": "b2d2feb3840a44176b5ea1305458839d8d9a5f74d691ef935a6f71dd7159de4d",
+  "all_compared_sha256": "234f6eb8b3ba631a509819a599968dc322f58559cddd9d318a895b2d0097980e"
+}

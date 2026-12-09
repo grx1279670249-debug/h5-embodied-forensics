@@ -1,0 +1,69 @@
+{
+  "protocol_sha256": "5b305257ccdbcbbf957e0dbedb62f97643579adf96496d250dcafe92ffd86c9c",
+  "policies": {
+    "RL": [
+      {
+        "seed_index": 0,
+        "path": "training/agent/0/final.npz",
+        "sha256": "26ae23bbedb303385013de8ef887adc5f71ee193450e8f94cd50a126dffc07da",
+        "receipt_sha256": "f03dbf2192f65e4915977a1ee49e93ffad63c4a55e8dcb3836309d5f5aba49e0"
+      },
+      {
+        "seed_index": 1,
+        "path": "training/agent/1/final.npz",
+        "sha256": "8913e571753a643978384c44261698f07cde4b0ccab46cfee98c53ecfd3126b9",
+        "receipt_sha256": "0a7b51fedaa75bf1c4f0610350259cf94ec51696cf531cc20cc2dfb110d4ca7a"
+      },
+      {
+        "seed_index": 2,
+        "path": "training/agent/2/final.npz",
+        "sha256": "bf29b45d9529a220bc2bbdbabd12334aed9b2a70b9cd872b24788d7a5b0f386d",
+        "receipt_sha256": "7cffafe043db872c47843da66df2b8c8f11fcdaef726e9de19e582ebcf80a282"
+      },
+      {
+        "seed_index": 3,
+        "path": "training/agent/3/final.npz",
+        "sha256": "af1e505c5d2cd6990475bd47b6a24bb58939f60cf426fb3214f9bc154330dfdd",
+        "receipt_sha256": "ad866c28641535d8cc81f3bb7dea93e77102e582943a2765037ffd2ac6d766be"
+      },
+      {
+        "seed_index": 4,
+        "path": "training/agent/4/final.npz",
+        "sha256": "3010cbab7ba4d4ffcec88da01d5aea6a04760a06af67a438352a51075f289157",
+        "receipt_sha256": "0bb153be945da5f328ad502df5f5f636a2e4eeabe7b0fda4e343586e70ef94d2"
+      }
+    ],
+    "RL-gen": [
+      {
+        "seed_index": 0,
+        "path": "training/generator/0/final.npz",
+        "sha256": "eabf8856d55184d2d48f521fd66123b56c8d34a322212008725eef27bf5bcea4",
+        "receipt_sha256": "650a7b8ee19c3c44049b4944b323c4183b2c4382b628648c7bd7c1064e36013a"
+      },
+      {
+        "seed_index": 1,
+        "path": "training/generator/1/final.npz",
+        "sha256": "22f6218a4031716a068507de5d10e3064faef18ac42e39bb058856fc9cab3473",
+        "receipt_sha256": "5cde9eb018894721cd8af4d5b4c019c2ec47fadc948f5ada55b7d0ab03239f21"
+      },
+      {
+        "seed_index": 2,
+        "path": "training/generator/2/final.npz",
+        "sha256": "f88e9e4f1ec9997361cf2eef30d5dd394340dcb7a3e2e63a7fede29bb960f17a",
+        "receipt_sha256": "b8af98fe2bcd7941c58b7f7fc5ca330263e4f6ca616e605d5483e32d31a13c64"
+      },
+      {
+        "seed_index": 3,
+        "path": "training/generator/3/final.npz",
+        "sha256": "d3801c0b32a5f53e263c097bdd9fe57625f2a570bc5f6c11767dedf64258cbc8",
+        "receipt_sha256": "b134d878642362a6f486480e5681562622499c05919c178757812987fc7c5a7f"
+      },
+      {
+        "seed_index": 4,
+        "path": "training/generator/4/final.npz",
+        "sha256": "4313d0ef5dd62e9285d54e3fbe661e68397a9e9f26a5e2dd12e119db6460b190",
+        "receipt_sha256": "aee4000a6a0e3a5f401c724a26ee2c3cead0bb4a8459bc37e8253074aadd9003"
+      }
+    ]
+  }
+}

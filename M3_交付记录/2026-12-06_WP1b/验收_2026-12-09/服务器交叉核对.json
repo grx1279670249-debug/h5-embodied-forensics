@@ -1,0 +1,105 @@
+{
+  "verdict": "PASS",
+  "checked_utc": "2026-12-09T03:28:22.954790+00:00",
+  "freeze_commit": "ea584d5fc083495384c4cbd0bfadd1ca207a56df",
+  "protocol_sha256": "5b305257ccdbcbbf957e0dbedb62f97643579adf96496d250dcafe92ffd86c9c",
+  "study_sha256": "b2d2feb3840a44176b5ea1305458839d8d9a5f74d691ef935a6f71dd7159de4d",
+  "frozen_archive_sha256": "c5601bf02b7ee85ef601e46e7fc16dea1f41f61d5fb3b455bfba76f6c675c94d",
+  "registry_sha256": "ab2f70598f2f354615446cd0796c5eb7b426eed7723768a562155c030700b4a1",
+  "final_training_log_utc": "2026-12-08T18:58:44.205863+00:00",
+  "registration_mtime_utc": "2026-12-08T18:58:45.173379+00:00",
+  "earliest_eval_file_utc": "2026-12-08T18:58:50.353865+00:00",
+  "job_complete_utc": "2026-12-08T19:25:04.647028+00:00",
+  "training": {
+    "agent/0": {
+      "steps": 5000000,
+      "updates": 9766,
+      "episodes": 1886061,
+      "config_files": 5,
+      "model_sha256": "26ae23bbedb303385013de8ef887adc5f71ee193450e8f94cd50a126dffc07da",
+      "last_metric_utc": "2026-12-08T02:42:27.194984+00:00"
+    },
+    "agent/1": {
+      "steps": 5000000,
+      "updates": 9766,
+      "episodes": 1883162,
+      "config_files": 5,
+      "model_sha256": "8913e571753a643978384c44261698f07cde4b0ccab46cfee98c53ecfd3126b9",
+      "last_metric_utc": "2026-12-08T01:59:08.822028+00:00"
+    },
+    "agent/2": {
+      "steps": 5000000,
+      "updates": 9766,
+      "episodes": 1888472,
+      "config_files": 5,
+      "model_sha256": "bf29b45d9529a220bc2bbdbabd12334aed9b2a70b9cd872b24788d7a5b0f386d",
+      "last_metric_utc": "2026-12-08T02:43:30.092434+00:00"
+    },
+    "agent/3": {
+      "steps": 5000000,
+      "updates": 9766,
+      "episodes": 1885713,
+      "config_files": 5,
+      "model_sha256": "af1e505c5d2cd6990475bd47b6a24bb58939f60cf426fb3214f9bc154330dfdd",
+      "last_metric_utc": "2026-12-08T02:28:04.362958+00:00"
+    },
+    "agent/4": {
+      "steps": 5000000,
+      "updates": 9766,
+      "episodes": 1880116,
+      "config_files": 5,
+      "model_sha256": "3010cbab7ba4d4ffcec88da01d5aea6a04760a06af67a438352a51075f289157",
+      "last_metric_utc": "2026-12-08T02:25:42.430422+00:00"
+    },
+    "generator/0": {
+      "steps": 5000000,
+      "updates": 9766,
+      "episodes": 2264148,
+      "config_files": 7,
+      "model_sha256": "eabf8856d55184d2d48f521fd66123b56c8d34a322212008725eef27bf5bcea4",
+      "last_metric_utc": "2026-12-08T18:34:42.536680+00:00"
+    },
+    "generator/1": {
+      "steps": 5000000,
+      "updates": 9766,
+      "episodes": 2256680,
+      "config_files": 7,
+      "model_sha256": "22f6218a4031716a068507de5d10e3064faef18ac42e39bb058856fc9cab3473",
+      "last_metric_utc": "2026-12-08T17:50:14.527189+00:00"
+    },
+    "generator/2": {
+      "steps": 5000000,
+      "updates": 9766,
+      "episodes": 2262315,
+      "config_files": 7,
+      "model_sha256": "f88e9e4f1ec9997361cf2eef30d5dd394340dcb7a3e2e63a7fede29bb960f17a",
+      "last_metric_utc": "2026-12-08T18:40:29.396610+00:00"
+    },
+    "generator/3": {
+      "steps": 5000000,
+      "updates": 9766,
+      "episodes": 2259089,
+      "config_files": 7,
+      "model_sha256": "d3801c0b32a5f53e263c097bdd9fe57625f2a570bc5f6c11767dedf64258cbc8",
+      "last_metric_utc": "2026-12-08T18:58:44.205863+00:00"
+    },
+    "generator/4": {
+      "steps": 5000000,
+      "updates": 9766,
+      "episodes": 2261750,
+      "config_files": 7,
+      "model_sha256": "4313d0ef5dd62e9285d54e3fbe661e68397a9e9f26a5e2dd12e119db6460b190",
+      "last_metric_utc": "2026-12-08T18:51:58.710987+00:00"
+    }
+  },
+  "total_steps": 50000000,
+  "total_ppo_updates": 97660,
+  "identical_private_pairs": 6000,
+  "identical_public_files": 6,
+  "all_compared_sha256": "234f6eb8b3ba631a509819a599968dc322f58559cddd9d318a895b2d0097980e",
+  "recomputed_audit_sha256": "007d12e58517d542e418ea31b9921540829bbae5032d0404bec9549d3c041b87",
+  "recomputed_t13_sha256": "a993760849022d32111641988f182cd428f96fb3bffe7f28279d3b9f99a09afa",
+  "audit_worlds": 300,
+  "replayed_trajectories": 7200,
+  "audited_primary": 12
+}
